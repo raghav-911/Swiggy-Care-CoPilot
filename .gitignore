@@ -6,3 +6,8 @@ __pycache__/
 .env
 *.joblib
 *.pkl
+!models/model_v1.pkl
+!models/model_v2.pkl
+!models/segmenter.pkl
+!models/ticket_tfidf_v1.pkl
+!data/processed/policy_chunk_store.pkl
