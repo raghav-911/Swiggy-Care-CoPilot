@@ -1,0 +1,1201 @@
+ticket_id,order_id,customer_id,ticket_text,category
+TKT000001,ORD003496,CUS001388,I was charged twice for this order.,Payment
+TKT000002,ORD000544,CUS001059,Please update my delivery instructions.,Other
+TKT000003,ORD000248,CUS000405,I want my money back for this order.,Refund
+TKT000004,ORD001147,CUS000940,The food was cold and poor quality.,Food Quality
+TKT000005,ORD002284,CUS001071,The food was cold and poor quality.,Food Quality
+TKT000006,ORD003855,CUS000569,The food was cold and poor quality.,Food Quality
+TKT000007,ORD000129,CUS000203,My payment failed but money was deducted.,Payment
+TKT000008,ORD000251,CUS000292,Please update my delivery instructions.,Other
+TKT000009,ORD003783,CUS000219,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000010,ORD000850,CUS000695,I want my money back for this order.,Refund
+TKT000011,ORD001162,CUS000766,My order arrived late by 5 minutes.,Late Delivery
+TKT000012,ORD000112,CUS000900,I was charged twice for this order.,Payment
+TKT000013,ORD000315,CUS001483,One item is missing from my order.,Missing Items
+TKT000014,ORD002636,CUS000795,I want my money back for this order.,Refund
+TKT000015,ORD001850,CUS000297,Please check my order.,Other
+TKT000016,ORD001209,CUS000679,I need help with my account.,Other
+TKT000017,ORD002454,CUS001257,I want my money back for this order.,Refund
+TKT000018,ORD002916,CUS000687,My payment failed but money was deducted.,Payment
+TKT000019,ORD001958,CUS000809,I want my money back for this order.,Refund
+TKT000020,ORD001868,CUS001176,Please update my delivery instructions.,Other
+TKT000021,ORD001515,CUS001401,I need help with my account.,Other
+TKT000022,ORD002592,CUS001447,Please refund my order.,Refund
+TKT000023,ORD002531,CUS001241,One item is missing from my order.,Missing Items
+TKT000024,ORD003743,CUS000817,I want my money back for this order.,Refund
+TKT000025,ORD002220,CUS000384,I was charged twice for this order.,Payment
+TKT000026,ORD002232,CUS000457,One item is missing from my order.,Missing Items
+TKT000027,ORD000310,CUS000558,The drink I ordered was not delivered.,Missing Items
+TKT000028,ORD001954,CUS001444,My meal was spilled on arrival.,Food Quality
+TKT000029,ORD001939,CUS000294,I was charged twice for this order.,Payment
+TKT000030,ORD003638,CUS000008,I want my money back for this order.,Refund
+TKT000031,ORD003239,CUS000577,My order arrived late by 57 minutes.,Late Delivery
+TKT000032,ORD002046,CUS001096,The food was cold and poor quality.,Food Quality
+TKT000033,ORD000613,CUS000002,I need help with my account.,Other
+TKT000034,ORD002756,CUS000021,One item is missing from my order.,Missing Items
+TKT000035,ORD003100,CUS001314,I need help with my account.,Other
+TKT000036,ORD001002,CUS000704,My payment failed but money was deducted.,Payment
+TKT000037,ORD002779,CUS000526,The food was cold and poor quality.,Food Quality
+TKT000038,ORD002319,CUS000673,I want my money back for this order.,Refund
+TKT000039,ORD003247,CUS000013,I want my money back for this order.,Refund
+TKT000040,ORD000649,CUS000617,My payment failed but money was deducted.,Payment
+TKT000041,ORD002622,CUS000725,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000042,ORD001037,CUS001338,My payment failed but money was deducted.,Payment
+TKT000043,ORD000078,CUS001443,The drink I ordered was not delivered.,Missing Items
+TKT000044,ORD003258,CUS001498,I need help with my account.,Other
+TKT000045,ORD002999,CUS001045,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000046,ORD000424,CUS000123,Please update my delivery instructions.,Other
+TKT000047,ORD003834,CUS000882,The food was cold and poor quality.,Food Quality
+TKT000048,ORD001001,CUS001150,My meal was spilled on arrival.,Food Quality
+TKT000049,ORD002433,CUS000897,I need help with my account.,Other
+TKT000050,ORD001662,CUS000076,Please check my order.,Food Quality
+TKT000051,ORD003094,CUS000511,The food was cold and poor quality.,Food Quality
+TKT000052,ORD000558,CUS001127,Please refund my order.,Refund
+TKT000053,ORD000857,CUS000385,I need help with my order.,Refund
+TKT000054,ORD001942,CUS000611,One item is missing from my order.,Missing Items
+TKT000055,ORD001503,CUS000438,The food was cold and poor quality.,Food Quality
+TKT000056,ORD003792,CUS001174,I want my money back for this order.,Refund
+TKT000057,ORD001093,CUS001381,I need help with my order.,Payment
+TKT000058,ORD001677,CUS001034,The drink I ordered was not delivered.,Missing Items
+TKT000059,ORD000274,CUS001151,I was charged twice for this order.,Payment
+TKT000060,ORD000806,CUS001465,Please update my delivery instructions.,Other
+TKT000061,ORD003982,CUS000098,The food was cold and poor quality.,Food Quality
+TKT000062,ORD000792,CUS000862,Please refund my order.,Refund
+TKT000063,ORD000798,CUS001316,Please check my order.,Other
+TKT000064,ORD002466,CUS001011,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000065,ORD003666,CUS000119,My meal was spilled on arrival.,Food Quality
+TKT000066,ORD002712,CUS000734,The food was cold and poor quality.,Food Quality
+TKT000067,ORD002385,CUS000089,One item is missing from my order.,Missing Items
+TKT000068,ORD001818,CUS000975,The drink I ordered was not delivered.,Missing Items
+TKT000069,ORD001293,CUS001026,I need help with my account.,Other
+TKT000070,ORD002255,CUS001276,My payment failed but money was deducted.,Payment
+TKT000071,ORD003532,CUS000123,The drink I ordered was not delivered.,Missing Items
+TKT000072,ORD003841,CUS000880,One item is missing from my order.,Missing Items
+TKT000073,ORD001806,CUS000039,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000074,ORD001732,CUS000514,One item is missing from my order.,Missing Items
+TKT000075,ORD003681,CUS000020,I need help with my order.,Missing Items
+TKT000076,ORD003322,CUS001404,I was charged twice for this order.,Payment
+TKT000077,ORD003192,CUS001346,Please check my order.,Food Quality
+TKT000078,ORD002746,CUS001173,One item is missing from my order.,Missing Items
+TKT000079,ORD001590,CUS000288,The drink I ordered was not delivered.,Missing Items
+TKT000080,ORD000588,CUS000347,My meal was spilled on arrival.,Food Quality
+TKT000081,ORD000388,CUS000737,The drink I ordered was not delivered.,Missing Items
+TKT000082,ORD003689,CUS000568,Please refund my order.,Refund
+TKT000083,ORD002701,CUS000714,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000084,ORD001914,CUS001289,Please refund my order.,Refund
+TKT000085,ORD000326,CUS000055,My meal was spilled on arrival.,Food Quality
+TKT000086,ORD003634,CUS000736,I need help with my account.,Other
+TKT000087,ORD002092,CUS001341,My payment failed but money was deducted.,Payment
+TKT000088,ORD000447,CUS001447,I need help with my account.,Other
+TKT000089,ORD003231,CUS000387,The drink I ordered was not delivered.,Missing Items
+TKT000090,ORD000322,CUS001329,My order arrived late by 96 minutes.,Late Delivery
+TKT000091,ORD002697,CUS000605,I was charged twice for this order.,Payment
+TKT000092,ORD002651,CUS000097,I was charged twice for this order.,Payment
+TKT000093,ORD001365,CUS000054,Please refund my order.,Refund
+TKT000094,ORD000536,CUS001128,Please update my delivery instructions.,Other
+TKT000095,ORD002298,CUS000633,The drink I ordered was not delivered.,Missing Items
+TKT000096,ORD003271,CUS000514,My meal was spilled on arrival.,Food Quality
+TKT000097,ORD002035,CUS000357,Please update my delivery instructions.,Other
+TKT000098,ORD002867,CUS000673,Please update my delivery instructions.,Other
+TKT000099,ORD001026,CUS000053,Please check my order.,Payment
+TKT000100,ORD003649,CUS001001,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000101,ORD001359,CUS000067,The drink I ordered was not delivered.,Missing Items
+TKT000102,ORD002396,CUS000923,I need help with my order.,Refund
+TKT000103,ORD001202,CUS001078,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000104,ORD002579,CUS001467,One item is missing from my order.,Missing Items
+TKT000105,ORD002911,CUS000671,I was charged twice for this order.,Payment
+TKT000106,ORD000291,CUS000095,The food was cold and poor quality.,Food Quality
+TKT000107,ORD002633,CUS000656,Please check my order.,Other
+TKT000108,ORD002269,CUS001141,Please update my delivery instructions.,Other
+TKT000109,ORD002802,CUS000920,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000110,ORD002920,CUS000943,I want my money back for this order.,Refund
+TKT000111,ORD002850,CUS000607,My payment failed but money was deducted.,Payment
+TKT000112,ORD002558,CUS000466,Please refund my order.,Refund
+TKT000113,ORD002534,CUS001497,I was charged twice for this order.,Payment
+TKT000114,ORD001528,CUS000131,One item is missing from my order.,Missing Items
+TKT000115,ORD003410,CUS000317,I want my money back for this order.,Refund
+TKT000116,ORD003948,CUS000723,Please refund my order.,Refund
+TKT000117,ORD003997,CUS001390,I want my money back for this order.,Refund
+TKT000118,ORD003473,CUS000760,I need help with my order.,Payment
+TKT000119,ORD002577,CUS000946,One item is missing from my order.,Missing Items
+TKT000120,ORD000081,CUS000394,My meal was spilled on arrival.,Food Quality
+TKT000121,ORD000037,CUS000715,I want my money back for this order.,Refund
+TKT000122,ORD002531,CUS001241,I need help with my account.,Other
+TKT000123,ORD003973,CUS000999,I need help with my account.,Other
+TKT000124,ORD002914,CUS000173,My meal was spilled on arrival.,Food Quality
+TKT000125,ORD002523,CUS000423,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000126,ORD002333,CUS000196,I need help with my account.,Other
+TKT000127,ORD003447,CUS001002,The drink I ordered was not delivered.,Missing Items
+TKT000128,ORD002012,CUS000153,I need help with my account.,Other
+TKT000129,ORD002740,CUS000376,I want my money back for this order.,Refund
+TKT000130,ORD001570,CUS000003,I need help with my order.,Refund
+TKT000131,ORD000311,CUS000939,Please update my delivery instructions.,Other
+TKT000132,ORD000593,CUS000443,Please update my delivery instructions.,Other
+TKT000133,ORD000818,CUS000174,The food was cold and poor quality.,Food Quality
+TKT000134,ORD002799,CUS001428,I was charged twice for this order.,Payment
+TKT000135,ORD003399,CUS000444,The food was cold and poor quality.,Food Quality
+TKT000136,ORD002866,CUS000665,I need help with my account.,Other
+TKT000137,ORD000253,CUS001454,Please check my order.,Late Delivery
+TKT000138,ORD000475,CUS000390,I want my money back for this order.,Refund
+TKT000139,ORD002888,CUS000005,I need help with my account.,Other
+TKT000140,ORD001345,CUS000664,The drink I ordered was not delivered.,Missing Items
+TKT000141,ORD001241,CUS000160,My payment failed but money was deducted.,Payment
+TKT000142,ORD001788,CUS000326,Please check my order.,Missing Items
+TKT000143,ORD001475,CUS001445,I need help with my account.,Other
+TKT000144,ORD003544,CUS001140,My meal was spilled on arrival.,Food Quality
+TKT000145,ORD000436,CUS000791,My payment failed but money was deducted.,Payment
+TKT000146,ORD003346,CUS000634,I was charged twice for this order.,Payment
+TKT000147,ORD000712,CUS001310,Please update my delivery instructions.,Other
+TKT000148,ORD002095,CUS001445,Please update my delivery instructions.,Other
+TKT000149,ORD001183,CUS000634,My order arrived late by 27 minutes.,Late Delivery
+TKT000150,ORD003780,CUS000879,My payment failed but money was deducted.,Payment
+TKT000151,ORD001565,CUS000892,One item is missing from my order.,Missing Items
+TKT000152,ORD000377,CUS000149,Please update my delivery instructions.,Other
+TKT000153,ORD003946,CUS000330,Please update my delivery instructions.,Other
+TKT000154,ORD003500,CUS000007,One item is missing from my order.,Missing Items
+TKT000155,ORD000980,CUS000668,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000156,ORD002776,CUS001025,One item is missing from my order.,Missing Items
+TKT000157,ORD000764,CUS000373,One item is missing from my order.,Missing Items
+TKT000158,ORD001666,CUS000142,I was charged twice for this order.,Payment
+TKT000159,ORD001480,CUS000111,I need help with my order.,Late Delivery
+TKT000160,ORD000749,CUS001396,The drink I ordered was not delivered.,Missing Items
+TKT000161,ORD001887,CUS000925,Please refund my order.,Refund
+TKT000162,ORD003970,CUS000183,One item is missing from my order.,Missing Items
+TKT000163,ORD000785,CUS000429,I was charged twice for this order.,Payment
+TKT000164,ORD000330,CUS001000,Please refund my order.,Refund
+TKT000165,ORD002583,CUS000180,The drink I ordered was not delivered.,Missing Items
+TKT000166,ORD000506,CUS001299,I was charged twice for this order.,Payment
+TKT000167,ORD001853,CUS001288,I need help with my account.,Other
+TKT000168,ORD003646,CUS000634,I want my money back for this order.,Refund
+TKT000169,ORD000670,CUS000846,I was charged twice for this order.,Payment
+TKT000170,ORD003363,CUS001082,The food was cold and poor quality.,Food Quality
+TKT000171,ORD000959,CUS000164,My order arrived late by 36 minutes.,Late Delivery
+TKT000172,ORD002621,CUS000175,I need help with my order.,Refund
+TKT000173,ORD003562,CUS000767,My meal was spilled on arrival.,Food Quality
+TKT000174,ORD000219,CUS000795,I need help with my account.,Other
+TKT000175,ORD000112,CUS000900,One item is missing from my order.,Missing Items
+TKT000176,ORD001987,CUS000368,My order arrived late by 19 minutes.,Late Delivery
+TKT000177,ORD000447,CUS001447,The food was cold and poor quality.,Food Quality
+TKT000178,ORD001237,CUS000054,My order arrived late by 19 minutes.,Late Delivery
+TKT000179,ORD000011,CUS000959,The drink I ordered was not delivered.,Missing Items
+TKT000180,ORD000278,CUS000744,My payment failed but money was deducted.,Payment
+TKT000181,ORD003653,CUS001287,My order arrived late by 77 minutes.,Late Delivery
+TKT000182,ORD000063,CUS001250,Please refund my order.,Refund
+TKT000183,ORD001410,CUS000628,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000184,ORD000708,CUS000902,I want my money back for this order.,Refund
+TKT000185,ORD000077,CUS000122,I need help with my order.,Refund
+TKT000186,ORD000888,CUS001272,The food was cold and poor quality.,Food Quality
+TKT000187,ORD003615,CUS000480,My payment failed but money was deducted.,Payment
+TKT000188,ORD002719,CUS000746,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000189,ORD001865,CUS001153,My meal was spilled on arrival.,Food Quality
+TKT000190,ORD003812,CUS001413,My payment failed but money was deducted.,Payment
+TKT000191,ORD000926,CUS000523,My payment failed but money was deducted.,Payment
+TKT000192,ORD000413,CUS000543,My order arrived late by 118 minutes.,Late Delivery
+TKT000193,ORD001991,CUS001376,I need help with my order.,Refund
+TKT000194,ORD002318,CUS001373,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000195,ORD001949,CUS001438,The drink I ordered was not delivered.,Missing Items
+TKT000196,ORD001477,CUS000468,The drink I ordered was not delivered.,Missing Items
+TKT000197,ORD002278,CUS000790,Please update my delivery instructions.,Other
+TKT000198,ORD002794,CUS001121,One item is missing from my order.,Missing Items
+TKT000199,ORD002467,CUS000076,Please update my delivery instructions.,Other
+TKT000200,ORD002927,CUS000670,Please update my delivery instructions.,Other
+TKT000201,ORD001211,CUS000233,One item is missing from my order.,Missing Items
+TKT000202,ORD000056,CUS001042,One item is missing from my order.,Missing Items
+TKT000203,ORD001559,CUS000340,Please refund my order.,Refund
+TKT000204,ORD001365,CUS000054,One item is missing from my order.,Missing Items
+TKT000205,ORD001200,CUS001020,My payment failed but money was deducted.,Payment
+TKT000206,ORD000621,CUS001235,I need help with my account.,Other
+TKT000207,ORD003961,CUS000366,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000208,ORD000076,CUS000658,I want my money back for this order.,Refund
+TKT000209,ORD003095,CUS000680,I need help with my account.,Other
+TKT000210,ORD001452,CUS000564,I want my money back for this order.,Refund
+TKT000211,ORD002413,CUS000361,The food was cold and poor quality.,Food Quality
+TKT000212,ORD000063,CUS001250,My payment failed but money was deducted.,Payment
+TKT000213,ORD003731,CUS000652,Please check my order.,Payment
+TKT000214,ORD001979,CUS000746,Please refund my order.,Refund
+TKT000215,ORD003505,CUS000202,The food was cold and poor quality.,Food Quality
+TKT000216,ORD000433,CUS000881,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000217,ORD003777,CUS000622,The drink I ordered was not delivered.,Missing Items
+TKT000218,ORD002017,CUS000470,The food was cold and poor quality.,Food Quality
+TKT000219,ORD001570,CUS000003,I need help with my order.,Food Quality
+TKT000220,ORD001767,CUS000462,One item is missing from my order.,Missing Items
+TKT000221,ORD003511,CUS000325,I want my money back for this order.,Refund
+TKT000222,ORD000731,CUS000755,Please refund my order.,Refund
+TKT000223,ORD002370,CUS000209,One item is missing from my order.,Missing Items
+TKT000224,ORD002575,CUS001107,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000225,ORD003411,CUS000274,I need help with my account.,Other
+TKT000226,ORD000032,CUS000483,I was charged twice for this order.,Payment
+TKT000227,ORD002751,CUS000217,One item is missing from my order.,Missing Items
+TKT000228,ORD001047,CUS001463,My order arrived late by 79 minutes.,Late Delivery
+TKT000229,ORD002998,CUS000440,The food was cold and poor quality.,Food Quality
+TKT000230,ORD000659,CUS000968,My order arrived late by 35 minutes.,Late Delivery
+TKT000231,ORD001082,CUS000387,Please refund my order.,Refund
+TKT000232,ORD000415,CUS001485,The food was cold and poor quality.,Food Quality
+TKT000233,ORD002844,CUS000848,Please update my delivery instructions.,Other
+TKT000234,ORD002552,CUS000895,The food was cold and poor quality.,Food Quality
+TKT000235,ORD002159,CUS000905,Please check my order.,Payment
+TKT000236,ORD000692,CUS001130,The food was cold and poor quality.,Food Quality
+TKT000237,ORD003037,CUS000431,My payment failed but money was deducted.,Payment
+TKT000238,ORD002632,CUS000363,I was charged twice for this order.,Payment
+TKT000239,ORD000283,CUS000691,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000240,ORD002345,CUS000325,I was charged twice for this order.,Payment
+TKT000241,ORD002668,CUS001487,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000242,ORD000882,CUS000089,I need help with my account.,Other
+TKT000243,ORD001546,CUS001443,Please refund my order.,Refund
+TKT000244,ORD000094,CUS000687,I was charged twice for this order.,Payment
+TKT000245,ORD002538,CUS001086,My order arrived late by 78 minutes.,Late Delivery
+TKT000246,ORD000247,CUS000890,Please update my delivery instructions.,Other
+TKT000247,ORD002559,CUS000310,I need help with my account.,Other
+TKT000248,ORD000036,CUS001010,One item is missing from my order.,Missing Items
+TKT000249,ORD001410,CUS000628,My meal was spilled on arrival.,Food Quality
+TKT000250,ORD001730,CUS000603,The drink I ordered was not delivered.,Missing Items
+TKT000251,ORD001980,CUS000406,I want my money back for this order.,Refund
+TKT000252,ORD002441,CUS000276,I need help with my order.,Other
+TKT000253,ORD000043,CUS000582,I was charged twice for this order.,Payment
+TKT000254,ORD002829,CUS000918,My payment failed but money was deducted.,Payment
+TKT000255,ORD003377,CUS000722,The food was cold and poor quality.,Food Quality
+TKT000256,ORD003012,CUS001487,My order arrived late by 22 minutes.,Late Delivery
+TKT000257,ORD001368,CUS001330,I was charged twice for this order.,Payment
+TKT000258,ORD001525,CUS000126,My order arrived late by 119 minutes.,Late Delivery
+TKT000259,ORD003927,CUS000222,One item is missing from my order.,Missing Items
+TKT000260,ORD003865,CUS001166,I want my money back for this order.,Refund
+TKT000261,ORD000850,CUS000695,I need help with my account.,Other
+TKT000262,ORD001330,CUS000213,Please refund my order.,Refund
+TKT000263,ORD000822,CUS000243,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000264,ORD002185,CUS000179,My order arrived late by 11 minutes.,Late Delivery
+TKT000265,ORD000053,CUS001300,The drink I ordered was not delivered.,Missing Items
+TKT000266,ORD003508,CUS000212,My payment failed but money was deducted.,Payment
+TKT000267,ORD000704,CUS000056,One item is missing from my order.,Missing Items
+TKT000268,ORD001420,CUS000161,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000269,ORD002944,CUS001160,Please check my order.,Payment
+TKT000270,ORD002342,CUS000942,I was charged twice for this order.,Payment
+TKT000271,ORD002407,CUS000182,My payment failed but money was deducted.,Payment
+TKT000272,ORD002903,CUS000816,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000273,ORD000967,CUS001155,Please update my delivery instructions.,Other
+TKT000274,ORD002649,CUS000519,My payment failed but money was deducted.,Payment
+TKT000275,ORD001554,CUS000061,I want my money back for this order.,Refund
+TKT000276,ORD000233,CUS000377,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000277,ORD001962,CUS000667,I was charged twice for this order.,Payment
+TKT000278,ORD002473,CUS000932,I want my money back for this order.,Refund
+TKT000279,ORD001557,CUS001040,I want my money back for this order.,Refund
+TKT000280,ORD000127,CUS000793,Please update my delivery instructions.,Other
+TKT000281,ORD000557,CUS000474,One item is missing from my order.,Missing Items
+TKT000282,ORD002173,CUS000997,The drink I ordered was not delivered.,Missing Items
+TKT000283,ORD001150,CUS000093,My meal was spilled on arrival.,Food Quality
+TKT000284,ORD002331,CUS000037,One item is missing from my order.,Missing Items
+TKT000285,ORD000761,CUS000051,Please check my order.,Refund
+TKT000286,ORD002024,CUS001054,Please refund my order.,Refund
+TKT000287,ORD002005,CUS000368,The drink I ordered was not delivered.,Missing Items
+TKT000288,ORD002490,CUS001341,My meal was spilled on arrival.,Food Quality
+TKT000289,ORD001027,CUS000341,One item is missing from my order.,Missing Items
+TKT000290,ORD001303,CUS000824,My order arrived late by 18 minutes.,Late Delivery
+TKT000291,ORD000246,CUS001314,I need help with my order.,Refund
+TKT000292,ORD003225,CUS000574,Please update my delivery instructions.,Other
+TKT000293,ORD003726,CUS001258,I need help with my account.,Other
+TKT000294,ORD001403,CUS001362,My meal was spilled on arrival.,Food Quality
+TKT000295,ORD000660,CUS000915,My payment failed but money was deducted.,Payment
+TKT000296,ORD003632,CUS001325,My order arrived late by 104 minutes.,Late Delivery
+TKT000297,ORD002984,CUS000327,My order arrived late by 119 minutes.,Late Delivery
+TKT000298,ORD000521,CUS000569,Please update my delivery instructions.,Other
+TKT000299,ORD001075,CUS000825,Please refund my order.,Refund
+TKT000300,ORD002164,CUS001169,Please refund my order.,Refund
+TKT000301,ORD002709,CUS001196,Please check my order.,Payment
+TKT000302,ORD002181,CUS000135,I was charged twice for this order.,Payment
+TKT000303,ORD003975,CUS000225,I need help with my account.,Other
+TKT000304,ORD000956,CUS000190,Please update my delivery instructions.,Other
+TKT000305,ORD001729,CUS000435,My payment failed but money was deducted.,Payment
+TKT000306,ORD001828,CUS001495,Please check my order.,Other
+TKT000307,ORD000175,CUS001183,Please refund my order.,Refund
+TKT000308,ORD001444,CUS000465,My order arrived late by 103 minutes.,Late Delivery
+TKT000309,ORD002881,CUS000214,My payment failed but money was deducted.,Payment
+TKT000310,ORD002585,CUS001340,One item is missing from my order.,Missing Items
+TKT000311,ORD001951,CUS000542,Please update my delivery instructions.,Other
+TKT000312,ORD003233,CUS000071,I need help with my account.,Other
+TKT000313,ORD003675,CUS001464,My meal was spilled on arrival.,Food Quality
+TKT000314,ORD001900,CUS001324,I need help with my account.,Other
+TKT000315,ORD000693,CUS000019,One item is missing from my order.,Missing Items
+TKT000316,ORD003139,CUS001460,I was charged twice for this order.,Payment
+TKT000317,ORD002434,CUS001469,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000318,ORD003064,CUS000115,Please check my order.,Refund
+TKT000319,ORD002630,CUS001398,My payment failed but money was deducted.,Payment
+TKT000320,ORD001796,CUS000940,Please check my order.,Food Quality
+TKT000321,ORD001704,CUS000177,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000322,ORD001743,CUS001176,My meal was spilled on arrival.,Food Quality
+TKT000323,ORD002839,CUS001271,The food was cold and poor quality.,Food Quality
+TKT000324,ORD003752,CUS000610,My order arrived late by 19 minutes.,Late Delivery
+TKT000325,ORD001375,CUS000126,I need help with my account.,Other
+TKT000326,ORD001189,CUS000515,The food was cold and poor quality.,Food Quality
+TKT000327,ORD001498,CUS000102,Please refund my order.,Refund
+TKT000328,ORD003618,CUS001493,I need help with my account.,Other
+TKT000329,ORD003770,CUS001162,My order arrived late by 11 minutes.,Late Delivery
+TKT000330,ORD000177,CUS000691,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000331,ORD000683,CUS000279,I want my money back for this order.,Refund
+TKT000332,ORD003620,CUS000338,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000333,ORD002639,CUS001131,Please refund my order.,Refund
+TKT000334,ORD001250,CUS000282,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000335,ORD000352,CUS000032,One item is missing from my order.,Missing Items
+TKT000336,ORD003609,CUS001465,I need help with my order.,Late Delivery
+TKT000337,ORD003422,CUS001043,I need help with my account.,Other
+TKT000338,ORD001827,CUS001209,I want my money back for this order.,Refund
+TKT000339,ORD003436,CUS000837,I need help with my order.,Payment
+TKT000340,ORD001213,CUS000087,My payment failed but money was deducted.,Payment
+TKT000341,ORD001658,CUS000424,The drink I ordered was not delivered.,Missing Items
+TKT000342,ORD001249,CUS000332,My meal was spilled on arrival.,Food Quality
+TKT000343,ORD001855,CUS001321,I need help with my account.,Other
+TKT000344,ORD003038,CUS000232,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000345,ORD000745,CUS001471,I need help with my account.,Other
+TKT000346,ORD000771,CUS000916,My payment failed but money was deducted.,Payment
+TKT000347,ORD003027,CUS000780,I want my money back for this order.,Refund
+TKT000348,ORD001277,CUS000584,The food was cold and poor quality.,Food Quality
+TKT000349,ORD001143,CUS001261,My payment failed but money was deducted.,Payment
+TKT000350,ORD002936,CUS000671,One item is missing from my order.,Missing Items
+TKT000351,ORD001839,CUS000453,The drink I ordered was not delivered.,Missing Items
+TKT000352,ORD002821,CUS001103,Please update my delivery instructions.,Other
+TKT000353,ORD002084,CUS000111,I need help with my order.,Food Quality
+TKT000354,ORD002324,CUS001253,I need help with my account.,Other
+TKT000355,ORD003060,CUS001106,The food was cold and poor quality.,Food Quality
+TKT000356,ORD001555,CUS001126,Please refund my order.,Refund
+TKT000357,ORD001396,CUS001200,The food was cold and poor quality.,Food Quality
+TKT000358,ORD002304,CUS000926,One item is missing from my order.,Missing Items
+TKT000359,ORD003626,CUS000711,I want my money back for this order.,Refund
+TKT000360,ORD002113,CUS000413,Please update my delivery instructions.,Other
+TKT000361,ORD002630,CUS001398,Please check my order.,Food Quality
+TKT000362,ORD002089,CUS000049,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000363,ORD001166,CUS000681,The food was cold and poor quality.,Food Quality
+TKT000364,ORD000438,CUS001309,I need help with my order.,Payment
+TKT000365,ORD001666,CUS000142,The drink I ordered was not delivered.,Missing Items
+TKT000366,ORD000823,CUS000732,One item is missing from my order.,Missing Items
+TKT000367,ORD000180,CUS000651,Please update my delivery instructions.,Other
+TKT000368,ORD001321,CUS001428,The drink I ordered was not delivered.,Missing Items
+TKT000369,ORD002676,CUS001460,Please update my delivery instructions.,Other
+TKT000370,ORD000732,CUS001123,The food was cold and poor quality.,Food Quality
+TKT000371,ORD001399,CUS000038,My payment failed but money was deducted.,Payment
+TKT000372,ORD001105,CUS001183,I want my money back for this order.,Refund
+TKT000373,ORD001924,CUS000106,Please update my delivery instructions.,Other
+TKT000374,ORD001208,CUS000810,I need help with my order.,Food Quality
+TKT000375,ORD003866,CUS000410,One item is missing from my order.,Missing Items
+TKT000376,ORD003488,CUS000764,I need help with my order.,Late Delivery
+TKT000377,ORD002174,CUS000048,Please refund my order.,Refund
+TKT000378,ORD000502,CUS001341,I need help with my account.,Other
+TKT000379,ORD001046,CUS001386,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000380,ORD001519,CUS000256,Please update my delivery instructions.,Other
+TKT000381,ORD003444,CUS001150,The food was cold and poor quality.,Food Quality
+TKT000382,ORD001381,CUS000400,My payment failed but money was deducted.,Payment
+TKT000383,ORD001345,CUS000664,One item is missing from my order.,Missing Items
+TKT000384,ORD002091,CUS000519,Please refund my order.,Refund
+TKT000385,ORD003126,CUS001288,I need help with my account.,Other
+TKT000386,ORD001014,CUS000399,Please refund my order.,Refund
+TKT000387,ORD002716,CUS001190,My order arrived late by 119 minutes.,Late Delivery
+TKT000388,ORD003343,CUS000732,Please update my delivery instructions.,Other
+TKT000389,ORD000461,CUS001208,The food was cold and poor quality.,Food Quality
+TKT000390,ORD003411,CUS000274,I was charged twice for this order.,Payment
+TKT000391,ORD001317,CUS001072,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000392,ORD001652,CUS000385,My order arrived late by 117 minutes.,Late Delivery
+TKT000393,ORD001814,CUS000319,I want my money back for this order.,Refund
+TKT000394,ORD003621,CUS001390,My meal was spilled on arrival.,Food Quality
+TKT000395,ORD001078,CUS000204,The food was cold and poor quality.,Food Quality
+TKT000396,ORD001339,CUS000002,I was charged twice for this order.,Payment
+TKT000397,ORD001661,CUS000330,The food was cold and poor quality.,Food Quality
+TKT000398,ORD002956,CUS000550,The drink I ordered was not delivered.,Missing Items
+TKT000399,ORD002461,CUS001373,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000400,ORD003677,CUS000190,I want my money back for this order.,Refund
+TKT000401,ORD001107,CUS000095,My meal was spilled on arrival.,Food Quality
+TKT000402,ORD001595,CUS001432,The drink I ordered was not delivered.,Missing Items
+TKT000403,ORD000185,CUS000331,My meal was spilled on arrival.,Food Quality
+TKT000404,ORD001417,CUS000418,The drink I ordered was not delivered.,Missing Items
+TKT000405,ORD003167,CUS000309,I was charged twice for this order.,Payment
+TKT000406,ORD003733,CUS000512,I need help with my order.,Missing Items
+TKT000407,ORD003166,CUS000106,One item is missing from my order.,Missing Items
+TKT000408,ORD002131,CUS000376,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000409,ORD000311,CUS000939,I need help with my order.,Other
+TKT000410,ORD002371,CUS000774,The food was cold and poor quality.,Food Quality
+TKT000411,ORD003221,CUS000564,The drink I ordered was not delivered.,Missing Items
+TKT000412,ORD002393,CUS000614,My payment failed but money was deducted.,Payment
+TKT000413,ORD001833,CUS000729,The drink I ordered was not delivered.,Missing Items
+TKT000414,ORD000066,CUS001422,Please refund my order.,Refund
+TKT000415,ORD001999,CUS000496,My meal was spilled on arrival.,Food Quality
+TKT000416,ORD002702,CUS000904,Please refund my order.,Refund
+TKT000417,ORD001528,CUS000131,My meal was spilled on arrival.,Food Quality
+TKT000418,ORD001539,CUS001453,The food was cold and poor quality.,Food Quality
+TKT000419,ORD001588,CUS000616,The drink I ordered was not delivered.,Missing Items
+TKT000420,ORD003957,CUS001063,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000421,ORD001940,CUS000197,Please update my delivery instructions.,Other
+TKT000422,ORD000873,CUS001278,My meal was spilled on arrival.,Food Quality
+TKT000423,ORD003288,CUS000501,My order arrived late by 115 minutes.,Late Delivery
+TKT000424,ORD001149,CUS000145,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000425,ORD002102,CUS001252,I need help with my order.,Other
+TKT000426,ORD002083,CUS001432,One item is missing from my order.,Missing Items
+TKT000427,ORD003511,CUS000325,I need help with my order.,Late Delivery
+TKT000428,ORD003651,CUS001430,The drink I ordered was not delivered.,Missing Items
+TKT000429,ORD000573,CUS000136,Please update my delivery instructions.,Other
+TKT000430,ORD000500,CUS000705,I need help with my order.,Other
+TKT000431,ORD000740,CUS001420,Please update my delivery instructions.,Other
+TKT000432,ORD003421,CUS000896,The food was cold and poor quality.,Food Quality
+TKT000433,ORD003910,CUS001400,The food was cold and poor quality.,Food Quality
+TKT000434,ORD000214,CUS001008,I need help with my account.,Other
+TKT000435,ORD000808,CUS001309,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000436,ORD003844,CUS000005,Please update my delivery instructions.,Other
+TKT000437,ORD003225,CUS000574,My order arrived late by 80 minutes.,Late Delivery
+TKT000438,ORD003315,CUS001355,My order arrived late by 74 minutes.,Late Delivery
+TKT000439,ORD001965,CUS000965,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000440,ORD000785,CUS000429,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000441,ORD003863,CUS000600,My order arrived late by 36 minutes.,Late Delivery
+TKT000442,ORD000767,CUS000260,My payment failed but money was deducted.,Payment
+TKT000443,ORD001006,CUS001092,The food was cold and poor quality.,Food Quality
+TKT000444,ORD000015,CUS000211,Please update my delivery instructions.,Other
+TKT000445,ORD002932,CUS000402,I need help with my order.,Late Delivery
+TKT000446,ORD003035,CUS000941,My meal was spilled on arrival.,Food Quality
+TKT000447,ORD002825,CUS000549,The food was cold and poor quality.,Food Quality
+TKT000448,ORD002315,CUS001012,My payment failed but money was deducted.,Payment
+TKT000449,ORD002050,CUS000366,One item is missing from my order.,Missing Items
+TKT000450,ORD003094,CUS000511,The drink I ordered was not delivered.,Missing Items
+TKT000451,ORD001465,CUS000375,I was charged twice for this order.,Payment
+TKT000452,ORD003412,CUS001140,The drink I ordered was not delivered.,Missing Items
+TKT000453,ORD002529,CUS000958,One item is missing from my order.,Missing Items
+TKT000454,ORD003798,CUS001403,Please update my delivery instructions.,Other
+TKT000455,ORD002583,CUS000180,Please refund my order.,Refund
+TKT000456,ORD000644,CUS000635,I need help with my account.,Other
+TKT000457,ORD003649,CUS001001,My payment failed but money was deducted.,Payment
+TKT000458,ORD000838,CUS000723,I want my money back for this order.,Refund
+TKT000459,ORD002841,CUS000460,Please refund my order.,Refund
+TKT000460,ORD002101,CUS000750,My meal was spilled on arrival.,Food Quality
+TKT000461,ORD000551,CUS000863,I need help with my account.,Other
+TKT000462,ORD000829,CUS001355,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000463,ORD002464,CUS001181,My payment failed but money was deducted.,Payment
+TKT000464,ORD000544,CUS001059,My meal was spilled on arrival.,Food Quality
+TKT000465,ORD002955,CUS000378,My meal was spilled on arrival.,Food Quality
+TKT000466,ORD003608,CUS000897,I was charged twice for this order.,Payment
+TKT000467,ORD002510,CUS001001,The food was cold and poor quality.,Food Quality
+TKT000468,ORD000136,CUS000190,My payment failed but money was deducted.,Payment
+TKT000469,ORD003997,CUS001390,The food was cold and poor quality.,Food Quality
+TKT000470,ORD002370,CUS000209,One item is missing from my order.,Missing Items
+TKT000471,ORD002371,CUS000774,The food was cold and poor quality.,Food Quality
+TKT000472,ORD002268,CUS000557,Please refund my order.,Refund
+TKT000473,ORD003906,CUS001383,My order arrived late by 84 minutes.,Late Delivery
+TKT000474,ORD003627,CUS001310,My meal was spilled on arrival.,Food Quality
+TKT000475,ORD003838,CUS001387,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000476,ORD002207,CUS000750,I was charged twice for this order.,Payment
+TKT000477,ORD000938,CUS000162,Please update my delivery instructions.,Other
+TKT000478,ORD000945,CUS001294,I need help with my account.,Other
+TKT000479,ORD003768,CUS001013,Please check my order.,Late Delivery
+TKT000480,ORD001858,CUS000882,My payment failed but money was deducted.,Payment
+TKT000481,ORD003444,CUS001150,I want my money back for this order.,Refund
+TKT000482,ORD002259,CUS000317,I need help with my order.,Payment
+TKT000483,ORD000814,CUS000160,I was charged twice for this order.,Payment
+TKT000484,ORD002406,CUS000815,My meal was spilled on arrival.,Food Quality
+TKT000485,ORD001424,CUS000358,The food was cold and poor quality.,Food Quality
+TKT000486,ORD000444,CUS000944,The drink I ordered was not delivered.,Missing Items
+TKT000487,ORD000684,CUS001241,The food was cold and poor quality.,Food Quality
+TKT000488,ORD000565,CUS000920,I want my money back for this order.,Refund
+TKT000489,ORD003622,CUS000560,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000490,ORD002964,CUS000064,Please refund my order.,Refund
+TKT000491,ORD001802,CUS000913,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000492,ORD000414,CUS000327,One item is missing from my order.,Missing Items
+TKT000493,ORD002470,CUS000434,One item is missing from my order.,Missing Items
+TKT000494,ORD001281,CUS001361,Please update my delivery instructions.,Other
+TKT000495,ORD003365,CUS000551,I need help with my order.,Other
+TKT000496,ORD000742,CUS001224,My order arrived late by 83 minutes.,Late Delivery
+TKT000497,ORD001083,CUS000605,My meal was spilled on arrival.,Food Quality
+TKT000498,ORD000583,CUS000218,Please update my delivery instructions.,Other
+TKT000499,ORD000996,CUS000434,The food was cold and poor quality.,Food Quality
+TKT000500,ORD001328,CUS001207,I want my money back for this order.,Refund
+TKT000501,ORD000862,CUS000515,I want my money back for this order.,Refund
+TKT000502,ORD000470,CUS000844,Please refund my order.,Refund
+TKT000503,ORD001230,CUS001437,My payment failed but money was deducted.,Payment
+TKT000504,ORD001996,CUS000575,I was charged twice for this order.,Payment
+TKT000505,ORD002069,CUS000540,My meal was spilled on arrival.,Food Quality
+TKT000506,ORD002168,CUS001016,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000507,ORD003181,CUS000930,I need help with my order.,Other
+TKT000508,ORD000109,CUS000878,The drink I ordered was not delivered.,Missing Items
+TKT000509,ORD003242,CUS001094,The drink I ordered was not delivered.,Missing Items
+TKT000510,ORD002175,CUS000200,Please update my delivery instructions.,Other
+TKT000511,ORD002600,CUS001340,Please refund my order.,Refund
+TKT000512,ORD003934,CUS001011,My meal was spilled on arrival.,Food Quality
+TKT000513,ORD000788,CUS001437,My meal was spilled on arrival.,Food Quality
+TKT000514,ORD003713,CUS000831,I want my money back for this order.,Refund
+TKT000515,ORD003681,CUS000020,One item is missing from my order.,Missing Items
+TKT000516,ORD001835,CUS000186,I need help with my account.,Other
+TKT000517,ORD001409,CUS000211,I need help with my account.,Other
+TKT000518,ORD002663,CUS000070,My payment failed but money was deducted.,Payment
+TKT000519,ORD001849,CUS000246,Please check my order.,Refund
+TKT000520,ORD000238,CUS000435,The food was cold and poor quality.,Food Quality
+TKT000521,ORD001290,CUS001478,I need help with my account.,Other
+TKT000522,ORD002240,CUS000132,Please update my delivery instructions.,Other
+TKT000523,ORD002036,CUS001340,Please update my delivery instructions.,Other
+TKT000524,ORD001998,CUS000976,My payment failed but money was deducted.,Payment
+TKT000525,ORD002567,CUS000576,My order arrived late by 47 minutes.,Late Delivery
+TKT000526,ORD001526,CUS000451,My payment failed but money was deducted.,Payment
+TKT000527,ORD001415,CUS000951,I was charged twice for this order.,Payment
+TKT000528,ORD002615,CUS000882,I need help with my account.,Other
+TKT000529,ORD000559,CUS000853,I need help with my order.,Other
+TKT000530,ORD000181,CUS000062,My meal was spilled on arrival.,Food Quality
+TKT000531,ORD000257,CUS000727,My order arrived late by 20 minutes.,Late Delivery
+TKT000532,ORD003426,CUS000238,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000533,ORD000889,CUS001116,The food was cold and poor quality.,Food Quality
+TKT000534,ORD000088,CUS000349,One item is missing from my order.,Missing Items
+TKT000535,ORD000323,CUS000357,My payment failed but money was deducted.,Payment
+TKT000536,ORD003707,CUS000833,The food was cold and poor quality.,Food Quality
+TKT000537,ORD002146,CUS001113,I need help with my order.,Food Quality
+TKT000538,ORD002627,CUS000543,Please refund my order.,Refund
+TKT000539,ORD003008,CUS000193,Please refund my order.,Refund
+TKT000540,ORD002700,CUS001359,The food was cold and poor quality.,Food Quality
+TKT000541,ORD001409,CUS000211,I want my money back for this order.,Refund
+TKT000542,ORD002662,CUS000980,My payment failed but money was deducted.,Payment
+TKT000543,ORD002517,CUS000929,Please check my order.,Late Delivery
+TKT000544,ORD000291,CUS000095,My order arrived late by 72 minutes.,Late Delivery
+TKT000545,ORD002585,CUS001340,Please update my delivery instructions.,Other
+TKT000546,ORD001924,CUS000106,Please update my delivery instructions.,Other
+TKT000547,ORD001087,CUS001279,My meal was spilled on arrival.,Food Quality
+TKT000548,ORD000168,CUS000745,Please update my delivery instructions.,Other
+TKT000549,ORD002809,CUS000106,My meal was spilled on arrival.,Food Quality
+TKT000550,ORD001643,CUS000121,My order arrived late by 12 minutes.,Late Delivery
+TKT000551,ORD000088,CUS000349,I need help with my account.,Other
+TKT000552,ORD003994,CUS000645,My order arrived late by 47 minutes.,Late Delivery
+TKT000553,ORD002540,CUS000128,I want my money back for this order.,Refund
+TKT000554,ORD000488,CUS000648,Please check my order.,Payment
+TKT000555,ORD001482,CUS001079,One item is missing from my order.,Missing Items
+TKT000556,ORD002638,CUS000092,The food was cold and poor quality.,Food Quality
+TKT000557,ORD003457,CUS000612,The drink I ordered was not delivered.,Missing Items
+TKT000558,ORD001113,CUS000955,Please check my order.,Payment
+TKT000559,ORD003609,CUS001465,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000560,ORD000515,CUS001451,Please check my order.,Payment
+TKT000561,ORD003291,CUS000636,Please check my order.,Refund
+TKT000562,ORD000200,CUS000439,My payment failed but money was deducted.,Payment
+TKT000563,ORD001106,CUS000201,I was charged twice for this order.,Payment
+TKT000564,ORD000911,CUS000158,Please check my order.,Other
+TKT000565,ORD001481,CUS000284,I need help with my account.,Other
+TKT000566,ORD000258,CUS000938,The food was cold and poor quality.,Food Quality
+TKT000567,ORD000135,CUS001078,The drink I ordered was not delivered.,Missing Items
+TKT000568,ORD000459,CUS000187,The food was cold and poor quality.,Food Quality
+TKT000569,ORD001231,CUS001392,My order arrived late by 109 minutes.,Late Delivery
+TKT000570,ORD000932,CUS000019,The food was cold and poor quality.,Food Quality
+TKT000571,ORD002128,CUS001248,My payment failed but money was deducted.,Payment
+TKT000572,ORD002350,CUS000943,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000573,ORD000893,CUS000875,The food was cold and poor quality.,Food Quality
+TKT000574,ORD001746,CUS001026,I need help with my account.,Other
+TKT000575,ORD003116,CUS001344,My payment failed but money was deducted.,Payment
+TKT000576,ORD003283,CUS001434,I want my money back for this order.,Refund
+TKT000577,ORD000084,CUS000970,I need help with my account.,Other
+TKT000578,ORD002748,CUS000411,The drink I ordered was not delivered.,Missing Items
+TKT000579,ORD002474,CUS001095,Please refund my order.,Refund
+TKT000580,ORD003161,CUS000197,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000581,ORD003968,CUS001172,My payment failed but money was deducted.,Payment
+TKT000582,ORD000247,CUS000890,My payment failed but money was deducted.,Payment
+TKT000583,ORD003278,CUS000220,I want my money back for this order.,Refund
+TKT000584,ORD003969,CUS000852,My payment failed but money was deducted.,Payment
+TKT000585,ORD000977,CUS000379,I need help with my account.,Other
+TKT000586,ORD000861,CUS000116,Please refund my order.,Refund
+TKT000587,ORD000165,CUS000074,One item is missing from my order.,Missing Items
+TKT000588,ORD001262,CUS000992,Please update my delivery instructions.,Other
+TKT000589,ORD003439,CUS001443,The food was cold and poor quality.,Food Quality
+TKT000590,ORD002854,CUS001013,My order arrived late by 97 minutes.,Late Delivery
+TKT000591,ORD003063,CUS001345,Please refund my order.,Refund
+TKT000592,ORD003433,CUS001347,I want my money back for this order.,Refund
+TKT000593,ORD000491,CUS001250,My order arrived late by 105 minutes.,Late Delivery
+TKT000594,ORD002142,CUS001497,Please refund my order.,Refund
+TKT000595,ORD002202,CUS000893,I want my money back for this order.,Refund
+TKT000596,ORD002879,CUS001240,One item is missing from my order.,Missing Items
+TKT000597,ORD002506,CUS001462,The food was cold and poor quality.,Food Quality
+TKT000598,ORD000370,CUS000666,My meal was spilled on arrival.,Food Quality
+TKT000599,ORD003503,CUS001027,I need help with my account.,Other
+TKT000600,ORD002259,CUS000317,My payment failed but money was deducted.,Payment
+TKT000601,ORD000629,CUS000581,The drink I ordered was not delivered.,Missing Items
+TKT000602,ORD003897,CUS000166,Please refund my order.,Refund
+TKT000603,ORD001003,CUS000564,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000604,ORD001919,CUS000416,Please refund my order.,Refund
+TKT000605,ORD001468,CUS001470,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000606,ORD002475,CUS000645,One item is missing from my order.,Missing Items
+TKT000607,ORD000313,CUS000607,I need help with my account.,Other
+TKT000608,ORD000525,CUS000405,My payment failed but money was deducted.,Payment
+TKT000609,ORD003548,CUS000776,The food was cold and poor quality.,Food Quality
+TKT000610,ORD003209,CUS000993,I was charged twice for this order.,Payment
+TKT000611,ORD003304,CUS001202,My order arrived late by 62 minutes.,Late Delivery
+TKT000612,ORD002949,CUS000019,Please check my order.,Food Quality
+TKT000613,ORD001480,CUS000111,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000614,ORD001570,CUS000003,My meal was spilled on arrival.,Food Quality
+TKT000615,ORD000208,CUS000184,My payment failed but money was deducted.,Payment
+TKT000616,ORD000298,CUS001325,One item is missing from my order.,Missing Items
+TKT000617,ORD000621,CUS001235,One item is missing from my order.,Missing Items
+TKT000618,ORD000567,CUS001069,I need help with my account.,Other
+TKT000619,ORD001407,CUS000415,The drink I ordered was not delivered.,Missing Items
+TKT000620,ORD003162,CUS001209,I was charged twice for this order.,Payment
+TKT000621,ORD003085,CUS000503,My order arrived late by 45 minutes.,Late Delivery
+TKT000622,ORD002316,CUS000041,I want my money back for this order.,Refund
+TKT000623,ORD003239,CUS000577,My meal was spilled on arrival.,Food Quality
+TKT000624,ORD000318,CUS000885,I was charged twice for this order.,Payment
+TKT000625,ORD001245,CUS000284,My payment failed but money was deducted.,Payment
+TKT000626,ORD003014,CUS000474,My payment failed but money was deducted.,Payment
+TKT000627,ORD003301,CUS000053,Please update my delivery instructions.,Other
+TKT000628,ORD003324,CUS000190,Please check my order.,Missing Items
+TKT000629,ORD001645,CUS000520,Please refund my order.,Refund
+TKT000630,ORD000837,CUS000224,The food was cold and poor quality.,Food Quality
+TKT000631,ORD003181,CUS000930,My payment failed but money was deducted.,Payment
+TKT000632,ORD001547,CUS000700,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000633,ORD003742,CUS000614,My order arrived late by 55 minutes.,Late Delivery
+TKT000634,ORD003352,CUS000276,My order arrived late by 68 minutes.,Late Delivery
+TKT000635,ORD002715,CUS001167,My meal was spilled on arrival.,Food Quality
+TKT000636,ORD001882,CUS000949,Please update my delivery instructions.,Other
+TKT000637,ORD000904,CUS001141,The food was cold and poor quality.,Food Quality
+TKT000638,ORD000902,CUS001356,Please update my delivery instructions.,Other
+TKT000639,ORD003154,CUS000527,The food was cold and poor quality.,Food Quality
+TKT000640,ORD002011,CUS000901,The food was cold and poor quality.,Food Quality
+TKT000641,ORD003226,CUS001476,My payment failed but money was deducted.,Payment
+TKT000642,ORD000872,CUS001218,I need help with my account.,Other
+TKT000643,ORD000782,CUS001396,I need help with my account.,Other
+TKT000644,ORD001318,CUS000597,I want my money back for this order.,Refund
+TKT000645,ORD002256,CUS001006,The food was cold and poor quality.,Food Quality
+TKT000646,ORD001283,CUS000613,I was charged twice for this order.,Payment
+TKT000647,ORD002763,CUS000206,The drink I ordered was not delivered.,Missing Items
+TKT000648,ORD003450,CUS000277,The drink I ordered was not delivered.,Missing Items
+TKT000649,ORD003485,CUS000837,My meal was spilled on arrival.,Food Quality
+TKT000650,ORD003097,CUS000066,My meal was spilled on arrival.,Food Quality
+TKT000651,ORD001699,CUS000088,I need help with my account.,Other
+TKT000652,ORD002024,CUS001054,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000653,ORD001766,CUS000638,The drink I ordered was not delivered.,Missing Items
+TKT000654,ORD001952,CUS001388,Please update my delivery instructions.,Other
+TKT000655,ORD003806,CUS000377,The food was cold and poor quality.,Food Quality
+TKT000656,ORD000751,CUS000539,Please refund my order.,Refund
+TKT000657,ORD003270,CUS001453,Please update my delivery instructions.,Other
+TKT000658,ORD003373,CUS000902,My payment failed but money was deducted.,Payment
+TKT000659,ORD001651,CUS000590,The food was cold and poor quality.,Food Quality
+TKT000660,ORD002084,CUS000111,I was charged twice for this order.,Payment
+TKT000661,ORD003863,CUS000600,One item is missing from my order.,Missing Items
+TKT000662,ORD003258,CUS001498,I want my money back for this order.,Refund
+TKT000663,ORD000624,CUS000045,One item is missing from my order.,Missing Items
+TKT000664,ORD001893,CUS000506,My order arrived late by 94 minutes.,Late Delivery
+TKT000665,ORD002140,CUS000474,I was charged twice for this order.,Payment
+TKT000666,ORD002621,CUS000175,The drink I ordered was not delivered.,Missing Items
+TKT000667,ORD000496,CUS000642,The drink I ordered was not delivered.,Missing Items
+TKT000668,ORD000067,CUS001488,The drink I ordered was not delivered.,Missing Items
+TKT000669,ORD003271,CUS000514,I want my money back for this order.,Refund
+TKT000670,ORD002822,CUS001211,I want my money back for this order.,Refund
+TKT000671,ORD002766,CUS001111,Please refund my order.,Refund
+TKT000672,ORD002180,CUS000698,My order arrived late by 18 minutes.,Late Delivery
+TKT000673,ORD001403,CUS001362,I want my money back for this order.,Refund
+TKT000674,ORD002983,CUS000001,I need help with my account.,Other
+TKT000675,ORD002828,CUS001212,I was charged twice for this order.,Payment
+TKT000676,ORD001462,CUS000745,One item is missing from my order.,Missing Items
+TKT000677,ORD001449,CUS001439,I need help with my account.,Other
+TKT000678,ORD000306,CUS000631,The drink I ordered was not delivered.,Missing Items
+TKT000679,ORD000269,CUS001365,Please refund my order.,Refund
+TKT000680,ORD002049,CUS000114,My payment failed but money was deducted.,Payment
+TKT000681,ORD000484,CUS000577,My meal was spilled on arrival.,Food Quality
+TKT000682,ORD001073,CUS000032,My payment failed but money was deducted.,Payment
+TKT000683,ORD000458,CUS000884,I need help with my account.,Other
+TKT000684,ORD002260,CUS000667,My order arrived late by 24 minutes.,Late Delivery
+TKT000685,ORD003023,CUS000478,My meal was spilled on arrival.,Food Quality
+TKT000686,ORD000632,CUS000457,The drink I ordered was not delivered.,Missing Items
+TKT000687,ORD002424,CUS000868,Please check my order.,Late Delivery
+TKT000688,ORD000116,CUS001135,My order arrived late by 99 minutes.,Late Delivery
+TKT000689,ORD001869,CUS001075,I want my money back for this order.,Refund
+TKT000690,ORD002801,CUS000507,I need help with my order.,Refund
+TKT000691,ORD003215,CUS000583,Please check my order.,Refund
+TKT000692,ORD003746,CUS000224,I was charged twice for this order.,Payment
+TKT000693,ORD000783,CUS000416,I was charged twice for this order.,Payment
+TKT000694,ORD000027,CUS000504,One item is missing from my order.,Missing Items
+TKT000695,ORD001424,CUS000358,My meal was spilled on arrival.,Food Quality
+TKT000696,ORD002768,CUS000354,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000697,ORD000210,CUS000185,My meal was spilled on arrival.,Food Quality
+TKT000698,ORD001284,CUS001119,The food was cold and poor quality.,Food Quality
+TKT000699,ORD001085,CUS000381,Please update my delivery instructions.,Other
+TKT000700,ORD000519,CUS000081,Please check my order.,Payment
+TKT000701,ORD000378,CUS000839,I need help with my account.,Other
+TKT000702,ORD002831,CUS001369,Please check my order.,Food Quality
+TKT000703,ORD000358,CUS000460,The drink I ordered was not delivered.,Missing Items
+TKT000704,ORD001832,CUS000237,I need help with my account.,Other
+TKT000705,ORD001356,CUS000429,I need help with my order.,Other
+TKT000706,ORD003482,CUS000463,One item is missing from my order.,Missing Items
+TKT000707,ORD002264,CUS000266,Please check my order.,Food Quality
+TKT000708,ORD003946,CUS000330,Please update my delivery instructions.,Other
+TKT000709,ORD000420,CUS001243,My order arrived late by 55 minutes.,Late Delivery
+TKT000710,ORD001364,CUS000376,Please update my delivery instructions.,Other
+TKT000711,ORD003354,CUS001311,Please update my delivery instructions.,Other
+TKT000712,ORD001292,CUS001058,I was charged twice for this order.,Payment
+TKT000713,ORD001023,CUS000861,Please refund my order.,Refund
+TKT000714,ORD002407,CUS000182,I need help with my account.,Other
+TKT000715,ORD003771,CUS001390,I was charged twice for this order.,Payment
+TKT000716,ORD003250,CUS000976,I need help with my account.,Other
+TKT000717,ORD003674,CUS001493,One item is missing from my order.,Missing Items
+TKT000718,ORD002486,CUS000436,Please refund my order.,Refund
+TKT000719,ORD001495,CUS001254,The drink I ordered was not delivered.,Missing Items
+TKT000720,ORD002236,CUS001190,My order arrived late by 102 minutes.,Late Delivery
+TKT000721,ORD003564,CUS001137,I need help with my account.,Other
+TKT000722,ORD003805,CUS000297,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000723,ORD003335,CUS001380,The drink I ordered was not delivered.,Missing Items
+TKT000724,ORD002641,CUS000495,Please refund my order.,Refund
+TKT000725,ORD002490,CUS001341,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000726,ORD003055,CUS000827,I was charged twice for this order.,Payment
+TKT000727,ORD001111,CUS001323,One item is missing from my order.,Missing Items
+TKT000728,ORD003424,CUS000372,My meal was spilled on arrival.,Food Quality
+TKT000729,ORD001871,CUS001333,My order arrived late by 101 minutes.,Late Delivery
+TKT000730,ORD001412,CUS001055,One item is missing from my order.,Missing Items
+TKT000731,ORD003931,CUS001297,Please refund my order.,Refund
+TKT000732,ORD003843,CUS001236,Please refund my order.,Refund
+TKT000733,ORD001863,CUS001291,The drink I ordered was not delivered.,Missing Items
+TKT000734,ORD000229,CUS000875,The drink I ordered was not delivered.,Missing Items
+TKT000735,ORD000535,CUS000601,My payment failed but money was deducted.,Payment
+TKT000736,ORD003507,CUS000090,I need help with my order.,Other
+TKT000737,ORD001372,CUS001249,I need help with my account.,Other
+TKT000738,ORD001058,CUS000298,The drink I ordered was not delivered.,Missing Items
+TKT000739,ORD003872,CUS001367,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000740,ORD002872,CUS000334,The food was cold and poor quality.,Food Quality
+TKT000741,ORD000120,CUS000922,Please refund my order.,Refund
+TKT000742,ORD001911,CUS000314,Please refund my order.,Refund
+TKT000743,ORD003438,CUS000160,The food was cold and poor quality.,Food Quality
+TKT000744,ORD000433,CUS000881,Please update my delivery instructions.,Other
+TKT000745,ORD002791,CUS000156,I need help with my account.,Other
+TKT000746,ORD000468,CUS000613,My meal was spilled on arrival.,Food Quality
+TKT000747,ORD001297,CUS000895,My payment failed but money was deducted.,Payment
+TKT000748,ORD001517,CUS000072,Please check my order.,Refund
+TKT000749,ORD000824,CUS000720,Please refund my order.,Refund
+TKT000750,ORD001117,CUS000399,My order arrived late by 21 minutes.,Late Delivery
+TKT000751,ORD003949,CUS000149,I was charged twice for this order.,Payment
+TKT000752,ORD001111,CUS001323,The drink I ordered was not delivered.,Missing Items
+TKT000753,ORD000884,CUS000738,The food was cold and poor quality.,Food Quality
+TKT000754,ORD000935,CUS001230,My order arrived late by 114 minutes.,Late Delivery
+TKT000755,ORD002153,CUS001131,My meal was spilled on arrival.,Food Quality
+TKT000756,ORD003666,CUS000119,I want my money back for this order.,Refund
+TKT000757,ORD003008,CUS000193,My meal was spilled on arrival.,Food Quality
+TKT000758,ORD000267,CUS000747,Please check my order.,Late Delivery
+TKT000759,ORD000957,CUS000071,My payment failed but money was deducted.,Payment
+TKT000760,ORD002334,CUS001363,The food was cold and poor quality.,Food Quality
+TKT000761,ORD002671,CUS000314,I need help with my account.,Other
+TKT000762,ORD001048,CUS000654,I was charged twice for this order.,Payment
+TKT000763,ORD001449,CUS001439,The food was cold and poor quality.,Food Quality
+TKT000764,ORD003666,CUS000119,I was charged twice for this order.,Payment
+TKT000765,ORD001239,CUS001202,I need help with my order.,Other
+TKT000766,ORD001155,CUS000103,I need help with my account.,Other
+TKT000767,ORD003335,CUS001380,The food was cold and poor quality.,Food Quality
+TKT000768,ORD001743,CUS001176,My order arrived late by 69 minutes.,Late Delivery
+TKT000769,ORD003329,CUS001391,I want my money back for this order.,Refund
+TKT000770,ORD002583,CUS000180,Please check my order.,Other
+TKT000771,ORD000359,CUS001015,I need help with my account.,Other
+TKT000772,ORD000641,CUS000396,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000773,ORD000809,CUS000618,I need help with my order.,Food Quality
+TKT000774,ORD001022,CUS000656,Please update my delivery instructions.,Other
+TKT000775,ORD003394,CUS001338,My payment failed but money was deducted.,Payment
+TKT000776,ORD001307,CUS001176,My payment failed but money was deducted.,Payment
+TKT000777,ORD002595,CUS000923,Please check my order.,Refund
+TKT000778,ORD000986,CUS000506,One item is missing from my order.,Missing Items
+TKT000779,ORD003664,CUS001031,Please update my delivery instructions.,Other
+TKT000780,ORD000538,CUS000853,One item is missing from my order.,Missing Items
+TKT000781,ORD002286,CUS001476,I need help with my account.,Other
+TKT000782,ORD000424,CUS000123,My meal was spilled on arrival.,Food Quality
+TKT000783,ORD001682,CUS000088,One item is missing from my order.,Missing Items
+TKT000784,ORD000445,CUS000344,The food was cold and poor quality.,Food Quality
+TKT000785,ORD000381,CUS001082,Please update my delivery instructions.,Other
+TKT000786,ORD000560,CUS000419,I was charged twice for this order.,Payment
+TKT000787,ORD001277,CUS000584,My order arrived late by 99 minutes.,Late Delivery
+TKT000788,ORD002216,CUS000279,One item is missing from my order.,Missing Items
+TKT000789,ORD001283,CUS000613,My order arrived late by 56 minutes.,Late Delivery
+TKT000790,ORD003486,CUS000068,I need help with my order.,Late Delivery
+TKT000791,ORD003235,CUS000503,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000792,ORD000592,CUS000806,One item is missing from my order.,Missing Items
+TKT000793,ORD003378,CUS001471,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000794,ORD000947,CUS000878,Please check my order.,Missing Items
+TKT000795,ORD002418,CUS000618,My payment failed but money was deducted.,Payment
+TKT000796,ORD000875,CUS000873,Please check my order.,Other
+TKT000797,ORD001685,CUS000896,I need help with my order.,Missing Items
+TKT000798,ORD002166,CUS000580,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000799,ORD001383,CUS001338,My order arrived late by 78 minutes.,Late Delivery
+TKT000800,ORD001433,CUS000131,Please refund my order.,Refund
+TKT000801,ORD000231,CUS000211,The food was cold and poor quality.,Food Quality
+TKT000802,ORD003479,CUS000843,My order arrived late by 66 minutes.,Late Delivery
+TKT000803,ORD002114,CUS000546,I was charged twice for this order.,Payment
+TKT000804,ORD001382,CUS000895,My order arrived late by 32 minutes.,Late Delivery
+TKT000805,ORD002584,CUS000846,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000806,ORD000547,CUS000501,I want my money back for this order.,Refund
+TKT000807,ORD002207,CUS000750,One item is missing from my order.,Missing Items
+TKT000808,ORD003185,CUS000830,My meal was spilled on arrival.,Food Quality
+TKT000809,ORD000154,CUS001008,The drink I ordered was not delivered.,Missing Items
+TKT000810,ORD001777,CUS001290,I was charged twice for this order.,Payment
+TKT000811,ORD002158,CUS000784,My meal was spilled on arrival.,Food Quality
+TKT000812,ORD001960,CUS000796,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000813,ORD000960,CUS000392,I was charged twice for this order.,Payment
+TKT000814,ORD001435,CUS001358,My payment failed but money was deducted.,Payment
+TKT000815,ORD001527,CUS000427,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000816,ORD000473,CUS001189,The drink I ordered was not delivered.,Missing Items
+TKT000817,ORD001663,CUS001064,My payment failed but money was deducted.,Payment
+TKT000818,ORD000699,CUS001304,Please update my delivery instructions.,Other
+TKT000819,ORD000230,CUS000066,My payment failed but money was deducted.,Payment
+TKT000820,ORD001139,CUS000800,The food was cold and poor quality.,Food Quality
+TKT000821,ORD003373,CUS000902,Please check my order.,Late Delivery
+TKT000822,ORD003224,CUS000804,One item is missing from my order.,Missing Items
+TKT000823,ORD001805,CUS001090,I need help with my account.,Other
+TKT000824,ORD001288,CUS001409,My payment failed but money was deducted.,Payment
+TKT000825,ORD003088,CUS000306,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000826,ORD003930,CUS001198,Please update my delivery instructions.,Other
+TKT000827,ORD003918,CUS000763,Please refund my order.,Refund
+TKT000828,ORD000463,CUS001060,Please refund my order.,Refund
+TKT000829,ORD003931,CUS001297,My meal was spilled on arrival.,Food Quality
+TKT000830,ORD000045,CUS001239,The drink I ordered was not delivered.,Missing Items
+TKT000831,ORD000425,CUS000604,Please check my order.,Other
+TKT000832,ORD002683,CUS000206,My payment failed but money was deducted.,Payment
+TKT000833,ORD001364,CUS000376,My order arrived late by 23 minutes.,Late Delivery
+TKT000834,ORD002570,CUS000536,Please refund my order.,Refund
+TKT000835,ORD001130,CUS001318,My meal was spilled on arrival.,Food Quality
+TKT000836,ORD000430,CUS001065,The drink I ordered was not delivered.,Missing Items
+TKT000837,ORD000097,CUS000742,One item is missing from my order.,Missing Items
+TKT000838,ORD003114,CUS000283,The drink I ordered was not delivered.,Missing Items
+TKT000839,ORD000322,CUS001329,My meal was spilled on arrival.,Food Quality
+TKT000840,ORD002551,CUS000550,Please update my delivery instructions.,Other
+TKT000841,ORD001531,CUS001126,One item is missing from my order.,Missing Items
+TKT000842,ORD001334,CUS000496,I need help with my account.,Other
+TKT000843,ORD002809,CUS000106,I was charged twice for this order.,Payment
+TKT000844,ORD000172,CUS001452,I want my money back for this order.,Refund
+TKT000845,ORD001702,CUS001082,The food was cold and poor quality.,Food Quality
+TKT000846,ORD002172,CUS000296,One item is missing from my order.,Missing Items
+TKT000847,ORD001105,CUS001183,Please refund my order.,Refund
+TKT000848,ORD000345,CUS000670,Please check my order.,Refund
+TKT000849,ORD003347,CUS000361,One item is missing from my order.,Missing Items
+TKT000850,ORD003997,CUS001390,My meal was spilled on arrival.,Food Quality
+TKT000851,ORD001572,CUS001275,One item is missing from my order.,Missing Items
+TKT000852,ORD000283,CUS000691,My meal was spilled on arrival.,Food Quality
+TKT000853,ORD002281,CUS000474,Please update my delivery instructions.,Other
+TKT000854,ORD000872,CUS001218,Please update my delivery instructions.,Other
+TKT000855,ORD000548,CUS000134,My payment failed but money was deducted.,Payment
+TKT000856,ORD002930,CUS000761,The food was cold and poor quality.,Food Quality
+TKT000857,ORD002875,CUS001469,My payment failed but money was deducted.,Payment
+TKT000858,ORD003329,CUS001391,My payment failed but money was deducted.,Payment
+TKT000859,ORD000626,CUS000340,One item is missing from my order.,Missing Items
+TKT000860,ORD000172,CUS001452,I was charged twice for this order.,Payment
+TKT000861,ORD002091,CUS000519,I was charged twice for this order.,Payment
+TKT000862,ORD003077,CUS001274,Please update my delivery instructions.,Other
+TKT000863,ORD001549,CUS000720,The drink I ordered was not delivered.,Missing Items
+TKT000864,ORD002587,CUS001182,Please update my delivery instructions.,Other
+TKT000865,ORD003178,CUS000682,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000866,ORD003953,CUS001031,The drink I ordered was not delivered.,Missing Items
+TKT000867,ORD000135,CUS001078,My order arrived late by 5 minutes.,Late Delivery
+TKT000868,ORD002342,CUS000942,I want my money back for this order.,Refund
+TKT000869,ORD003166,CUS000106,The drink I ordered was not delivered.,Missing Items
+TKT000870,ORD001845,CUS001045,I need help with my account.,Other
+TKT000871,ORD000845,CUS000271,The food was cold and poor quality.,Food Quality
+TKT000872,ORD002558,CUS000466,My payment failed but money was deducted.,Payment
+TKT000873,ORD003868,CUS000145,My order arrived late by 82 minutes.,Late Delivery
+TKT000874,ORD002607,CUS001357,Please refund my order.,Refund
+TKT000875,ORD000069,CUS001462,Please update my delivery instructions.,Other
+TKT000876,ORD003654,CUS000450,My order arrived late by 91 minutes.,Late Delivery
+TKT000877,ORD002611,CUS000838,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000878,ORD001742,CUS000538,My payment failed but money was deducted.,Payment
+TKT000879,ORD000728,CUS000372,I need help with my account.,Other
+TKT000880,ORD000229,CUS000875,The drink I ordered was not delivered.,Missing Items
+TKT000881,ORD000277,CUS000812,I need help with my account.,Other
+TKT000882,ORD001818,CUS000975,Please update my delivery instructions.,Other
+TKT000883,ORD002736,CUS000327,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000884,ORD003758,CUS000594,I need help with my account.,Other
+TKT000885,ORD002036,CUS001340,One item is missing from my order.,Missing Items
+TKT000886,ORD003436,CUS000837,Please check my order.,Refund
+TKT000887,ORD001802,CUS000913,One item is missing from my order.,Missing Items
+TKT000888,ORD002615,CUS000882,Please update my delivery instructions.,Other
+TKT000889,ORD002271,CUS000635,My meal was spilled on arrival.,Food Quality
+TKT000890,ORD000502,CUS001341,My payment failed but money was deducted.,Payment
+TKT000891,ORD003895,CUS000763,My order arrived late by 58 minutes.,Late Delivery
+TKT000892,ORD002506,CUS001462,I need help with my order.,Missing Items
+TKT000893,ORD002511,CUS001360,One item is missing from my order.,Missing Items
+TKT000894,ORD002142,CUS001497,The food was cold and poor quality.,Food Quality
+TKT000895,ORD001233,CUS000580,I need help with my account.,Other
+TKT000896,ORD001805,CUS001090,My payment failed but money was deducted.,Payment
+TKT000897,ORD003261,CUS000914,Please refund my order.,Refund
+TKT000898,ORD001192,CUS000854,One item is missing from my order.,Missing Items
+TKT000899,ORD000378,CUS000839,I need help with my account.,Other
+TKT000900,ORD002085,CUS000308,Please check my order.,Refund
+TKT000901,ORD001554,CUS000061,My order arrived late by 85 minutes.,Late Delivery
+TKT000902,ORD003926,CUS000806,Please check my order.,Payment
+TKT000903,ORD003668,CUS000933,One item is missing from my order.,Missing Items
+TKT000904,ORD001567,CUS000538,The drink I ordered was not delivered.,Missing Items
+TKT000905,ORD001052,CUS000114,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000906,ORD000295,CUS001430,My payment failed but money was deducted.,Payment
+TKT000907,ORD002373,CUS000800,The food was cold and poor quality.,Food Quality
+TKT000908,ORD001848,CUS000176,My meal was spilled on arrival.,Food Quality
+TKT000909,ORD003234,CUS001425,I was charged twice for this order.,Payment
+TKT000910,ORD001764,CUS000057,The food was cold and poor quality.,Food Quality
+TKT000911,ORD002867,CUS000673,One item is missing from my order.,Missing Items
+TKT000912,ORD000905,CUS000217,One item is missing from my order.,Missing Items
+TKT000913,ORD001252,CUS000276,One item is missing from my order.,Missing Items
+TKT000914,ORD002202,CUS000893,Please update my delivery instructions.,Other
+TKT000915,ORD001971,CUS001105,Please refund my order.,Refund
+TKT000916,ORD001951,CUS000542,The drink I ordered was not delivered.,Missing Items
+TKT000917,ORD002836,CUS001331,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000918,ORD001347,CUS000833,My payment failed but money was deducted.,Payment
+TKT000919,ORD003682,CUS000090,The food was cold and poor quality.,Food Quality
+TKT000920,ORD002130,CUS000467,The drink I ordered was not delivered.,Missing Items
+TKT000921,ORD000643,CUS000661,The drink I ordered was not delivered.,Missing Items
+TKT000922,ORD001058,CUS000298,I was charged twice for this order.,Payment
+TKT000923,ORD003585,CUS000076,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000924,ORD000394,CUS000889,I want my money back for this order.,Refund
+TKT000925,ORD000030,CUS000671,My meal was spilled on arrival.,Food Quality
+TKT000926,ORD003458,CUS001154,Please update my delivery instructions.,Other
+TKT000927,ORD003092,CUS001368,The food was cold and poor quality.,Food Quality
+TKT000928,ORD003887,CUS000383,Please refund my order.,Refund
+TKT000929,ORD002015,CUS001305,Please update my delivery instructions.,Other
+TKT000930,ORD001121,CUS001315,Please check my order.,Food Quality
+TKT000931,ORD003705,CUS001481,Please update my delivery instructions.,Other
+TKT000932,ORD002439,CUS001026,Please refund my order.,Refund
+TKT000933,ORD000577,CUS000543,The delivery is delayed; when will it arrive?,Late Delivery
+TKT000934,ORD002932,CUS000402,Please update my delivery instructions.,Other
+TKT000935,ORD000438,CUS001309,Please update my delivery instructions.,Other
+TKT000936,ORD002313,CUS001064,I want my money back for this order.,Refund
+TKT000937,ORD003066,CUS001043,My order arrived late by 49 minutes.,Late Delivery
+TKT000938,ORD001040,CUS001205,The food was cold and poor quality.,Food Quality
+TKT000939,ORD000222,CUS000397,The food was cold and poor quality.,Food Quality
+TKT000940,ORD000359,CUS001015,I was charged twice for this order.,Payment
+TKT000941,ORD000261,CUS000296,I need help with my order.,Other
+TKT000942,ORD002113,CUS000413,One item is missing from my order.,Missing Items
+TKT000943,ORD001969,CUS000635,Please update my delivery instructions.,Other
+TKT000944,ORD000161,CUS000564,Please check my order.,Food Quality
+TKT000945,ORD002319,CUS000673,I need help with my order.,Payment
+TKT000946,ORD003798,CUS001403,Please update my delivery instructions.,Other
+TKT000947,ORD002033,CUS000932,My meal was spilled on arrival.,Food Quality
+TKT000948,ORD003938,CUS001049,My order arrived late by 77 minutes.,Late Delivery
+TKT000949,ORD002735,CUS000266,Please update my delivery instructions.,Other
+TKT000950,ORD002707,CUS001095,My payment failed but money was deducted.,Payment
+TKT000951,ORD002905,CUS001014,My meal was spilled on arrival.,Food Quality
+TKT000952,ORD003594,CUS000294,I need help with my order.,Food Quality
+TKT000953,ORD003177,CUS000372,I want my money back for this order.,Refund
+TKT000954,ORD001555,CUS001126,My payment failed but money was deducted.,Payment
+TKT000955,ORD003797,CUS000638,I want my money back for this order.,Refund
+TKT000956,ORD003082,CUS000461,I was charged twice for this order.,Payment
+TKT000957,ORD001057,CUS000049,My payment failed but money was deducted.,Payment
+TKT000958,ORD000669,CUS000664,One item is missing from my order.,Missing Items
+TKT000959,ORD002210,CUS000176,One item is missing from my order.,Missing Items
+TKT000960,ORD001994,CUS000849,The drink I ordered was not delivered.,Missing Items
+TKT000961,ORD003268,CUS000548,I was charged twice for this order.,Payment
+TKT000962,ORD002604,CUS001326,I want my money back for this order.,Refund
+TKT000963,ORD003868,CUS000145,Please refund my order.,Refund
+TKT000964,ORD003616,CUS000414,I want my money back for this order.,Refund
+TKT000965,ORD000849,CUS000018,Please refund my order.,Refund
+TKT000966,ORD001255,CUS000436,One item is missing from my order.,Missing Items
+TKT000967,ORD000124,CUS000669,I need help with my account.,Other
+TKT000968,ORD002445,CUS001210,My order arrived late by 82 minutes.,Late Delivery
+TKT000969,ORD003723,CUS000729,Please update my delivery instructions.,Other
+TKT000970,ORD000530,CUS000255,I need help with my order.,Late Delivery
+TKT000971,ORD003470,CUS000316,Please refund my order.,Refund
+TKT000972,ORD003552,CUS001181,One item is missing from my order.,Missing Items
+TKT000973,ORD003855,CUS000569,Please update my delivery instructions.,Other
+TKT000974,ORD000184,CUS001314,One item is missing from my order.,Missing Items
+TKT000975,ORD000388,CUS000737,I was charged twice for this order.,Payment
+TKT000976,ORD002176,CUS000468,My order arrived late by 80 minutes.,Late Delivery
+TKT000977,ORD000101,CUS001241,I need help with my order.,Late Delivery
+TKT000978,ORD000204,CUS001430,Please check my order.,Late Delivery
+TKT000979,ORD000227,CUS000110,I was charged twice for this order.,Payment
+TKT000980,ORD001920,CUS000158,My order arrived late by 43 minutes.,Late Delivery
+TKT000981,ORD001291,CUS000855,My order arrived late by 117 minutes.,Late Delivery
+TKT000982,ORD000839,CUS001289,Please update my delivery instructions.,Other
+TKT000983,ORD001846,CUS000948,I was charged twice for this order.,Payment
+TKT000984,ORD000317,CUS000310,One item is missing from my order.,Missing Items
+TKT000985,ORD003498,CUS000497,My meal was spilled on arrival.,Food Quality
+TKT000986,ORD001140,CUS000553,The drink I ordered was not delivered.,Missing Items
+TKT000987,ORD001528,CUS000131,Please check my order.,Food Quality
+TKT000988,ORD002226,CUS000072,I was charged twice for this order.,Payment
+TKT000989,ORD001595,CUS001432,Please update my delivery instructions.,Other
+TKT000990,ORD001560,CUS001389,My payment failed but money was deducted.,Payment
+TKT000991,ORD000057,CUS000752,I want my money back for this order.,Refund
+TKT000992,ORD003662,CUS000842,I need help with my account.,Other
+TKT000993,ORD002721,CUS000382,I was charged twice for this order.,Payment
+TKT000994,ORD000751,CUS000539,My order arrived late by 53 minutes.,Late Delivery
+TKT000995,ORD000732,CUS001123,I need help with my account.,Other
+TKT000996,ORD002206,CUS001495,The food was cold and poor quality.,Food Quality
+TKT000997,ORD000050,CUS001351,Please update my delivery instructions.,Other
+TKT000998,ORD001818,CUS000975,My order arrived late by 39 minutes.,Late Delivery
+TKT000999,ORD001253,CUS000885,I need help with my account.,Other
+TKT001000,ORD001731,CUS000756,My order arrived late by 89 minutes.,Late Delivery
+TKT001001,ORD000016,CUS000757,The food was cold and poor quality.,Food Quality
+TKT001002,ORD000079,CUS000078,The drink I ordered was not delivered.,Missing Items
+TKT001003,ORD001431,CUS000921,Please update my delivery instructions.,Other
+TKT001004,ORD003942,CUS001498,I want my money back for this order.,Refund
+TKT001005,ORD002681,CUS001134,I need help with my order.,Late Delivery
+TKT001006,ORD000857,CUS000385,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001007,ORD002962,CUS000449,I want my money back for this order.,Refund
+TKT001008,ORD000195,CUS001326,I was charged twice for this order.,Payment
+TKT001009,ORD001454,CUS001205,One item is missing from my order.,Missing Items
+TKT001010,ORD000658,CUS001140,I was charged twice for this order.,Payment
+TKT001011,ORD002916,CUS000687,I need help with my account.,Other
+TKT001012,ORD000929,CUS000887,My payment failed but money was deducted.,Payment
+TKT001013,ORD002596,CUS000778,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001014,ORD002245,CUS001212,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001015,ORD003164,CUS000313,I was charged twice for this order.,Payment
+TKT001016,ORD002847,CUS000196,The drink I ordered was not delivered.,Missing Items
+TKT001017,ORD000027,CUS000504,The food was cold and poor quality.,Food Quality
+TKT001018,ORD003687,CUS001434,I want my money back for this order.,Refund
+TKT001019,ORD001493,CUS000929,I need help with my account.,Other
+TKT001020,ORD000890,CUS001145,One item is missing from my order.,Missing Items
+TKT001021,ORD002492,CUS000398,The drink I ordered was not delivered.,Missing Items
+TKT001022,ORD003675,CUS001464,The drink I ordered was not delivered.,Missing Items
+TKT001023,ORD000644,CUS000635,Please refund my order.,Refund
+TKT001024,ORD003246,CUS001256,Please refund my order.,Refund
+TKT001025,ORD002656,CUS000898,Please update my delivery instructions.,Other
+TKT001026,ORD002105,CUS001436,I need help with my account.,Other
+TKT001027,ORD002443,CUS001064,My order arrived late by 46 minutes.,Late Delivery
+TKT001028,ORD003446,CUS001321,The drink I ordered was not delivered.,Missing Items
+TKT001029,ORD000951,CUS000679,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001030,ORD003617,CUS001049,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001031,ORD000891,CUS000960,Please update my delivery instructions.,Other
+TKT001032,ORD002230,CUS000429,Please update my delivery instructions.,Other
+TKT001033,ORD003150,CUS000502,My meal was spilled on arrival.,Food Quality
+TKT001034,ORD002400,CUS001293,The drink I ordered was not delivered.,Missing Items
+TKT001035,ORD001769,CUS000136,Please update my delivery instructions.,Other
+TKT001036,ORD002497,CUS001003,My payment failed but money was deducted.,Payment
+TKT001037,ORD000363,CUS001420,I was charged twice for this order.,Payment
+TKT001038,ORD001572,CUS001275,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001039,ORD002117,CUS000667,My meal was spilled on arrival.,Food Quality
+TKT001040,ORD003343,CUS000732,The drink I ordered was not delivered.,Missing Items
+TKT001041,ORD001671,CUS000454,Please update my delivery instructions.,Other
+TKT001042,ORD000829,CUS001355,My payment failed but money was deducted.,Payment
+TKT001043,ORD000662,CUS000117,My meal was spilled on arrival.,Food Quality
+TKT001044,ORD003010,CUS000170,Please refund my order.,Refund
+TKT001045,ORD000785,CUS000429,Please refund my order.,Refund
+TKT001046,ORD003151,CUS000694,My payment failed but money was deducted.,Payment
+TKT001047,ORD001179,CUS001397,The food was cold and poor quality.,Food Quality
+TKT001048,ORD001726,CUS000678,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001049,ORD000330,CUS001000,The drink I ordered was not delivered.,Missing Items
+TKT001050,ORD003918,CUS000763,I need help with my account.,Other
+TKT001051,ORD001382,CUS000895,Please refund my order.,Refund
+TKT001052,ORD002218,CUS000446,My payment failed but money was deducted.,Payment
+TKT001053,ORD002346,CUS001372,The drink I ordered was not delivered.,Missing Items
+TKT001054,ORD003574,CUS000006,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001055,ORD001581,CUS000248,Please check my order.,Other
+TKT001056,ORD000754,CUS001128,Please update my delivery instructions.,Other
+TKT001057,ORD002359,CUS000731,I was charged twice for this order.,Payment
+TKT001058,ORD000354,CUS000486,I want my money back for this order.,Refund
+TKT001059,ORD001545,CUS000586,I need help with my account.,Other
+TKT001060,ORD003638,CUS000008,Please refund my order.,Refund
+TKT001061,ORD003620,CUS000338,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001062,ORD001659,CUS000803,One item is missing from my order.,Missing Items
+TKT001063,ORD003204,CUS000735,I was charged twice for this order.,Payment
+TKT001064,ORD003467,CUS001379,I need help with my order.,Payment
+TKT001065,ORD001395,CUS000712,My meal was spilled on arrival.,Food Quality
+TKT001066,ORD002576,CUS000191,One item is missing from my order.,Missing Items
+TKT001067,ORD003501,CUS001293,My meal was spilled on arrival.,Food Quality
+TKT001068,ORD002628,CUS001064,Please check my order.,Refund
+TKT001069,ORD002051,CUS000964,The food was cold and poor quality.,Food Quality
+TKT001070,ORD003753,CUS000604,I was charged twice for this order.,Payment
+TKT001071,ORD000322,CUS001329,My meal was spilled on arrival.,Food Quality
+TKT001072,ORD003934,CUS001011,I need help with my order.,Food Quality
+TKT001073,ORD000813,CUS000487,I was charged twice for this order.,Payment
+TKT001074,ORD003926,CUS000806,One item is missing from my order.,Missing Items
+TKT001075,ORD003183,CUS000381,I need help with my order.,Other
+TKT001076,ORD002772,CUS000431,The food was cold and poor quality.,Food Quality
+TKT001077,ORD002267,CUS001171,My payment failed but money was deducted.,Payment
+TKT001078,ORD003374,CUS000560,Please refund my order.,Refund
+TKT001079,ORD001486,CUS001045,My payment failed but money was deducted.,Payment
+TKT001080,ORD003548,CUS000776,The food was cold and poor quality.,Food Quality
+TKT001081,ORD001609,CUS000706,The drink I ordered was not delivered.,Missing Items
+TKT001082,ORD002359,CUS000731,The drink I ordered was not delivered.,Missing Items
+TKT001083,ORD001899,CUS000610,Please update my delivery instructions.,Other
+TKT001084,ORD002494,CUS000624,Please refund my order.,Refund
+TKT001085,ORD002566,CUS000162,The food was cold and poor quality.,Food Quality
+TKT001086,ORD001903,CUS001131,The food was cold and poor quality.,Food Quality
+TKT001087,ORD002699,CUS000057,Please refund my order.,Refund
+TKT001088,ORD003566,CUS001380,I want my money back for this order.,Refund
+TKT001089,ORD001731,CUS000756,One item is missing from my order.,Missing Items
+TKT001090,ORD003015,CUS000339,My order arrived late by 90 minutes.,Late Delivery
+TKT001091,ORD002965,CUS000268,My order arrived late by 103 minutes.,Late Delivery
+TKT001092,ORD003609,CUS001465,Please refund my order.,Refund
+TKT001093,ORD000371,CUS000390,The drink I ordered was not delivered.,Missing Items
+TKT001094,ORD002140,CUS000474,One item is missing from my order.,Missing Items
+TKT001095,ORD001693,CUS001188,The drink I ordered was not delivered.,Missing Items
+TKT001096,ORD001879,CUS000456,I want my money back for this order.,Refund
+TKT001097,ORD001260,CUS000238,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001098,ORD000644,CUS000635,Please update my delivery instructions.,Other
+TKT001099,ORD002924,CUS001453,My payment failed but money was deducted.,Payment
+TKT001100,ORD002945,CUS000979,One item is missing from my order.,Missing Items
+TKT001101,ORD001985,CUS000649,Please refund my order.,Refund
+TKT001102,ORD003430,CUS000969,The drink I ordered was not delivered.,Missing Items
+TKT001103,ORD002476,CUS001380,My payment failed but money was deducted.,Payment
+TKT001104,ORD003901,CUS000885,The drink I ordered was not delivered.,Missing Items
+TKT001105,ORD001576,CUS000727,One item is missing from my order.,Missing Items
+TKT001106,ORD002241,CUS000366,Please refund my order.,Refund
+TKT001107,ORD002485,CUS000207,My payment failed but money was deducted.,Payment
+TKT001108,ORD003266,CUS000179,I need help with my account.,Other
+TKT001109,ORD003419,CUS000341,One item is missing from my order.,Missing Items
+TKT001110,ORD000786,CUS000175,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001111,ORD003957,CUS001063,I need help with my account.,Other
+TKT001112,ORD003080,CUS000497,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001113,ORD001822,CUS000273,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001114,ORD000119,CUS000376,I was charged twice for this order.,Payment
+TKT001115,ORD000900,CUS000540,Please refund my order.,Refund
+TKT001116,ORD002787,CUS001430,Please check my order.,Missing Items
+TKT001117,ORD000486,CUS000056,I was charged twice for this order.,Payment
+TKT001118,ORD000350,CUS000993,My order arrived late by 23 minutes.,Late Delivery
+TKT001119,ORD003075,CUS000390,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001120,ORD000543,CUS000390,The food was cold and poor quality.,Food Quality
+TKT001121,ORD003156,CUS000388,My payment failed but money was deducted.,Payment
+TKT001122,ORD002157,CUS000484,Please update my delivery instructions.,Other
+TKT001123,ORD001920,CUS000158,I need help with my account.,Other
+TKT001124,ORD003140,CUS000424,I was charged twice for this order.,Payment
+TKT001125,ORD000753,CUS000023,I need help with my account.,Other
+TKT001126,ORD002169,CUS001199,I want my money back for this order.,Refund
+TKT001127,ORD003942,CUS001498,My payment failed but money was deducted.,Payment
+TKT001128,ORD000492,CUS001419,Please update my delivery instructions.,Other
+TKT001129,ORD000844,CUS000071,I need help with my order.,Payment
+TKT001130,ORD001042,CUS000771,Please refund my order.,Refund
+TKT001131,ORD001936,CUS000747,I want my money back for this order.,Refund
+TKT001132,ORD003796,CUS000494,I was charged twice for this order.,Payment
+TKT001133,ORD003295,CUS001345,I want my money back for this order.,Refund
+TKT001134,ORD000729,CUS001144,One item is missing from my order.,Missing Items
+TKT001135,ORD001513,CUS001277,My payment failed but money was deducted.,Payment
+TKT001136,ORD000087,CUS000111,The food was cold and poor quality.,Food Quality
+TKT001137,ORD002569,CUS000431,My order arrived late by 52 minutes.,Late Delivery
+TKT001138,ORD001820,CUS001280,My meal was spilled on arrival.,Food Quality
+TKT001139,ORD001791,CUS001374,My order arrived late by 106 minutes.,Late Delivery
+TKT001140,ORD001086,CUS001121,Please refund my order.,Refund
+TKT001141,ORD001474,CUS000332,Please refund my order.,Refund
+TKT001142,ORD001692,CUS001215,Please refund my order.,Refund
+TKT001143,ORD003215,CUS000583,I need help with my account.,Other
+TKT001144,ORD000757,CUS000301,The food was cold and poor quality.,Food Quality
+TKT001145,ORD003382,CUS000954,Please check my order.,Food Quality
+TKT001146,ORD003871,CUS000592,My order arrived late by 93 minutes.,Late Delivery
+TKT001147,ORD001236,CUS000127,Please refund my order.,Refund
+TKT001148,ORD003186,CUS000893,My meal was spilled on arrival.,Food Quality
+TKT001149,ORD003549,CUS001368,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001150,ORD000424,CUS000123,I need help with my account.,Other
+TKT001151,ORD003885,CUS001400,One item is missing from my order.,Missing Items
+TKT001152,ORD000721,CUS000665,Please refund my order.,Refund
+TKT001153,ORD001942,CUS000611,My order arrived late by 27 minutes.,Late Delivery
+TKT001154,ORD000652,CUS000823,Please check my order.,Payment
+TKT001155,ORD002794,CUS001121,The drink I ordered was not delivered.,Missing Items
+TKT001156,ORD002474,CUS001095,Please update my delivery instructions.,Other
+TKT001157,ORD001749,CUS000594,I was charged twice for this order.,Payment
+TKT001158,ORD001258,CUS000150,Please update my delivery instructions.,Other
+TKT001159,ORD002947,CUS000373,I want my money back for this order.,Refund
+TKT001160,ORD003066,CUS001043,My payment failed but money was deducted.,Payment
+TKT001161,ORD001552,CUS000222,The drink I ordered was not delivered.,Missing Items
+TKT001162,ORD002084,CUS000111,I want my money back for this order.,Refund
+TKT001163,ORD002499,CUS000535,My meal was spilled on arrival.,Food Quality
+TKT001164,ORD001808,CUS000111,Please update my delivery instructions.,Other
+TKT001165,ORD003192,CUS001346,My meal was spilled on arrival.,Food Quality
+TKT001166,ORD003695,CUS000870,My order arrived late by 19 minutes.,Late Delivery
+TKT001167,ORD003855,CUS000569,One item is missing from my order.,Missing Items
+TKT001168,ORD000872,CUS001218,One item is missing from my order.,Missing Items
+TKT001169,ORD002843,CUS001365,Please refund my order.,Refund
+TKT001170,ORD003303,CUS000151,I need help with my account.,Other
+TKT001171,ORD001707,CUS000825,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001172,ORD000472,CUS000119,Please update my delivery instructions.,Other
+TKT001173,ORD003939,CUS001070,The drink I ordered was not delivered.,Missing Items
+TKT001174,ORD003842,CUS000382,Please refund my order.,Refund
+TKT001175,ORD001688,CUS001452,My meal was spilled on arrival.,Food Quality
+TKT001176,ORD001611,CUS001195,My order arrived late by 19 minutes.,Late Delivery
+TKT001177,ORD001845,CUS001045,My order arrived late by 17 minutes.,Late Delivery
+TKT001178,ORD003665,CUS000083,My order arrived late by 61 minutes.,Late Delivery
+TKT001179,ORD002100,CUS001434,My payment failed but money was deducted.,Payment
+TKT001180,ORD000984,CUS001197,My order arrived late by 18 minutes.,Late Delivery
+TKT001181,ORD003169,CUS000242,My order arrived late by 117 minutes.,Late Delivery
+TKT001182,ORD003582,CUS001172,One item is missing from my order.,Missing Items
+TKT001183,ORD000350,CUS000993,Please check my order.,Payment
+TKT001184,ORD003060,CUS001106,I want my money back for this order.,Refund
+TKT001185,ORD000387,CUS000635,One item is missing from my order.,Missing Items
+TKT001186,ORD003391,CUS001118,I need help with my account.,Other
+TKT001187,ORD002515,CUS000450,Please refund my order.,Refund
+TKT001188,ORD003735,CUS000154,The food was cold and poor quality.,Food Quality
+TKT001189,ORD002122,CUS000601,Please update my delivery instructions.,Other
+TKT001190,ORD003439,CUS001443,The drink I ordered was not delivered.,Missing Items
+TKT001191,ORD000264,CUS000139,Please refund my order.,Refund
+TKT001192,ORD002843,CUS001365,I need help with my order.,Other
+TKT001193,ORD000230,CUS000066,I was charged twice for this order.,Payment
+TKT001194,ORD003923,CUS001367,My payment failed but money was deducted.,Payment
+TKT001195,ORD000729,CUS001144,I was charged twice for this order.,Payment
+TKT001196,ORD003885,CUS001400,The food was cold and poor quality.,Food Quality
+TKT001197,ORD000977,CUS000379,The delivery is delayed; when will it arrive?,Late Delivery
+TKT001198,ORD001927,CUS001432,My order arrived late by 14 minutes.,Late Delivery
+TKT001199,ORD001034,CUS000265,The drink I ordered was not delivered.,Missing Items
+TKT001200,ORD002499,CUS000535,One item is missing from my order.,Missing Items

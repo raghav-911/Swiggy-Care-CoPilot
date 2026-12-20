@@ -78,7 +78,12 @@ def generate_data(output_dir: Path = RAW_DIR) -> None:
     for i in range(1, 1_201):
         category = rng.choice(categories)
         order = orders.iloc[int(rng.integers(0, n))]
-        template = rng.choice(templates[category])
+        # Add realistic low-context wording shared across categories so the
+        # classifier evaluation contains genuine, irreducibly ambiguous cases.
+        if rng.random() < 0.08:
+            template = rng.choice(["I need help with my order.", "Please check my order."])
+        else:
+            template = rng.choice(templates[category])
         tickets.append({
             "ticket_id": f"TKT{i:06d}", "order_id": order.order_id,
             "customer_id": order.customer_id,
