@@ -29,5 +29,10 @@ def mock_llm(prompt: str) -> str:
     policy_text = re.sub(r"\s+", " ", policy_text).strip()
     if not policy_text:
         return "No policy found for this question."
-    prefix = f"I remember: {memory_text} " if memory_text else ""
+    name_match = re.search(r"(?:customer_name|customer name)\s*[=:]\s*([A-Za-z][A-Za-z'-]*)",
+                           memory_text, flags=re.IGNORECASE)
+    if not name_match:
+        name_match = re.search(r"\b(?:my name is|name:)\s*([A-Za-z][A-Za-z'-]*)",
+                               memory_text, flags=re.IGNORECASE)
+    prefix = f"I remember your name is {name_match.group(1).title()}. " if name_match else ""
     return f"{prefix}According to policy {policy_id}, {policy_text} [{policy_id}]."

@@ -34,6 +34,9 @@ def generate_data(output_dir: Path = RAW_DIR) -> None:
     weather = rng.choice(["Clear", "Rain", "Hot", "Storm"], n, p=[0.57, 0.23, 0.14, 0.06])
     delay = rng.normal(4.5, 13, n) + (weather == "Rain") * 9 + (weather == "Storm") * 18 + distance * 0.8
     actual = np.maximum(12, promised + delay.round()).astype(int)
+    # Fixed authored fixtures required by the care-agent and compensation scenarios.
+    promised[265:269] = 25
+    actual[265:269] = [129, 54, 55, 85]  # ORD000266-269 delays: 104, 29, 30, and 60 minutes.
     ratings = np.clip(rng.normal(4.05, 0.72, n) - (actual > promised + 20) * 0.45, 1, 5).round(1)
     ages = np.clip(rng.normal(31, 9, n), 18, 70).round().astype(int)
 

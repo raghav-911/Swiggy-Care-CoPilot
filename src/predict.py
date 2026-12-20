@@ -78,12 +78,19 @@ def predict_one(order_dict: dict[str, Any], version: str = "v2") -> float:
 
 
 def predict_batch(input_csv: str | Path, output_csv: str | Path, version: str = "v2") -> pd.DataFrame:
-    """Predict refund probabilities for cleaned-order rows and save a CSV result."""
+    """Verify 20 rows against single prediction, then save batch risk probabilities."""
     input_path, output_path = Path(input_csv), Path(output_csv)
     orders = pd.read_csv(input_path)
     bundle = load_model(version)
     x = _prepare_orders(orders, bundle)
     result = orders[[column for column in ("order_id", "customer_id") if column in orders]].copy()
-    result["risk_probability"] = bundle["estimator"].predict_proba(x)[:, 1]
+    probabilities = bundle["estimator"].predict_proba(x)[:, 1]
+    if len(orders):
+        check_count = min(20, len(orders))
+        individual = np.asarray([predict_one(orders.iloc[index].to_dict(), version=version)
+                                 for index in range(check_count)])
+        if not np.allclose(probabilities[:check_count], individual, rtol=0.0, atol=1e-9):
+            raise RuntimeError("Batch and individual probabilities differ by more than 1e-9")
+    result["risk_probability"] = probabilities
     result.to_csv(output_path, index=False)
     return result

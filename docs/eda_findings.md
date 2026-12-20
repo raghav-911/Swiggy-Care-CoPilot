@@ -18,20 +18,20 @@ Largest absolute skew: **order_value_inr** (skewness 2.234). A positive skew ind
 |---|---:|---:|---:|
 | order_value_inr | -121.835 | 545.805 | 210 |
 | delivery_distance_km | -3.755 | 12.205 | 122 |
-| actual_delivery_min | 5.500 | 97.500 | 8 |
+| actual_delivery_min | 5.500 | 97.500 | 9 |
 | restaurant_rating | 1.900 | 5.900 | 13 |
 
 ## Numeric correlations with refund_requested
 
 | Feature | Correlation |
 |---|---:|
-| actual_delivery_min | 0.2384 |
-| restaurant_rating | -0.1091 |
-| delivery_distance_km | 0.0669 |
-| customer_age | 0.0184 |
-| promised_delivery_min | -0.0178 |
-| order_value_inr | 0.0153 |
-| item_count | -0.0031 |
+| actual_delivery_min | 0.2405 |
+| restaurant_rating | -0.1079 |
+| delivery_distance_km | 0.0663 |
+| promised_delivery_min | -0.0206 |
+| customer_age | 0.0172 |
+| order_value_inr | 0.0152 |
+| item_count | -0.0008 |
 
 ## Feature preparation notes
 
@@ -41,7 +41,7 @@ Largest absolute skew: **order_value_inr** (skewness 2.234). A positive skew ind
 
 | Group | Refund rate |
 |---|---:|
-| Tier1 | 18.1163% |
+| Tier1 | 18.2192% |
 | Tier2 | 17.2771% |
 | Tier3 | 16.8576% |
 
@@ -49,16 +49,16 @@ Largest absolute skew: **order_value_inr** (skewness 2.234). A positive skew ind
 
 | Group | Refund rate |
 |---|---:|
-| Wallet | 19.1537% |
+| Wallet | 19.3764% |
 | UPI | 17.6071% |
 | Cash | 17.3643% |
-| Card | 17.1198% |
+| Card | 17.2205% |
 
 ## Refund rates by weather
 
 | Group | Refund rate |
 |---|---:|
 | Storm | 27.1255% |
-| Rain | 22.7557% |
-| Clear | 15.4055% |
+| Rain | 22.8601% |
+| Clear | 15.4508% |
 | Hot | 13.5823% |
