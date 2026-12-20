@@ -11,3 +11,4 @@ __pycache__/
 !models/segmenter.pkl
 !models/ticket_tfidf_v1.pkl
 !data/processed/policy_chunk_store.pkl
+data/processed/raised_tickets.jsonl

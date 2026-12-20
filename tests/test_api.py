@@ -1,9 +1,14 @@
 """FastAPI contract checks using the local in-process ASGI client."""
 
 import unittest
+import json
+import tempfile
+from pathlib import Path
+from unittest.mock import patch
 
 from fastapi.testclient import TestClient
 
+import app as api
 from app import app, reset_sessions
 
 
@@ -16,6 +21,28 @@ class ApiTests(unittest.TestCase):
         response = self.client.get("/health")
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.json(), {"status": "ok", "model_version": "v2"})
+
+    def test_demo_page_and_ticket_creation(self):
+        page = self.client.get("/")
+        self.assertEqual(page.status_code, 200)
+        self.assertIn("Open a support ticket", page.text)
+        self.assertIn("Care assistant", page.text)
+        with tempfile.TemporaryDirectory() as temp_dir:
+            ticket_file = Path(temp_dir) / "raised_tickets.jsonl"
+            with patch.object(api, "TICKET_LOG_PATH", ticket_file):
+                response = self.client.post("/tickets", json={
+                    "text": "My delivery arrived late and I need support.",
+                    "session_id": "ticket-test",
+                })
+                invalid = self.client.post("/tickets", json={"text": "  "})
+            self.assertEqual(response.status_code, 201)
+            ticket = response.json()
+            self.assertEqual(ticket["status"], "open")
+            self.assertTrue(ticket["ticket_id"].startswith("TKT-"))
+            self.assertTrue(ticket_file.is_file())
+            stored = json.loads(ticket_file.read_text(encoding="utf-8").splitlines()[0])
+            self.assertEqual(stored["ticket_id"], ticket["ticket_id"])
+            self.assertEqual(invalid.status_code, 422)
 
     def test_triage_valid_and_invalid(self):
         valid = self.client.post("/triage", json={"text": "My delivery arrived late"})

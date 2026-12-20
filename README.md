@@ -33,7 +33,9 @@ python -m unittest discover -s tests -v
 python -m uvicorn app:app --host 127.0.0.1 --port 8000
 ```
 
-The API provides `GET /health` and `POST /predict-risk`, `POST /triage`, and `POST /ask`. FastAPI publishes the interactive local schema at `/docs`. A compact integration and performance log is in [docs/api_log.md](docs/api_log.md). For API details and current project evidence, see the stage reports in `docs/`.
+The API provides `GET /health` and `POST /predict-risk`, `POST /triage`, `POST /ask`, and `POST /tickets`. FastAPI publishes the interactive local schema at `/docs`. A compact integration and performance log is in [docs/api_log.md](docs/api_log.md). For API details and current project evidence, see the stage reports in `docs/`.
+
+For a clickable demo, start Uvicorn and open `http://127.0.0.1:8000/`. The page includes a session-aware care chat with example policy/order questions and a ticket form. Submitting the ticket form classifies the issue and writes an open ticket record to `data/processed/raised_tickets.jsonl`; the ticket ID and category appear on screen. This is a local synthetic demonstration, not a connection to Swiggy's support systems.
 
 ## Repository layout
 
