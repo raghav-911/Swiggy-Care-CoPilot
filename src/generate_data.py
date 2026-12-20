@@ -93,18 +93,30 @@ def generate_data(output_dir: Path = RAW_DIR) -> None:
 
     (output_dir / "policies.md").write_text(
         "# Swiggy Care Policies (synthetic)\n\n"
-        "## P01 — Delay compensation\n"
-        "For a verified delivery delay below 30 minutes, compensation is INR 0. "
-        "For delays of 30 to 59 minutes inclusive, compensation is INR 50. "
-        "For delays of 60 minutes or more, compensation is INR 100.\n\n"
-        "## P02 — Missing items\n"
-        "Report missing items within 24 hours. Support verifies the order and may refund the missing item's value.\n\n"
-        "## P03 — Food quality\n"
-        "Report food quality concerns within 24 hours and include a description. Support reviews the case before deciding on a remedy.\n\n"
-        "## P04 — Refund timing\n"
-        "Approved refunds return to the original payment method. Processing may take 5 to 7 business days.\n\n"
-        "## P05 — Payment issue\n"
-        "For duplicate or failed charges, verify the transaction. A duplicate charge is reversed after confirmation; contact support if it remains after 7 business days.\n",
+        "### P01 — Delay compensation: under 30 minutes\n"
+        "For a verified delivery delay below 30 minutes, compensation is INR 0.\n\n"
+        "### P01 — Delay compensation: 30 to 59 minutes\n"
+        "For verified delays of 30 to 59 minutes inclusive, compensation is INR 50.\n\n"
+        "### P01 — Delay compensation: 60 minutes or more\n"
+        "For verified delays of 60 minutes or more, compensation is INR 100.\n\n"
+        "### P02 — Missing items: report window\n"
+        "Report missing items within 24 hours of delivery.\n\n"
+        "### P02 — Missing items: remedy\n"
+        "Support verifies the order and may refund the value of a confirmed missing item.\n\n"
+        "### P03 — Food quality: report window\n"
+        "Report food quality concerns within 24 hours and include a description of the issue.\n\n"
+        "### P03 — Food quality: review\n"
+        "Support reviews food quality cases before deciding on an appropriate remedy.\n\n"
+        "### P04 — Refunds: payment method\n"
+        "Approved refunds return to the original payment method.\n\n"
+        "### P04 — Refunds: processing time\n"
+        "An approved refund may take 5 to 7 business days to process.\n\n"
+        "### P05 — Duplicate charge: verification\n"
+        "Support verifies a reported duplicate charge before reversing it.\n\n"
+        "### P05 — Duplicate charge: unresolved payment\n"
+        "A confirmed duplicate charge is reversed. Contact support if it remains after 7 business days.\n\n"
+        "### P05 — Failed payment: deduction\n"
+        "If a failed payment was deducted, contact support with the transaction details; allow up to 7 business days for reversal.\n",
         encoding="utf-8",
     )
 
