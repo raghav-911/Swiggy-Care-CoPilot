@@ -34,7 +34,7 @@ Run the project stages in order from the repository root:
 
 The API provides `GET /health` and `POST /predict-risk`, `POST /triage`, `POST /ask`, and `POST /tickets`. FastAPI publishes the interactive local schema at `/docs`. A compact integration and performance log is in [docs/api_log.md](docs/api_log.md). For API details and current project evidence, see the stage reports in `docs/`.
 
-For a clickable demo, start Uvicorn and open `http://127.0.0.1:8000/`. The page includes a session-aware care chat with example policy/order questions and a ticket form. Submitting the ticket form classifies the issue and writes an open ticket record to `data/processed/raised_tickets.jsonl`; the ticket ID and category appear on screen. This is a local synthetic demonstration, not a connection to Swiggy's support systems.
+For the local demo, start Uvicorn and open the root page at `127.0.0.1:8000` in a browser. The page includes a session-aware care chat with example policy/order questions and a ticket form. Submitting the ticket form classifies the issue and writes an open ticket record to `data/processed/raised_tickets.jsonl`; the ticket ID and category appear on screen. This is a local synthetic demonstration, not a connection to Swiggy's support systems.
 
 ## Repository layout
 
@@ -56,12 +56,14 @@ The project virtual environment uses Python 3.14.7. Direct dependencies are pinn
 
 ## Results summary
 
-- **Part A:** the pipeline cleans 4,001 generated order rows to 4,000 unique orders, imputes missing values, retains high-value rows, and builds the documented feature table. See [data audit](docs/data_audit.md) and [EDA findings](docs/eda_findings.md).
-- **Part B:** K-Means selected four customer segments. The tuned XGBoost model was champion by training-only five-fold ROC AUC (mean 0.7200, SD 0.0221); held-out test ROC AUC was 0.7038. The required test-cost threshold is 0.2. Its test-set cost is INR 10,335, with the report documenting that selecting a threshold on test labels leaks test information. See [modelling report](docs/modelling_report.md).
-- **Part C:** TF-IDF + Logistic Regression and the MiniLM MLP tied at test macro-F1 0.9309; the smaller TF-IDF model is selected for ticket routing. See [text report](docs/text_report.md).
-- **Part D:** section retrieval achieved Hit@1 12/12 and Hit@3 12/12 on the 12 authored in-scope questions. All three authored out-of-scope questions returned the exact refusal. See [RAG report](docs/rag_report.md).
-- **Part E:** all eight authored scenario checks passed, including exact compensation boundaries and memory recall. See [agent report](docs/agent_report.md).
-- **Part F:** the API tests cover valid and invalid requests, and batch prediction checks up to 20 individual probabilities within `1e-9` before writing output. See [API log](docs/api_log.md).
+| Part | Result |
+|---|---|
+| A | 4,001 raw generated rows cleaned to 4,000 unique orders; see [data audit](docs/data_audit.md). |
+| B | Tuned XGBoost champion: training-only 5-fold ROC AUC 0.7200 ± 0.0221; test ROC AUC 0.7038 and test F1 0.0658 at threshold 0.5. The selected test-cost threshold is 0.2 (INR 10,335 test cost), with test-label selection leakage disclosed; see [modelling report](docs/modelling_report.md). |
+| C | Test macro-F1: TF-IDF + Logistic Regression 0.9309; MiniLM MLP 0.9309; see [text report](docs/text_report.md). |
+| D | Section retrieval Hit@1 12/12 (100%) and Hit@3 12/12 (100%); see [RAG report](docs/rag_report.md). |
+| E | Eight authored scenarios passed, including compensation boundaries and memory checks; see [agent report](docs/agent_report.md). |
+| F | API request validation and batch agreement checks are recorded in the [API log](docs/api_log.md). |
 
 These results describe synthetic project fixtures and do not estimate production performance.
 
@@ -103,11 +105,11 @@ Git tracks source code, tests, configuration, reports, and small reproducibility
 
 | Item | Status | Evidence or reason |
 |---|---|---|
-| Data representativeness | Not met for real-world use | Data are synthetic; see `PROJECT_BRIEF.md` and the Part A reports. |
-| Missing data and outliers | Met for this synthetic dataset | Median imputations and retained IQR outliers are documented in `docs/data_audit.md`. |
-| Bias evaluation | Partially met | Metro/Tier-2 slices and gaps are reported in `docs/modelling_report.md`; real-world acceptability cannot be concluded. |
-| Cross-validation stability | Met for model selection evidence | Five-fold training CV mean and standard deviation are in `docs/modelling_report.md`. |
-| Explainability | Partially met | Feature importance, permutation importance, and threshold trade-offs are reported in `docs/modelling_report.md`; model explanations are not causal. |
-| Privacy | Met for project fixtures | Only synthetic data are used; no secrets or real customer records are needed. |
-| Human oversight | Met as a project constraint | The model card requires human verification and prohibits autonomous refund decisions. |
-| Continuous monitoring | Planned, not operational | Concrete proposed signals and triggers are listed above; no production stream exists. |
+| Data representativeness | Not met | Data are synthetic; see `PROJECT_BRIEF.md` and the Part A reports. |
+| Missing data and outliers handled | Met | Median imputations and retained IQR outliers are documented in `docs/data_audit.md`. |
+| Bias evaluated on all groups | Not met | Metro/Tier-2 slices are reported in `docs/modelling_report.md`, but all groups are not evaluated. |
+| Stability under cross-validation | Met | Five-fold training CV mean and standard deviation are in `docs/modelling_report.md`. |
+| Explainability | Met | Feature importance, permutation importance, and threshold trade-offs are reported in `docs/modelling_report.md`; explanations are not causal. |
+| Privacy | Met | Only synthetic data are used; no secrets or real customer records are needed. |
+| Human oversight for high-risk decisions | Met | The model card requires human verification and prohibits autonomous refund decisions. |
+| Continuous monitoring | Not met | Concrete triggers are proposed above, but no production stream is monitored. |
