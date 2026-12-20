@@ -25,8 +25,10 @@ class ApiTests(unittest.TestCase):
     def test_demo_page_and_ticket_creation(self):
         page = self.client.get("/")
         self.assertEqual(page.status_code, 200)
-        self.assertIn("Open a support ticket", page.text)
-        self.assertIn("Care assistant", page.text)
+        self.assertIn("Raise a support ticket", page.text)
+        self.assertIn("Chat with care", page.text)
+        self.assertIn("theme-toggle", page.text)
+        self.assertIn("swiggy-care-theme", page.text)
         with tempfile.TemporaryDirectory() as temp_dir:
             ticket_file = Path(temp_dir) / "raised_tickets.jsonl"
             with patch.object(api, "TICKET_LOG_PATH", ticket_file):

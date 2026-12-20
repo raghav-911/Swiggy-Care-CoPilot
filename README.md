@@ -10,27 +10,26 @@ Use Python 3.14 and PowerShell from the repository root:
 
 ```powershell
 py -3.14 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-The first embedding-model run needs the local `all-MiniLM-L6-v2` files already present under `models/embeddings/`. No runtime API key is required. The repository stores generated synthetic data and model artifacts; the embedding model is also stored locally.
+Calling the virtual environment's Python directly avoids changing PowerShell's script-execution policy. The first embedding-model run needs the local `all-MiniLM-L6-v2` files already present under `models/embeddings/`. No runtime API key is required. The repository stores generated synthetic data and model artifacts; the embedding model is also stored locally.
 
 ## How to reproduce
 
 Run the project stages in order from the repository root:
 
 ```powershell
-python src/generate_data.py
-python -m src.data
-python -m src.features
-python -m src.train
-python -m src.text
-python -m src.rag
-python src/agent.py
-python -m unittest discover -s tests -v
-python -m uvicorn app:app --host 127.0.0.1 --port 8000
+.\.venv\Scripts\python.exe src/generate_data.py
+.\.venv\Scripts\python.exe -m src.data
+.\.venv\Scripts\python.exe -m src.features
+.\.venv\Scripts\python.exe -m src.train
+.\.venv\Scripts\python.exe -m src.text
+.\.venv\Scripts\python.exe -m src.rag
+.\.venv\Scripts\python.exe src/agent.py
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.1 --port 8000
 ```
 
 The API provides `GET /health` and `POST /predict-risk`, `POST /triage`, `POST /ask`, and `POST /tickets`. FastAPI publishes the interactive local schema at `/docs`. A compact integration and performance log is in [docs/api_log.md](docs/api_log.md). For API details and current project evidence, see the stage reports in `docs/`.
@@ -41,6 +40,7 @@ For a clickable demo, start Uvicorn and open `http://127.0.0.1:8000/`. The page 
 
 ```text
 app.py                 FastAPI application
+web/index.html         Swiggy-inspired local chat and ticket demo
 src/                   Data, feature, ML, RAG, tool, memory, and agent modules
 data/raw/              Deterministically generated synthetic source data and policies
 data/processed/        Clean data, features, embeddings, and prediction output

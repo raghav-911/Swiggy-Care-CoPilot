@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff5200">
+  <title>Swiggy Care | Order support</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --brand: #ff5200;
+      --brand-hover: #e64900;
+      --page: #f7f6f3;
+      --surface: #fff;
+      --surface-soft: #faf9f7;
+      --text: #282522;
+      --muted: #77736f;
+      --line: #e9e6e1;
+      --bot: #f2f0ed;
+      --user: #ffede3;
+      --success: #2e6e3c;
+      --success-bg: #edf7ef;
+      --shadow: 0 12px 34px rgb(42 35 27 / 7%);
+    }
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --brand: #ff7a32;
+      --brand-hover: #ff9257;
+      --page: #141413;
+      --surface: #201f1d;
+      --surface-soft: #252422;
+      --text: #f4f1ed;
+      --muted: #b1aca6;
+      --line: #393632;
+      --bot: #302e2b;
+      --user: #4a2d19;
+      --success: #a5d8ae;
+      --success-bg: #223326;
+      --shadow: 0 12px 34px rgb(0 0 0 / 22%);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background: var(--page);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      transition: background-color .2s ease, color .2s ease;
+    }
+    button, input, textarea { font: inherit; }
+    button:focus-visible, input:focus-visible, textarea:focus-visible {
+      outline: 3px solid color-mix(in srgb, var(--brand) 52%, transparent);
+      outline-offset: 2px;
+    }
+    .topbar {
+      height: 70px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner, .page { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+    .topbar-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: 11px; font-size: 16px; font-weight: 760; letter-spacing: -.035em; }
+    .brand-mark {
+      display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px;
+      color: white; background: var(--brand); font-size: 19px; font-weight: 800;
+    }
+    .top-actions { display: flex; align-items: center; gap: 12px; }
+    .prototype { color: var(--muted); font-size: 11px; }
+    .theme-toggle {
+      display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid var(--line);
+      border-radius: 12px; background: var(--surface); color: var(--text); cursor: pointer;
+    }
+    .theme-toggle:hover { border-color: var(--brand); color: var(--brand); }
+    .theme-toggle svg { width: 18px; height: 18px; }
+    .page { padding: 38px 0 46px; }
+    .intro { margin: 0 0 22px; }
+    .intro-label { color: var(--brand); text-transform: uppercase; font-size: 11px; font-weight: 780; letter-spacing: .13em; }
+    h1 { margin: 8px 0 6px; font-size: clamp(26px, 4vw, 34px); letter-spacing: -.055em; line-height: 1.12; }
+    .intro p { color: var(--muted); font-size: 14px; margin: 0; }
+    .layout { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(280px, .82fr); gap: 18px; align-items: start; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); overflow: hidden; }
+    .chat-card { height: 590px; display: flex; flex-direction: column; }
+    .card-header { min-height: 66px; padding: 0 19px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+    .card-title { font-size: 14px; font-weight: 730; }
+    .card-subtitle { margin-top: 3px; color: var(--muted); font-size: 11px; }
+    .ready { color: var(--success); display: flex; align-items: center; gap: 6px; font-size: 11px; }
+    .ready::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+    .feed { flex: 1; overflow: auto; padding: 19px; background: var(--surface); }
+    .bubble { max-width: 82%; width: fit-content; padding: 11px 14px; margin: 0 0 11px; border-radius: 14px; font-size: 13px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .bubble.bot { background: var(--bot); border-top-left-radius: 5px; }
+    .bubble.user { margin-left: auto; background: var(--user); border-top-right-radius: 5px; }
+    .composer { padding: 13px 15px 15px; border-top: 1px solid var(--line); background: var(--surface-soft); }
+    .suggestions { display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 10px; }
+    .suggestion { border: 1px solid var(--line); border-radius: 99px; padding: 7px 10px; background: var(--surface); color: var(--text); font-size: 11px; cursor: pointer; }
+    .suggestion:hover { color: var(--brand); border-color: var(--brand); }
+    .chat-form { display: flex; gap: 9px; }
+    .chat-input, .ticket-input {
+      min-width: 0; width: 100%; border: 1px solid var(--line); border-radius: 11px; background: var(--surface);
+      color: var(--text); padding: 12px 13px; font-size: 13px;
+    }
+    .chat-input::placeholder, .ticket-input::placeholder { color: var(--muted); opacity: .82; }
+    .chat-input:focus, .ticket-input:focus { border-color: var(--brand); outline: none; }
+    .primary-button { border: 0; border-radius: 11px; background: var(--brand); color: white; font-weight: 720; cursor: pointer; }
+    .primary-button:hover { background: var(--brand-hover); }
+    .primary-button:disabled { opacity: .6; cursor: wait; }
+    .send-button { min-width: 76px; padding: 0 17px; }
+    .side { display: grid; gap: 17px; }
+    .ticket-card { padding: 19px; }
+    .ticket-card h2 { margin: 0; font-size: 16px; letter-spacing: -.025em; }
+    .ticket-card > p { margin: 7px 0 15px; color: var(--muted); font-size: 12px; line-height: 1.55; }
+    .ticket-input { display: block; min-height: 128px; resize: vertical; }
+    .ticket-button { width: 100%; min-height: 42px; margin-top: 10px; }
+    .ticket-result { display: none; margin-top: 12px; border: 1px solid color-mix(in srgb, var(--success) 35%, var(--line)); border-radius: 11px; background: var(--success-bg); color: var(--text); padding: 11px 12px; font-size: 12px; line-height: 1.65; }
+    .ticket-result strong { color: var(--success); }
+    .local-note { margin-top: 12px; color: var(--muted); font-size: 10px; line-height: 1.45; }
+    .help-card { padding: 16px 18px; }
+    .help-card h3 { margin: 0 0 7px; font-size: 13px; }
+    .help-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+    @media (max-width: 760px) {
+      .topbar-inner, .page { width: min(100% - 28px, 560px); }
+      .page { padding-top: 27px; }
+      .layout { grid-template-columns: 1fr; }
+      .chat-card { height: min(590px, 66svh); min-height: 470px; }
+      .prototype { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">S</span><span>Swiggy Care</span></div>
+      <div class="top-actions">
+        <span class="prototype">Project prototype</span>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"></button>
+      </div>
+    </div>
+  </header>
+  <main class="page">
+    <section class="intro">
+      <div class="intro-label">Order support</div>
+      <h1>How can we help today?</h1>
+      <p>Ask about an order or policy, or raise a support ticket.</p>
+    </section>
+    <div class="layout">
+      <section class="card chat-card" aria-label="Care chat">
+        <header class="card-header">
+          <div><div class="card-title">Chat with care</div><div class="card-subtitle">Orders, refunds and delivery policies</div></div>
+          <div class="ready">Ready to help</div>
+        </header>
+        <div id="feed" class="feed" aria-live="polite">
+          <div class="bubble bot">Hi! I can check an order or explain a care policy. What do you need help with?</div>
+        </div>
+        <div class="composer">
+          <div class="suggestions" aria-label="Suggested questions">
+            <button class="suggestion" type="button" data-prompt="My order ORD000266 arrived late. Please check the delay and compensation.">Late order · ORD000266</button>
+            <button class="suggestion" type="button" data-prompt="How long does an approved refund take?">Refund timing</button>
+            <button class="suggestion" type="button" data-prompt="What is the food quality policy?">Food quality</button>
+          </div>
+          <form id="chat-form" class="chat-form">
+            <input id="message" class="chat-input" autocomplete="off" placeholder="Ask a question or enter an order ID…" required>
+            <button class="primary-button send-button" type="submit">Send</button>
+          </form>
+        </div>
+      </section>
+      <aside class="side">
+        <section class="card ticket-card">
+          <h2>Raise a support ticket</h2>
+          <p>Tell us what happened. We’ll categorize the issue and give you a reference number.</p>
+          <form id="ticket-form">
+            <textarea id="ticket-text" class="ticket-input" placeholder="For example: My order was missing an item…" required minlength="4"></textarea>
+            <button class="primary-button ticket-button" type="submit">Submit ticket</button>
+          </form>
+          <div id="ticket-result" class="ticket-result" role="status" aria-live="polite"></div>
+          <div class="local-note">This course prototype stores demo tickets on this computer.</div>
+        </section>
+        <section class="card help-card">
+          <h3>Quick help</h3>
+          <p>Share an order ID for delivery details, ask about a refund or policy, or submit a ticket if you need follow-up.</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <script>
+    const root = document.documentElement;
+    const themeButton = document.getElementById('theme-toggle');
+    const sunIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>';
+    const moonIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 15.1A8.3 8.3 0 0 1 8.9 3.6 8.5 8.5 0 1 0 20.4 15.1Z"/></svg>';
+    function setTheme(theme) {
+      root.dataset.theme = theme;
+      const dark = theme === 'dark';
+      themeButton.innerHTML = dark ? sunIcon : moonIcon;
+      themeButton.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+      themeButton.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+      localStorage.setItem('swiggy-care-theme', theme);
+    }
+    const savedTheme = localStorage.getItem('swiggy-care-theme');
+    setTheme(savedTheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+    themeButton.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+
+    let sessionId = localStorage.getItem('swiggy-care-demo-session');
+    if (!sessionId) {
+      sessionId = 'demo-' + (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36));
+      localStorage.setItem('swiggy-care-demo-session', sessionId);
+    }
+    const feed = document.getElementById('feed');
+    function addBubble(text, kind) {
+      const item = document.createElement('div');
+      item.className = 'bubble ' + kind;
+      item.textContent = text;
+      feed.appendChild(item);
+      feed.scrollTop = feed.scrollHeight;
+    }
+    async function sendMessage(text) {
+      const message = text.trim();
+      if (!message) return;
+      addBubble(message, 'user');
+      document.getElementById('message').value = '';
+      try {
+        const response = await fetch('/ask', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message, session_id: sessionId }) });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.detail || 'Request failed');
+        addBubble(data.answer, 'bot');
+      } catch (error) {
+        addBubble('I could not reach care just now. Please try again.', 'bot');
+      }
+    }
+    document.getElementById('chat-form').addEventListener('submit', event => {
+      event.preventDefault();
+      sendMessage(document.getElementById('message').value);
+    });
+    document.querySelectorAll('[data-prompt]').forEach(button => button.addEventListener('click', () => sendMessage(button.dataset.prompt)));
+    document.getElementById('ticket-form').addEventListener('submit', async event => {
+      event.preventDefault();
+      const button = event.currentTarget.querySelector('button');
+      const result = document.getElementById('ticket-result');
+      button.disabled = true;
+      result.style.display = 'block';
+      result.textContent = 'Submitting…';
+      try {
+        const response = await fetch('/tickets', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: document.getElementById('ticket-text').value, session_id: sessionId }) });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.detail || 'Request failed');
+        result.replaceChildren();
+        const heading = document.createElement('strong');
+        heading.textContent = 'Ticket submitted · ' + data.ticket_id;
+        result.append(heading, document.createElement('br'));
+        result.append('Category: ' + data.category.replaceAll('_', ' '), document.createElement('br'));
+        result.append('Status: ' + data.status);
+        document.getElementById('ticket-text').value = '';
+      } catch (error) {
+        result.textContent = 'Ticket could not be submitted. Please try again.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
