@@ -368,10 +368,10 @@ Response JSON:
 
 ## Batch versus real-time risk prediction
 
-The batch function checks up to its first 20 probabilities against individual predictions at absolute tolerance `1e-9` before writing the output CSV.
+The batch function checks up to its first 20 probabilities against individual predictions at absolute tolerance `1e-9` before writing the output CSV. It writes each probability and its threshold-based `risk_flag`.
 
-- Individual: 100 calls took 7.927258 seconds; average 79.273 ms/order.
-- Batch: 4000 orders took 1.820759 seconds; 0.455 ms/order including the agreement check.
+- Individual: 100 calls took 7.884917 seconds; average 78.849 ms/order.
+- Batch: 4000 orders took 1.751187 seconds; 0.438 ms/order including the agreement check.
 - First-20 maximum absolute probability difference: 0 (limit 1e-9).
 - Output: `data/processed/risk_predictions_batch.csv`.
 

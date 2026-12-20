@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from src.predict import load_model, predict_batch, predict_one
+from src.predict import RISK_THRESHOLD, load_model, predict_batch, predict_one
 from src.segments import build_customer_dataset
 
 
@@ -25,7 +25,10 @@ class PartBTests(unittest.TestCase):
             output = Path(temp_dir) / "predictions.csv"
             batch = predict_batch("data/processed/orders_clean.csv", output).head(20)
             individual = [predict_one(clean.iloc[index].to_dict()) for index in range(20)]
+            saved = pd.read_csv(output)
+            self.assertIn("risk_flag", saved.columns)
         self.assertLessEqual(max(abs(batch["risk_probability"].to_numpy() - individual)), 1e-9)
+        self.assertTrue((batch["risk_flag"].to_numpy() == (batch["risk_probability"].to_numpy() >= RISK_THRESHOLD)).all())
 
 
 if __name__ == "__main__":

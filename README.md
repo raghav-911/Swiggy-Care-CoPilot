@@ -63,7 +63,7 @@ The project virtual environment uses Python 3.14.7. Direct dependencies are pinn
 | C | Test macro-F1: TF-IDF + Logistic Regression 0.9309; MiniLM MLP 0.9309; see [text report](docs/text_report.md). |
 | D | Section retrieval Hit@1 12/12 (100%) and Hit@3 12/12 (100%); see [RAG report](docs/rag_report.md). |
 | E | Eight authored scenarios passed, including compensation boundaries and memory checks; see [agent report](docs/agent_report.md). |
-| F | API request validation and batch agreement checks are recorded in the [API log](docs/api_log.md). |
+| F | API request validation and batch probability/flag agreement checks are recorded in the [API log](docs/api_log.md). |
 
 These results describe synthetic project fixtures and do not estimate production performance.
 

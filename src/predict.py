@@ -92,5 +92,6 @@ def predict_batch(input_csv: str | Path, output_csv: str | Path, version: str = 
         if not np.allclose(probabilities[:check_count], individual, rtol=0.0, atol=1e-9):
             raise RuntimeError("Batch and individual probabilities differ by more than 1e-9")
     result["risk_probability"] = probabilities
+    result["risk_flag"] = probabilities >= RISK_THRESHOLD
     result.to_csv(output_path, index=False)
     return result
