@@ -29,6 +29,9 @@ EMBED_MODEL_DIR = MODEL_DIR / "embeddings" / "all-MiniLM-L6-v2"
 CLASS_NAMES = ["late_delivery", "wrong_or_missing_item", "payment_failure",
                "refund_status", "food_quality", "app_or_account"]
 RAW_CATEGORY_MAP = {
+    "late_delivery": "late_delivery", "wrong_or_missing_item": "wrong_or_missing_item",
+    "payment_failure": "payment_failure", "refund_status": "refund_status",
+    "food_quality": "food_quality", "app_or_account": "app_or_account",
     "Late Delivery": "late_delivery", "Missing Items": "wrong_or_missing_item",
     "Payment": "payment_failure", "Refund": "refund_status",
     "Food Quality": "food_quality", "Other": "app_or_account",

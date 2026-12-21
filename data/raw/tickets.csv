@@ -1,1201 +1,901 @@
-ticket_id,order_id,customer_id,ticket_text,category
-TKT000001,ORD003496,CUS001388,I was charged twice for this order.,Payment
-TKT000002,ORD000544,CUS001059,Please update my delivery instructions.,Other
-TKT000003,ORD000248,CUS000405,I want my money back for this order.,Refund
-TKT000004,ORD001147,CUS000940,The food was cold and poor quality.,Food Quality
-TKT000005,ORD002284,CUS001071,The food was cold and poor quality.,Food Quality
-TKT000006,ORD003855,CUS000569,The food was cold and poor quality.,Food Quality
-TKT000007,ORD000129,CUS000203,My payment failed but money was deducted.,Payment
-TKT000008,ORD000251,CUS000292,Please update my delivery instructions.,Other
-TKT000009,ORD003783,CUS000219,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000010,ORD000850,CUS000695,I want my money back for this order.,Refund
-TKT000011,ORD001162,CUS000766,My order arrived late by 5 minutes.,Late Delivery
-TKT000012,ORD000112,CUS000900,I was charged twice for this order.,Payment
-TKT000013,ORD000315,CUS001483,One item is missing from my order.,Missing Items
-TKT000014,ORD002636,CUS000795,I want my money back for this order.,Refund
-TKT000015,ORD001850,CUS000297,Please check my order.,Other
-TKT000016,ORD001209,CUS000679,I need help with my account.,Other
-TKT000017,ORD002454,CUS001257,I want my money back for this order.,Refund
-TKT000018,ORD002916,CUS000687,My payment failed but money was deducted.,Payment
-TKT000019,ORD001958,CUS000809,I want my money back for this order.,Refund
-TKT000020,ORD001868,CUS001176,Please update my delivery instructions.,Other
-TKT000021,ORD001515,CUS001401,I need help with my account.,Other
-TKT000022,ORD002592,CUS001447,Please refund my order.,Refund
-TKT000023,ORD002531,CUS001241,One item is missing from my order.,Missing Items
-TKT000024,ORD003743,CUS000817,I want my money back for this order.,Refund
-TKT000025,ORD002220,CUS000384,I was charged twice for this order.,Payment
-TKT000026,ORD002232,CUS000457,One item is missing from my order.,Missing Items
-TKT000027,ORD000310,CUS000558,The drink I ordered was not delivered.,Missing Items
-TKT000028,ORD001954,CUS001444,My meal was spilled on arrival.,Food Quality
-TKT000029,ORD001939,CUS000294,I was charged twice for this order.,Payment
-TKT000030,ORD003638,CUS000008,I want my money back for this order.,Refund
-TKT000031,ORD003239,CUS000577,My order arrived late by 57 minutes.,Late Delivery
-TKT000032,ORD002046,CUS001096,The food was cold and poor quality.,Food Quality
-TKT000033,ORD000613,CUS000002,I need help with my account.,Other
-TKT000034,ORD002756,CUS000021,One item is missing from my order.,Missing Items
-TKT000035,ORD003100,CUS001314,I need help with my account.,Other
-TKT000036,ORD001002,CUS000704,My payment failed but money was deducted.,Payment
-TKT000037,ORD002779,CUS000526,The food was cold and poor quality.,Food Quality
-TKT000038,ORD002319,CUS000673,I want my money back for this order.,Refund
-TKT000039,ORD003247,CUS000013,I want my money back for this order.,Refund
-TKT000040,ORD000649,CUS000617,My payment failed but money was deducted.,Payment
-TKT000041,ORD002622,CUS000725,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000042,ORD001037,CUS001338,My payment failed but money was deducted.,Payment
-TKT000043,ORD000078,CUS001443,The drink I ordered was not delivered.,Missing Items
-TKT000044,ORD003258,CUS001498,I need help with my account.,Other
-TKT000045,ORD002999,CUS001045,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000046,ORD000424,CUS000123,Please update my delivery instructions.,Other
-TKT000047,ORD003834,CUS000882,The food was cold and poor quality.,Food Quality
-TKT000048,ORD001001,CUS001150,My meal was spilled on arrival.,Food Quality
-TKT000049,ORD002433,CUS000897,I need help with my account.,Other
-TKT000050,ORD001662,CUS000076,Please check my order.,Food Quality
-TKT000051,ORD003094,CUS000511,The food was cold and poor quality.,Food Quality
-TKT000052,ORD000558,CUS001127,Please refund my order.,Refund
-TKT000053,ORD000857,CUS000385,I need help with my order.,Refund
-TKT000054,ORD001942,CUS000611,One item is missing from my order.,Missing Items
-TKT000055,ORD001503,CUS000438,The food was cold and poor quality.,Food Quality
-TKT000056,ORD003792,CUS001174,I want my money back for this order.,Refund
-TKT000057,ORD001093,CUS001381,I need help with my order.,Payment
-TKT000058,ORD001677,CUS001034,The drink I ordered was not delivered.,Missing Items
-TKT000059,ORD000274,CUS001151,I was charged twice for this order.,Payment
-TKT000060,ORD000806,CUS001465,Please update my delivery instructions.,Other
-TKT000061,ORD003982,CUS000098,The food was cold and poor quality.,Food Quality
-TKT000062,ORD000792,CUS000862,Please refund my order.,Refund
-TKT000063,ORD000798,CUS001316,Please check my order.,Other
-TKT000064,ORD002466,CUS001011,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000065,ORD003666,CUS000119,My meal was spilled on arrival.,Food Quality
-TKT000066,ORD002712,CUS000734,The food was cold and poor quality.,Food Quality
-TKT000067,ORD002385,CUS000089,One item is missing from my order.,Missing Items
-TKT000068,ORD001818,CUS000975,The drink I ordered was not delivered.,Missing Items
-TKT000069,ORD001293,CUS001026,I need help with my account.,Other
-TKT000070,ORD002255,CUS001276,My payment failed but money was deducted.,Payment
-TKT000071,ORD003532,CUS000123,The drink I ordered was not delivered.,Missing Items
-TKT000072,ORD003841,CUS000880,One item is missing from my order.,Missing Items
-TKT000073,ORD001806,CUS000039,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000074,ORD001732,CUS000514,One item is missing from my order.,Missing Items
-TKT000075,ORD003681,CUS000020,I need help with my order.,Missing Items
-TKT000076,ORD003322,CUS001404,I was charged twice for this order.,Payment
-TKT000077,ORD003192,CUS001346,Please check my order.,Food Quality
-TKT000078,ORD002746,CUS001173,One item is missing from my order.,Missing Items
-TKT000079,ORD001590,CUS000288,The drink I ordered was not delivered.,Missing Items
-TKT000080,ORD000588,CUS000347,My meal was spilled on arrival.,Food Quality
-TKT000081,ORD000388,CUS000737,The drink I ordered was not delivered.,Missing Items
-TKT000082,ORD003689,CUS000568,Please refund my order.,Refund
-TKT000083,ORD002701,CUS000714,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000084,ORD001914,CUS001289,Please refund my order.,Refund
-TKT000085,ORD000326,CUS000055,My meal was spilled on arrival.,Food Quality
-TKT000086,ORD003634,CUS000736,I need help with my account.,Other
-TKT000087,ORD002092,CUS001341,My payment failed but money was deducted.,Payment
-TKT000088,ORD000447,CUS001447,I need help with my account.,Other
-TKT000089,ORD003231,CUS000387,The drink I ordered was not delivered.,Missing Items
-TKT000090,ORD000322,CUS001329,My order arrived late by 96 minutes.,Late Delivery
-TKT000091,ORD002697,CUS000605,I was charged twice for this order.,Payment
-TKT000092,ORD002651,CUS000097,I was charged twice for this order.,Payment
-TKT000093,ORD001365,CUS000054,Please refund my order.,Refund
-TKT000094,ORD000536,CUS001128,Please update my delivery instructions.,Other
-TKT000095,ORD002298,CUS000633,The drink I ordered was not delivered.,Missing Items
-TKT000096,ORD003271,CUS000514,My meal was spilled on arrival.,Food Quality
-TKT000097,ORD002035,CUS000357,Please update my delivery instructions.,Other
-TKT000098,ORD002867,CUS000673,Please update my delivery instructions.,Other
-TKT000099,ORD001026,CUS000053,Please check my order.,Payment
-TKT000100,ORD003649,CUS001001,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000101,ORD001359,CUS000067,The drink I ordered was not delivered.,Missing Items
-TKT000102,ORD002396,CUS000923,I need help with my order.,Refund
-TKT000103,ORD001202,CUS001078,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000104,ORD002579,CUS001467,One item is missing from my order.,Missing Items
-TKT000105,ORD002911,CUS000671,I was charged twice for this order.,Payment
-TKT000106,ORD000291,CUS000095,The food was cold and poor quality.,Food Quality
-TKT000107,ORD002633,CUS000656,Please check my order.,Other
-TKT000108,ORD002269,CUS001141,Please update my delivery instructions.,Other
-TKT000109,ORD002802,CUS000920,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000110,ORD002920,CUS000943,I want my money back for this order.,Refund
-TKT000111,ORD002850,CUS000607,My payment failed but money was deducted.,Payment
-TKT000112,ORD002558,CUS000466,Please refund my order.,Refund
-TKT000113,ORD002534,CUS001497,I was charged twice for this order.,Payment
-TKT000114,ORD001528,CUS000131,One item is missing from my order.,Missing Items
-TKT000115,ORD003410,CUS000317,I want my money back for this order.,Refund
-TKT000116,ORD003948,CUS000723,Please refund my order.,Refund
-TKT000117,ORD003997,CUS001390,I want my money back for this order.,Refund
-TKT000118,ORD003473,CUS000760,I need help with my order.,Payment
-TKT000119,ORD002577,CUS000946,One item is missing from my order.,Missing Items
-TKT000120,ORD000081,CUS000394,My meal was spilled on arrival.,Food Quality
-TKT000121,ORD000037,CUS000715,I want my money back for this order.,Refund
-TKT000122,ORD002531,CUS001241,I need help with my account.,Other
-TKT000123,ORD003973,CUS000999,I need help with my account.,Other
-TKT000124,ORD002914,CUS000173,My meal was spilled on arrival.,Food Quality
-TKT000125,ORD002523,CUS000423,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000126,ORD002333,CUS000196,I need help with my account.,Other
-TKT000127,ORD003447,CUS001002,The drink I ordered was not delivered.,Missing Items
-TKT000128,ORD002012,CUS000153,I need help with my account.,Other
-TKT000129,ORD002740,CUS000376,I want my money back for this order.,Refund
-TKT000130,ORD001570,CUS000003,I need help with my order.,Refund
-TKT000131,ORD000311,CUS000939,Please update my delivery instructions.,Other
-TKT000132,ORD000593,CUS000443,Please update my delivery instructions.,Other
-TKT000133,ORD000818,CUS000174,The food was cold and poor quality.,Food Quality
-TKT000134,ORD002799,CUS001428,I was charged twice for this order.,Payment
-TKT000135,ORD003399,CUS000444,The food was cold and poor quality.,Food Quality
-TKT000136,ORD002866,CUS000665,I need help with my account.,Other
-TKT000137,ORD000253,CUS001454,Please check my order.,Late Delivery
-TKT000138,ORD000475,CUS000390,I want my money back for this order.,Refund
-TKT000139,ORD002888,CUS000005,I need help with my account.,Other
-TKT000140,ORD001345,CUS000664,The drink I ordered was not delivered.,Missing Items
-TKT000141,ORD001241,CUS000160,My payment failed but money was deducted.,Payment
-TKT000142,ORD001788,CUS000326,Please check my order.,Missing Items
-TKT000143,ORD001475,CUS001445,I need help with my account.,Other
-TKT000144,ORD003544,CUS001140,My meal was spilled on arrival.,Food Quality
-TKT000145,ORD000436,CUS000791,My payment failed but money was deducted.,Payment
-TKT000146,ORD003346,CUS000634,I was charged twice for this order.,Payment
-TKT000147,ORD000712,CUS001310,Please update my delivery instructions.,Other
-TKT000148,ORD002095,CUS001445,Please update my delivery instructions.,Other
-TKT000149,ORD001183,CUS000634,My order arrived late by 27 minutes.,Late Delivery
-TKT000150,ORD003780,CUS000879,My payment failed but money was deducted.,Payment
-TKT000151,ORD001565,CUS000892,One item is missing from my order.,Missing Items
-TKT000152,ORD000377,CUS000149,Please update my delivery instructions.,Other
-TKT000153,ORD003946,CUS000330,Please update my delivery instructions.,Other
-TKT000154,ORD003500,CUS000007,One item is missing from my order.,Missing Items
-TKT000155,ORD000980,CUS000668,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000156,ORD002776,CUS001025,One item is missing from my order.,Missing Items
-TKT000157,ORD000764,CUS000373,One item is missing from my order.,Missing Items
-TKT000158,ORD001666,CUS000142,I was charged twice for this order.,Payment
-TKT000159,ORD001480,CUS000111,I need help with my order.,Late Delivery
-TKT000160,ORD000749,CUS001396,The drink I ordered was not delivered.,Missing Items
-TKT000161,ORD001887,CUS000925,Please refund my order.,Refund
-TKT000162,ORD003970,CUS000183,One item is missing from my order.,Missing Items
-TKT000163,ORD000785,CUS000429,I was charged twice for this order.,Payment
-TKT000164,ORD000330,CUS001000,Please refund my order.,Refund
-TKT000165,ORD002583,CUS000180,The drink I ordered was not delivered.,Missing Items
-TKT000166,ORD000506,CUS001299,I was charged twice for this order.,Payment
-TKT000167,ORD001853,CUS001288,I need help with my account.,Other
-TKT000168,ORD003646,CUS000634,I want my money back for this order.,Refund
-TKT000169,ORD000670,CUS000846,I was charged twice for this order.,Payment
-TKT000170,ORD003363,CUS001082,The food was cold and poor quality.,Food Quality
-TKT000171,ORD000959,CUS000164,My order arrived late by 36 minutes.,Late Delivery
-TKT000172,ORD002621,CUS000175,I need help with my order.,Refund
-TKT000173,ORD003562,CUS000767,My meal was spilled on arrival.,Food Quality
-TKT000174,ORD000219,CUS000795,I need help with my account.,Other
-TKT000175,ORD000112,CUS000900,One item is missing from my order.,Missing Items
-TKT000176,ORD001987,CUS000368,My order arrived late by 19 minutes.,Late Delivery
-TKT000177,ORD000447,CUS001447,The food was cold and poor quality.,Food Quality
-TKT000178,ORD001237,CUS000054,My order arrived late by 19 minutes.,Late Delivery
-TKT000179,ORD000011,CUS000959,The drink I ordered was not delivered.,Missing Items
-TKT000180,ORD000278,CUS000744,My payment failed but money was deducted.,Payment
-TKT000181,ORD003653,CUS001287,My order arrived late by 77 minutes.,Late Delivery
-TKT000182,ORD000063,CUS001250,Please refund my order.,Refund
-TKT000183,ORD001410,CUS000628,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000184,ORD000708,CUS000902,I want my money back for this order.,Refund
-TKT000185,ORD000077,CUS000122,I need help with my order.,Refund
-TKT000186,ORD000888,CUS001272,The food was cold and poor quality.,Food Quality
-TKT000187,ORD003615,CUS000480,My payment failed but money was deducted.,Payment
-TKT000188,ORD002719,CUS000746,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000189,ORD001865,CUS001153,My meal was spilled on arrival.,Food Quality
-TKT000190,ORD003812,CUS001413,My payment failed but money was deducted.,Payment
-TKT000191,ORD000926,CUS000523,My payment failed but money was deducted.,Payment
-TKT000192,ORD000413,CUS000543,My order arrived late by 118 minutes.,Late Delivery
-TKT000193,ORD001991,CUS001376,I need help with my order.,Refund
-TKT000194,ORD002318,CUS001373,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000195,ORD001949,CUS001438,The drink I ordered was not delivered.,Missing Items
-TKT000196,ORD001477,CUS000468,The drink I ordered was not delivered.,Missing Items
-TKT000197,ORD002278,CUS000790,Please update my delivery instructions.,Other
-TKT000198,ORD002794,CUS001121,One item is missing from my order.,Missing Items
-TKT000199,ORD002467,CUS000076,Please update my delivery instructions.,Other
-TKT000200,ORD002927,CUS000670,Please update my delivery instructions.,Other
-TKT000201,ORD001211,CUS000233,One item is missing from my order.,Missing Items
-TKT000202,ORD000056,CUS001042,One item is missing from my order.,Missing Items
-TKT000203,ORD001559,CUS000340,Please refund my order.,Refund
-TKT000204,ORD001365,CUS000054,One item is missing from my order.,Missing Items
-TKT000205,ORD001200,CUS001020,My payment failed but money was deducted.,Payment
-TKT000206,ORD000621,CUS001235,I need help with my account.,Other
-TKT000207,ORD003961,CUS000366,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000208,ORD000076,CUS000658,I want my money back for this order.,Refund
-TKT000209,ORD003095,CUS000680,I need help with my account.,Other
-TKT000210,ORD001452,CUS000564,I want my money back for this order.,Refund
-TKT000211,ORD002413,CUS000361,The food was cold and poor quality.,Food Quality
-TKT000212,ORD000063,CUS001250,My payment failed but money was deducted.,Payment
-TKT000213,ORD003731,CUS000652,Please check my order.,Payment
-TKT000214,ORD001979,CUS000746,Please refund my order.,Refund
-TKT000215,ORD003505,CUS000202,The food was cold and poor quality.,Food Quality
-TKT000216,ORD000433,CUS000881,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000217,ORD003777,CUS000622,The drink I ordered was not delivered.,Missing Items
-TKT000218,ORD002017,CUS000470,The food was cold and poor quality.,Food Quality
-TKT000219,ORD001570,CUS000003,I need help with my order.,Food Quality
-TKT000220,ORD001767,CUS000462,One item is missing from my order.,Missing Items
-TKT000221,ORD003511,CUS000325,I want my money back for this order.,Refund
-TKT000222,ORD000731,CUS000755,Please refund my order.,Refund
-TKT000223,ORD002370,CUS000209,One item is missing from my order.,Missing Items
-TKT000224,ORD002575,CUS001107,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000225,ORD003411,CUS000274,I need help with my account.,Other
-TKT000226,ORD000032,CUS000483,I was charged twice for this order.,Payment
-TKT000227,ORD002751,CUS000217,One item is missing from my order.,Missing Items
-TKT000228,ORD001047,CUS001463,My order arrived late by 79 minutes.,Late Delivery
-TKT000229,ORD002998,CUS000440,The food was cold and poor quality.,Food Quality
-TKT000230,ORD000659,CUS000968,My order arrived late by 35 minutes.,Late Delivery
-TKT000231,ORD001082,CUS000387,Please refund my order.,Refund
-TKT000232,ORD000415,CUS001485,The food was cold and poor quality.,Food Quality
-TKT000233,ORD002844,CUS000848,Please update my delivery instructions.,Other
-TKT000234,ORD002552,CUS000895,The food was cold and poor quality.,Food Quality
-TKT000235,ORD002159,CUS000905,Please check my order.,Payment
-TKT000236,ORD000692,CUS001130,The food was cold and poor quality.,Food Quality
-TKT000237,ORD003037,CUS000431,My payment failed but money was deducted.,Payment
-TKT000238,ORD002632,CUS000363,I was charged twice for this order.,Payment
-TKT000239,ORD000283,CUS000691,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000240,ORD002345,CUS000325,I was charged twice for this order.,Payment
-TKT000241,ORD002668,CUS001487,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000242,ORD000882,CUS000089,I need help with my account.,Other
-TKT000243,ORD001546,CUS001443,Please refund my order.,Refund
-TKT000244,ORD000094,CUS000687,I was charged twice for this order.,Payment
-TKT000245,ORD002538,CUS001086,My order arrived late by 78 minutes.,Late Delivery
-TKT000246,ORD000247,CUS000890,Please update my delivery instructions.,Other
-TKT000247,ORD002559,CUS000310,I need help with my account.,Other
-TKT000248,ORD000036,CUS001010,One item is missing from my order.,Missing Items
-TKT000249,ORD001410,CUS000628,My meal was spilled on arrival.,Food Quality
-TKT000250,ORD001730,CUS000603,The drink I ordered was not delivered.,Missing Items
-TKT000251,ORD001980,CUS000406,I want my money back for this order.,Refund
-TKT000252,ORD002441,CUS000276,I need help with my order.,Other
-TKT000253,ORD000043,CUS000582,I was charged twice for this order.,Payment
-TKT000254,ORD002829,CUS000918,My payment failed but money was deducted.,Payment
-TKT000255,ORD003377,CUS000722,The food was cold and poor quality.,Food Quality
-TKT000256,ORD003012,CUS001487,My order arrived late by 22 minutes.,Late Delivery
-TKT000257,ORD001368,CUS001330,I was charged twice for this order.,Payment
-TKT000258,ORD001525,CUS000126,My order arrived late by 119 minutes.,Late Delivery
-TKT000259,ORD003927,CUS000222,One item is missing from my order.,Missing Items
-TKT000260,ORD003865,CUS001166,I want my money back for this order.,Refund
-TKT000261,ORD000850,CUS000695,I need help with my account.,Other
-TKT000262,ORD001330,CUS000213,Please refund my order.,Refund
-TKT000263,ORD000822,CUS000243,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000264,ORD002185,CUS000179,My order arrived late by 11 minutes.,Late Delivery
-TKT000265,ORD000053,CUS001300,The drink I ordered was not delivered.,Missing Items
-TKT000266,ORD003508,CUS000212,My payment failed but money was deducted.,Payment
-TKT000267,ORD000704,CUS000056,One item is missing from my order.,Missing Items
-TKT000268,ORD001420,CUS000161,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000269,ORD002944,CUS001160,Please check my order.,Payment
-TKT000270,ORD002342,CUS000942,I was charged twice for this order.,Payment
-TKT000271,ORD002407,CUS000182,My payment failed but money was deducted.,Payment
-TKT000272,ORD002903,CUS000816,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000273,ORD000967,CUS001155,Please update my delivery instructions.,Other
-TKT000274,ORD002649,CUS000519,My payment failed but money was deducted.,Payment
-TKT000275,ORD001554,CUS000061,I want my money back for this order.,Refund
-TKT000276,ORD000233,CUS000377,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000277,ORD001962,CUS000667,I was charged twice for this order.,Payment
-TKT000278,ORD002473,CUS000932,I want my money back for this order.,Refund
-TKT000279,ORD001557,CUS001040,I want my money back for this order.,Refund
-TKT000280,ORD000127,CUS000793,Please update my delivery instructions.,Other
-TKT000281,ORD000557,CUS000474,One item is missing from my order.,Missing Items
-TKT000282,ORD002173,CUS000997,The drink I ordered was not delivered.,Missing Items
-TKT000283,ORD001150,CUS000093,My meal was spilled on arrival.,Food Quality
-TKT000284,ORD002331,CUS000037,One item is missing from my order.,Missing Items
-TKT000285,ORD000761,CUS000051,Please check my order.,Refund
-TKT000286,ORD002024,CUS001054,Please refund my order.,Refund
-TKT000287,ORD002005,CUS000368,The drink I ordered was not delivered.,Missing Items
-TKT000288,ORD002490,CUS001341,My meal was spilled on arrival.,Food Quality
-TKT000289,ORD001027,CUS000341,One item is missing from my order.,Missing Items
-TKT000290,ORD001303,CUS000824,My order arrived late by 18 minutes.,Late Delivery
-TKT000291,ORD000246,CUS001314,I need help with my order.,Refund
-TKT000292,ORD003225,CUS000574,Please update my delivery instructions.,Other
-TKT000293,ORD003726,CUS001258,I need help with my account.,Other
-TKT000294,ORD001403,CUS001362,My meal was spilled on arrival.,Food Quality
-TKT000295,ORD000660,CUS000915,My payment failed but money was deducted.,Payment
-TKT000296,ORD003632,CUS001325,My order arrived late by 104 minutes.,Late Delivery
-TKT000297,ORD002984,CUS000327,My order arrived late by 119 minutes.,Late Delivery
-TKT000298,ORD000521,CUS000569,Please update my delivery instructions.,Other
-TKT000299,ORD001075,CUS000825,Please refund my order.,Refund
-TKT000300,ORD002164,CUS001169,Please refund my order.,Refund
-TKT000301,ORD002709,CUS001196,Please check my order.,Payment
-TKT000302,ORD002181,CUS000135,I was charged twice for this order.,Payment
-TKT000303,ORD003975,CUS000225,I need help with my account.,Other
-TKT000304,ORD000956,CUS000190,Please update my delivery instructions.,Other
-TKT000305,ORD001729,CUS000435,My payment failed but money was deducted.,Payment
-TKT000306,ORD001828,CUS001495,Please check my order.,Other
-TKT000307,ORD000175,CUS001183,Please refund my order.,Refund
-TKT000308,ORD001444,CUS000465,My order arrived late by 103 minutes.,Late Delivery
-TKT000309,ORD002881,CUS000214,My payment failed but money was deducted.,Payment
-TKT000310,ORD002585,CUS001340,One item is missing from my order.,Missing Items
-TKT000311,ORD001951,CUS000542,Please update my delivery instructions.,Other
-TKT000312,ORD003233,CUS000071,I need help with my account.,Other
-TKT000313,ORD003675,CUS001464,My meal was spilled on arrival.,Food Quality
-TKT000314,ORD001900,CUS001324,I need help with my account.,Other
-TKT000315,ORD000693,CUS000019,One item is missing from my order.,Missing Items
-TKT000316,ORD003139,CUS001460,I was charged twice for this order.,Payment
-TKT000317,ORD002434,CUS001469,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000318,ORD003064,CUS000115,Please check my order.,Refund
-TKT000319,ORD002630,CUS001398,My payment failed but money was deducted.,Payment
-TKT000320,ORD001796,CUS000940,Please check my order.,Food Quality
-TKT000321,ORD001704,CUS000177,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000322,ORD001743,CUS001176,My meal was spilled on arrival.,Food Quality
-TKT000323,ORD002839,CUS001271,The food was cold and poor quality.,Food Quality
-TKT000324,ORD003752,CUS000610,My order arrived late by 19 minutes.,Late Delivery
-TKT000325,ORD001375,CUS000126,I need help with my account.,Other
-TKT000326,ORD001189,CUS000515,The food was cold and poor quality.,Food Quality
-TKT000327,ORD001498,CUS000102,Please refund my order.,Refund
-TKT000328,ORD003618,CUS001493,I need help with my account.,Other
-TKT000329,ORD003770,CUS001162,My order arrived late by 11 minutes.,Late Delivery
-TKT000330,ORD000177,CUS000691,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000331,ORD000683,CUS000279,I want my money back for this order.,Refund
-TKT000332,ORD003620,CUS000338,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000333,ORD002639,CUS001131,Please refund my order.,Refund
-TKT000334,ORD001250,CUS000282,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000335,ORD000352,CUS000032,One item is missing from my order.,Missing Items
-TKT000336,ORD003609,CUS001465,I need help with my order.,Late Delivery
-TKT000337,ORD003422,CUS001043,I need help with my account.,Other
-TKT000338,ORD001827,CUS001209,I want my money back for this order.,Refund
-TKT000339,ORD003436,CUS000837,I need help with my order.,Payment
-TKT000340,ORD001213,CUS000087,My payment failed but money was deducted.,Payment
-TKT000341,ORD001658,CUS000424,The drink I ordered was not delivered.,Missing Items
-TKT000342,ORD001249,CUS000332,My meal was spilled on arrival.,Food Quality
-TKT000343,ORD001855,CUS001321,I need help with my account.,Other
-TKT000344,ORD003038,CUS000232,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000345,ORD000745,CUS001471,I need help with my account.,Other
-TKT000346,ORD000771,CUS000916,My payment failed but money was deducted.,Payment
-TKT000347,ORD003027,CUS000780,I want my money back for this order.,Refund
-TKT000348,ORD001277,CUS000584,The food was cold and poor quality.,Food Quality
-TKT000349,ORD001143,CUS001261,My payment failed but money was deducted.,Payment
-TKT000350,ORD002936,CUS000671,One item is missing from my order.,Missing Items
-TKT000351,ORD001839,CUS000453,The drink I ordered was not delivered.,Missing Items
-TKT000352,ORD002821,CUS001103,Please update my delivery instructions.,Other
-TKT000353,ORD002084,CUS000111,I need help with my order.,Food Quality
-TKT000354,ORD002324,CUS001253,I need help with my account.,Other
-TKT000355,ORD003060,CUS001106,The food was cold and poor quality.,Food Quality
-TKT000356,ORD001555,CUS001126,Please refund my order.,Refund
-TKT000357,ORD001396,CUS001200,The food was cold and poor quality.,Food Quality
-TKT000358,ORD002304,CUS000926,One item is missing from my order.,Missing Items
-TKT000359,ORD003626,CUS000711,I want my money back for this order.,Refund
-TKT000360,ORD002113,CUS000413,Please update my delivery instructions.,Other
-TKT000361,ORD002630,CUS001398,Please check my order.,Food Quality
-TKT000362,ORD002089,CUS000049,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000363,ORD001166,CUS000681,The food was cold and poor quality.,Food Quality
-TKT000364,ORD000438,CUS001309,I need help with my order.,Payment
-TKT000365,ORD001666,CUS000142,The drink I ordered was not delivered.,Missing Items
-TKT000366,ORD000823,CUS000732,One item is missing from my order.,Missing Items
-TKT000367,ORD000180,CUS000651,Please update my delivery instructions.,Other
-TKT000368,ORD001321,CUS001428,The drink I ordered was not delivered.,Missing Items
-TKT000369,ORD002676,CUS001460,Please update my delivery instructions.,Other
-TKT000370,ORD000732,CUS001123,The food was cold and poor quality.,Food Quality
-TKT000371,ORD001399,CUS000038,My payment failed but money was deducted.,Payment
-TKT000372,ORD001105,CUS001183,I want my money back for this order.,Refund
-TKT000373,ORD001924,CUS000106,Please update my delivery instructions.,Other
-TKT000374,ORD001208,CUS000810,I need help with my order.,Food Quality
-TKT000375,ORD003866,CUS000410,One item is missing from my order.,Missing Items
-TKT000376,ORD003488,CUS000764,I need help with my order.,Late Delivery
-TKT000377,ORD002174,CUS000048,Please refund my order.,Refund
-TKT000378,ORD000502,CUS001341,I need help with my account.,Other
-TKT000379,ORD001046,CUS001386,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000380,ORD001519,CUS000256,Please update my delivery instructions.,Other
-TKT000381,ORD003444,CUS001150,The food was cold and poor quality.,Food Quality
-TKT000382,ORD001381,CUS000400,My payment failed but money was deducted.,Payment
-TKT000383,ORD001345,CUS000664,One item is missing from my order.,Missing Items
-TKT000384,ORD002091,CUS000519,Please refund my order.,Refund
-TKT000385,ORD003126,CUS001288,I need help with my account.,Other
-TKT000386,ORD001014,CUS000399,Please refund my order.,Refund
-TKT000387,ORD002716,CUS001190,My order arrived late by 119 minutes.,Late Delivery
-TKT000388,ORD003343,CUS000732,Please update my delivery instructions.,Other
-TKT000389,ORD000461,CUS001208,The food was cold and poor quality.,Food Quality
-TKT000390,ORD003411,CUS000274,I was charged twice for this order.,Payment
-TKT000391,ORD001317,CUS001072,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000392,ORD001652,CUS000385,My order arrived late by 117 minutes.,Late Delivery
-TKT000393,ORD001814,CUS000319,I want my money back for this order.,Refund
-TKT000394,ORD003621,CUS001390,My meal was spilled on arrival.,Food Quality
-TKT000395,ORD001078,CUS000204,The food was cold and poor quality.,Food Quality
-TKT000396,ORD001339,CUS000002,I was charged twice for this order.,Payment
-TKT000397,ORD001661,CUS000330,The food was cold and poor quality.,Food Quality
-TKT000398,ORD002956,CUS000550,The drink I ordered was not delivered.,Missing Items
-TKT000399,ORD002461,CUS001373,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000400,ORD003677,CUS000190,I want my money back for this order.,Refund
-TKT000401,ORD001107,CUS000095,My meal was spilled on arrival.,Food Quality
-TKT000402,ORD001595,CUS001432,The drink I ordered was not delivered.,Missing Items
-TKT000403,ORD000185,CUS000331,My meal was spilled on arrival.,Food Quality
-TKT000404,ORD001417,CUS000418,The drink I ordered was not delivered.,Missing Items
-TKT000405,ORD003167,CUS000309,I was charged twice for this order.,Payment
-TKT000406,ORD003733,CUS000512,I need help with my order.,Missing Items
-TKT000407,ORD003166,CUS000106,One item is missing from my order.,Missing Items
-TKT000408,ORD002131,CUS000376,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000409,ORD000311,CUS000939,I need help with my order.,Other
-TKT000410,ORD002371,CUS000774,The food was cold and poor quality.,Food Quality
-TKT000411,ORD003221,CUS000564,The drink I ordered was not delivered.,Missing Items
-TKT000412,ORD002393,CUS000614,My payment failed but money was deducted.,Payment
-TKT000413,ORD001833,CUS000729,The drink I ordered was not delivered.,Missing Items
-TKT000414,ORD000066,CUS001422,Please refund my order.,Refund
-TKT000415,ORD001999,CUS000496,My meal was spilled on arrival.,Food Quality
-TKT000416,ORD002702,CUS000904,Please refund my order.,Refund
-TKT000417,ORD001528,CUS000131,My meal was spilled on arrival.,Food Quality
-TKT000418,ORD001539,CUS001453,The food was cold and poor quality.,Food Quality
-TKT000419,ORD001588,CUS000616,The drink I ordered was not delivered.,Missing Items
-TKT000420,ORD003957,CUS001063,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000421,ORD001940,CUS000197,Please update my delivery instructions.,Other
-TKT000422,ORD000873,CUS001278,My meal was spilled on arrival.,Food Quality
-TKT000423,ORD003288,CUS000501,My order arrived late by 115 minutes.,Late Delivery
-TKT000424,ORD001149,CUS000145,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000425,ORD002102,CUS001252,I need help with my order.,Other
-TKT000426,ORD002083,CUS001432,One item is missing from my order.,Missing Items
-TKT000427,ORD003511,CUS000325,I need help with my order.,Late Delivery
-TKT000428,ORD003651,CUS001430,The drink I ordered was not delivered.,Missing Items
-TKT000429,ORD000573,CUS000136,Please update my delivery instructions.,Other
-TKT000430,ORD000500,CUS000705,I need help with my order.,Other
-TKT000431,ORD000740,CUS001420,Please update my delivery instructions.,Other
-TKT000432,ORD003421,CUS000896,The food was cold and poor quality.,Food Quality
-TKT000433,ORD003910,CUS001400,The food was cold and poor quality.,Food Quality
-TKT000434,ORD000214,CUS001008,I need help with my account.,Other
-TKT000435,ORD000808,CUS001309,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000436,ORD003844,CUS000005,Please update my delivery instructions.,Other
-TKT000437,ORD003225,CUS000574,My order arrived late by 80 minutes.,Late Delivery
-TKT000438,ORD003315,CUS001355,My order arrived late by 74 minutes.,Late Delivery
-TKT000439,ORD001965,CUS000965,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000440,ORD000785,CUS000429,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000441,ORD003863,CUS000600,My order arrived late by 36 minutes.,Late Delivery
-TKT000442,ORD000767,CUS000260,My payment failed but money was deducted.,Payment
-TKT000443,ORD001006,CUS001092,The food was cold and poor quality.,Food Quality
-TKT000444,ORD000015,CUS000211,Please update my delivery instructions.,Other
-TKT000445,ORD002932,CUS000402,I need help with my order.,Late Delivery
-TKT000446,ORD003035,CUS000941,My meal was spilled on arrival.,Food Quality
-TKT000447,ORD002825,CUS000549,The food was cold and poor quality.,Food Quality
-TKT000448,ORD002315,CUS001012,My payment failed but money was deducted.,Payment
-TKT000449,ORD002050,CUS000366,One item is missing from my order.,Missing Items
-TKT000450,ORD003094,CUS000511,The drink I ordered was not delivered.,Missing Items
-TKT000451,ORD001465,CUS000375,I was charged twice for this order.,Payment
-TKT000452,ORD003412,CUS001140,The drink I ordered was not delivered.,Missing Items
-TKT000453,ORD002529,CUS000958,One item is missing from my order.,Missing Items
-TKT000454,ORD003798,CUS001403,Please update my delivery instructions.,Other
-TKT000455,ORD002583,CUS000180,Please refund my order.,Refund
-TKT000456,ORD000644,CUS000635,I need help with my account.,Other
-TKT000457,ORD003649,CUS001001,My payment failed but money was deducted.,Payment
-TKT000458,ORD000838,CUS000723,I want my money back for this order.,Refund
-TKT000459,ORD002841,CUS000460,Please refund my order.,Refund
-TKT000460,ORD002101,CUS000750,My meal was spilled on arrival.,Food Quality
-TKT000461,ORD000551,CUS000863,I need help with my account.,Other
-TKT000462,ORD000829,CUS001355,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000463,ORD002464,CUS001181,My payment failed but money was deducted.,Payment
-TKT000464,ORD000544,CUS001059,My meal was spilled on arrival.,Food Quality
-TKT000465,ORD002955,CUS000378,My meal was spilled on arrival.,Food Quality
-TKT000466,ORD003608,CUS000897,I was charged twice for this order.,Payment
-TKT000467,ORD002510,CUS001001,The food was cold and poor quality.,Food Quality
-TKT000468,ORD000136,CUS000190,My payment failed but money was deducted.,Payment
-TKT000469,ORD003997,CUS001390,The food was cold and poor quality.,Food Quality
-TKT000470,ORD002370,CUS000209,One item is missing from my order.,Missing Items
-TKT000471,ORD002371,CUS000774,The food was cold and poor quality.,Food Quality
-TKT000472,ORD002268,CUS000557,Please refund my order.,Refund
-TKT000473,ORD003906,CUS001383,My order arrived late by 84 minutes.,Late Delivery
-TKT000474,ORD003627,CUS001310,My meal was spilled on arrival.,Food Quality
-TKT000475,ORD003838,CUS001387,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000476,ORD002207,CUS000750,I was charged twice for this order.,Payment
-TKT000477,ORD000938,CUS000162,Please update my delivery instructions.,Other
-TKT000478,ORD000945,CUS001294,I need help with my account.,Other
-TKT000479,ORD003768,CUS001013,Please check my order.,Late Delivery
-TKT000480,ORD001858,CUS000882,My payment failed but money was deducted.,Payment
-TKT000481,ORD003444,CUS001150,I want my money back for this order.,Refund
-TKT000482,ORD002259,CUS000317,I need help with my order.,Payment
-TKT000483,ORD000814,CUS000160,I was charged twice for this order.,Payment
-TKT000484,ORD002406,CUS000815,My meal was spilled on arrival.,Food Quality
-TKT000485,ORD001424,CUS000358,The food was cold and poor quality.,Food Quality
-TKT000486,ORD000444,CUS000944,The drink I ordered was not delivered.,Missing Items
-TKT000487,ORD000684,CUS001241,The food was cold and poor quality.,Food Quality
-TKT000488,ORD000565,CUS000920,I want my money back for this order.,Refund
-TKT000489,ORD003622,CUS000560,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000490,ORD002964,CUS000064,Please refund my order.,Refund
-TKT000491,ORD001802,CUS000913,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000492,ORD000414,CUS000327,One item is missing from my order.,Missing Items
-TKT000493,ORD002470,CUS000434,One item is missing from my order.,Missing Items
-TKT000494,ORD001281,CUS001361,Please update my delivery instructions.,Other
-TKT000495,ORD003365,CUS000551,I need help with my order.,Other
-TKT000496,ORD000742,CUS001224,My order arrived late by 83 minutes.,Late Delivery
-TKT000497,ORD001083,CUS000605,My meal was spilled on arrival.,Food Quality
-TKT000498,ORD000583,CUS000218,Please update my delivery instructions.,Other
-TKT000499,ORD000996,CUS000434,The food was cold and poor quality.,Food Quality
-TKT000500,ORD001328,CUS001207,I want my money back for this order.,Refund
-TKT000501,ORD000862,CUS000515,I want my money back for this order.,Refund
-TKT000502,ORD000470,CUS000844,Please refund my order.,Refund
-TKT000503,ORD001230,CUS001437,My payment failed but money was deducted.,Payment
-TKT000504,ORD001996,CUS000575,I was charged twice for this order.,Payment
-TKT000505,ORD002069,CUS000540,My meal was spilled on arrival.,Food Quality
-TKT000506,ORD002168,CUS001016,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000507,ORD003181,CUS000930,I need help with my order.,Other
-TKT000508,ORD000109,CUS000878,The drink I ordered was not delivered.,Missing Items
-TKT000509,ORD003242,CUS001094,The drink I ordered was not delivered.,Missing Items
-TKT000510,ORD002175,CUS000200,Please update my delivery instructions.,Other
-TKT000511,ORD002600,CUS001340,Please refund my order.,Refund
-TKT000512,ORD003934,CUS001011,My meal was spilled on arrival.,Food Quality
-TKT000513,ORD000788,CUS001437,My meal was spilled on arrival.,Food Quality
-TKT000514,ORD003713,CUS000831,I want my money back for this order.,Refund
-TKT000515,ORD003681,CUS000020,One item is missing from my order.,Missing Items
-TKT000516,ORD001835,CUS000186,I need help with my account.,Other
-TKT000517,ORD001409,CUS000211,I need help with my account.,Other
-TKT000518,ORD002663,CUS000070,My payment failed but money was deducted.,Payment
-TKT000519,ORD001849,CUS000246,Please check my order.,Refund
-TKT000520,ORD000238,CUS000435,The food was cold and poor quality.,Food Quality
-TKT000521,ORD001290,CUS001478,I need help with my account.,Other
-TKT000522,ORD002240,CUS000132,Please update my delivery instructions.,Other
-TKT000523,ORD002036,CUS001340,Please update my delivery instructions.,Other
-TKT000524,ORD001998,CUS000976,My payment failed but money was deducted.,Payment
-TKT000525,ORD002567,CUS000576,My order arrived late by 47 minutes.,Late Delivery
-TKT000526,ORD001526,CUS000451,My payment failed but money was deducted.,Payment
-TKT000527,ORD001415,CUS000951,I was charged twice for this order.,Payment
-TKT000528,ORD002615,CUS000882,I need help with my account.,Other
-TKT000529,ORD000559,CUS000853,I need help with my order.,Other
-TKT000530,ORD000181,CUS000062,My meal was spilled on arrival.,Food Quality
-TKT000531,ORD000257,CUS000727,My order arrived late by 20 minutes.,Late Delivery
-TKT000532,ORD003426,CUS000238,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000533,ORD000889,CUS001116,The food was cold and poor quality.,Food Quality
-TKT000534,ORD000088,CUS000349,One item is missing from my order.,Missing Items
-TKT000535,ORD000323,CUS000357,My payment failed but money was deducted.,Payment
-TKT000536,ORD003707,CUS000833,The food was cold and poor quality.,Food Quality
-TKT000537,ORD002146,CUS001113,I need help with my order.,Food Quality
-TKT000538,ORD002627,CUS000543,Please refund my order.,Refund
-TKT000539,ORD003008,CUS000193,Please refund my order.,Refund
-TKT000540,ORD002700,CUS001359,The food was cold and poor quality.,Food Quality
-TKT000541,ORD001409,CUS000211,I want my money back for this order.,Refund
-TKT000542,ORD002662,CUS000980,My payment failed but money was deducted.,Payment
-TKT000543,ORD002517,CUS000929,Please check my order.,Late Delivery
-TKT000544,ORD000291,CUS000095,My order arrived late by 72 minutes.,Late Delivery
-TKT000545,ORD002585,CUS001340,Please update my delivery instructions.,Other
-TKT000546,ORD001924,CUS000106,Please update my delivery instructions.,Other
-TKT000547,ORD001087,CUS001279,My meal was spilled on arrival.,Food Quality
-TKT000548,ORD000168,CUS000745,Please update my delivery instructions.,Other
-TKT000549,ORD002809,CUS000106,My meal was spilled on arrival.,Food Quality
-TKT000550,ORD001643,CUS000121,My order arrived late by 12 minutes.,Late Delivery
-TKT000551,ORD000088,CUS000349,I need help with my account.,Other
-TKT000552,ORD003994,CUS000645,My order arrived late by 47 minutes.,Late Delivery
-TKT000553,ORD002540,CUS000128,I want my money back for this order.,Refund
-TKT000554,ORD000488,CUS000648,Please check my order.,Payment
-TKT000555,ORD001482,CUS001079,One item is missing from my order.,Missing Items
-TKT000556,ORD002638,CUS000092,The food was cold and poor quality.,Food Quality
-TKT000557,ORD003457,CUS000612,The drink I ordered was not delivered.,Missing Items
-TKT000558,ORD001113,CUS000955,Please check my order.,Payment
-TKT000559,ORD003609,CUS001465,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000560,ORD000515,CUS001451,Please check my order.,Payment
-TKT000561,ORD003291,CUS000636,Please check my order.,Refund
-TKT000562,ORD000200,CUS000439,My payment failed but money was deducted.,Payment
-TKT000563,ORD001106,CUS000201,I was charged twice for this order.,Payment
-TKT000564,ORD000911,CUS000158,Please check my order.,Other
-TKT000565,ORD001481,CUS000284,I need help with my account.,Other
-TKT000566,ORD000258,CUS000938,The food was cold and poor quality.,Food Quality
-TKT000567,ORD000135,CUS001078,The drink I ordered was not delivered.,Missing Items
-TKT000568,ORD000459,CUS000187,The food was cold and poor quality.,Food Quality
-TKT000569,ORD001231,CUS001392,My order arrived late by 109 minutes.,Late Delivery
-TKT000570,ORD000932,CUS000019,The food was cold and poor quality.,Food Quality
-TKT000571,ORD002128,CUS001248,My payment failed but money was deducted.,Payment
-TKT000572,ORD002350,CUS000943,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000573,ORD000893,CUS000875,The food was cold and poor quality.,Food Quality
-TKT000574,ORD001746,CUS001026,I need help with my account.,Other
-TKT000575,ORD003116,CUS001344,My payment failed but money was deducted.,Payment
-TKT000576,ORD003283,CUS001434,I want my money back for this order.,Refund
-TKT000577,ORD000084,CUS000970,I need help with my account.,Other
-TKT000578,ORD002748,CUS000411,The drink I ordered was not delivered.,Missing Items
-TKT000579,ORD002474,CUS001095,Please refund my order.,Refund
-TKT000580,ORD003161,CUS000197,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000581,ORD003968,CUS001172,My payment failed but money was deducted.,Payment
-TKT000582,ORD000247,CUS000890,My payment failed but money was deducted.,Payment
-TKT000583,ORD003278,CUS000220,I want my money back for this order.,Refund
-TKT000584,ORD003969,CUS000852,My payment failed but money was deducted.,Payment
-TKT000585,ORD000977,CUS000379,I need help with my account.,Other
-TKT000586,ORD000861,CUS000116,Please refund my order.,Refund
-TKT000587,ORD000165,CUS000074,One item is missing from my order.,Missing Items
-TKT000588,ORD001262,CUS000992,Please update my delivery instructions.,Other
-TKT000589,ORD003439,CUS001443,The food was cold and poor quality.,Food Quality
-TKT000590,ORD002854,CUS001013,My order arrived late by 97 minutes.,Late Delivery
-TKT000591,ORD003063,CUS001345,Please refund my order.,Refund
-TKT000592,ORD003433,CUS001347,I want my money back for this order.,Refund
-TKT000593,ORD000491,CUS001250,My order arrived late by 105 minutes.,Late Delivery
-TKT000594,ORD002142,CUS001497,Please refund my order.,Refund
-TKT000595,ORD002202,CUS000893,I want my money back for this order.,Refund
-TKT000596,ORD002879,CUS001240,One item is missing from my order.,Missing Items
-TKT000597,ORD002506,CUS001462,The food was cold and poor quality.,Food Quality
-TKT000598,ORD000370,CUS000666,My meal was spilled on arrival.,Food Quality
-TKT000599,ORD003503,CUS001027,I need help with my account.,Other
-TKT000600,ORD002259,CUS000317,My payment failed but money was deducted.,Payment
-TKT000601,ORD000629,CUS000581,The drink I ordered was not delivered.,Missing Items
-TKT000602,ORD003897,CUS000166,Please refund my order.,Refund
-TKT000603,ORD001003,CUS000564,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000604,ORD001919,CUS000416,Please refund my order.,Refund
-TKT000605,ORD001468,CUS001470,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000606,ORD002475,CUS000645,One item is missing from my order.,Missing Items
-TKT000607,ORD000313,CUS000607,I need help with my account.,Other
-TKT000608,ORD000525,CUS000405,My payment failed but money was deducted.,Payment
-TKT000609,ORD003548,CUS000776,The food was cold and poor quality.,Food Quality
-TKT000610,ORD003209,CUS000993,I was charged twice for this order.,Payment
-TKT000611,ORD003304,CUS001202,My order arrived late by 62 minutes.,Late Delivery
-TKT000612,ORD002949,CUS000019,Please check my order.,Food Quality
-TKT000613,ORD001480,CUS000111,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000614,ORD001570,CUS000003,My meal was spilled on arrival.,Food Quality
-TKT000615,ORD000208,CUS000184,My payment failed but money was deducted.,Payment
-TKT000616,ORD000298,CUS001325,One item is missing from my order.,Missing Items
-TKT000617,ORD000621,CUS001235,One item is missing from my order.,Missing Items
-TKT000618,ORD000567,CUS001069,I need help with my account.,Other
-TKT000619,ORD001407,CUS000415,The drink I ordered was not delivered.,Missing Items
-TKT000620,ORD003162,CUS001209,I was charged twice for this order.,Payment
-TKT000621,ORD003085,CUS000503,My order arrived late by 45 minutes.,Late Delivery
-TKT000622,ORD002316,CUS000041,I want my money back for this order.,Refund
-TKT000623,ORD003239,CUS000577,My meal was spilled on arrival.,Food Quality
-TKT000624,ORD000318,CUS000885,I was charged twice for this order.,Payment
-TKT000625,ORD001245,CUS000284,My payment failed but money was deducted.,Payment
-TKT000626,ORD003014,CUS000474,My payment failed but money was deducted.,Payment
-TKT000627,ORD003301,CUS000053,Please update my delivery instructions.,Other
-TKT000628,ORD003324,CUS000190,Please check my order.,Missing Items
-TKT000629,ORD001645,CUS000520,Please refund my order.,Refund
-TKT000630,ORD000837,CUS000224,The food was cold and poor quality.,Food Quality
-TKT000631,ORD003181,CUS000930,My payment failed but money was deducted.,Payment
-TKT000632,ORD001547,CUS000700,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000633,ORD003742,CUS000614,My order arrived late by 55 minutes.,Late Delivery
-TKT000634,ORD003352,CUS000276,My order arrived late by 68 minutes.,Late Delivery
-TKT000635,ORD002715,CUS001167,My meal was spilled on arrival.,Food Quality
-TKT000636,ORD001882,CUS000949,Please update my delivery instructions.,Other
-TKT000637,ORD000904,CUS001141,The food was cold and poor quality.,Food Quality
-TKT000638,ORD000902,CUS001356,Please update my delivery instructions.,Other
-TKT000639,ORD003154,CUS000527,The food was cold and poor quality.,Food Quality
-TKT000640,ORD002011,CUS000901,The food was cold and poor quality.,Food Quality
-TKT000641,ORD003226,CUS001476,My payment failed but money was deducted.,Payment
-TKT000642,ORD000872,CUS001218,I need help with my account.,Other
-TKT000643,ORD000782,CUS001396,I need help with my account.,Other
-TKT000644,ORD001318,CUS000597,I want my money back for this order.,Refund
-TKT000645,ORD002256,CUS001006,The food was cold and poor quality.,Food Quality
-TKT000646,ORD001283,CUS000613,I was charged twice for this order.,Payment
-TKT000647,ORD002763,CUS000206,The drink I ordered was not delivered.,Missing Items
-TKT000648,ORD003450,CUS000277,The drink I ordered was not delivered.,Missing Items
-TKT000649,ORD003485,CUS000837,My meal was spilled on arrival.,Food Quality
-TKT000650,ORD003097,CUS000066,My meal was spilled on arrival.,Food Quality
-TKT000651,ORD001699,CUS000088,I need help with my account.,Other
-TKT000652,ORD002024,CUS001054,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000653,ORD001766,CUS000638,The drink I ordered was not delivered.,Missing Items
-TKT000654,ORD001952,CUS001388,Please update my delivery instructions.,Other
-TKT000655,ORD003806,CUS000377,The food was cold and poor quality.,Food Quality
-TKT000656,ORD000751,CUS000539,Please refund my order.,Refund
-TKT000657,ORD003270,CUS001453,Please update my delivery instructions.,Other
-TKT000658,ORD003373,CUS000902,My payment failed but money was deducted.,Payment
-TKT000659,ORD001651,CUS000590,The food was cold and poor quality.,Food Quality
-TKT000660,ORD002084,CUS000111,I was charged twice for this order.,Payment
-TKT000661,ORD003863,CUS000600,One item is missing from my order.,Missing Items
-TKT000662,ORD003258,CUS001498,I want my money back for this order.,Refund
-TKT000663,ORD000624,CUS000045,One item is missing from my order.,Missing Items
-TKT000664,ORD001893,CUS000506,My order arrived late by 94 minutes.,Late Delivery
-TKT000665,ORD002140,CUS000474,I was charged twice for this order.,Payment
-TKT000666,ORD002621,CUS000175,The drink I ordered was not delivered.,Missing Items
-TKT000667,ORD000496,CUS000642,The drink I ordered was not delivered.,Missing Items
-TKT000668,ORD000067,CUS001488,The drink I ordered was not delivered.,Missing Items
-TKT000669,ORD003271,CUS000514,I want my money back for this order.,Refund
-TKT000670,ORD002822,CUS001211,I want my money back for this order.,Refund
-TKT000671,ORD002766,CUS001111,Please refund my order.,Refund
-TKT000672,ORD002180,CUS000698,My order arrived late by 18 minutes.,Late Delivery
-TKT000673,ORD001403,CUS001362,I want my money back for this order.,Refund
-TKT000674,ORD002983,CUS000001,I need help with my account.,Other
-TKT000675,ORD002828,CUS001212,I was charged twice for this order.,Payment
-TKT000676,ORD001462,CUS000745,One item is missing from my order.,Missing Items
-TKT000677,ORD001449,CUS001439,I need help with my account.,Other
-TKT000678,ORD000306,CUS000631,The drink I ordered was not delivered.,Missing Items
-TKT000679,ORD000269,CUS001365,Please refund my order.,Refund
-TKT000680,ORD002049,CUS000114,My payment failed but money was deducted.,Payment
-TKT000681,ORD000484,CUS000577,My meal was spilled on arrival.,Food Quality
-TKT000682,ORD001073,CUS000032,My payment failed but money was deducted.,Payment
-TKT000683,ORD000458,CUS000884,I need help with my account.,Other
-TKT000684,ORD002260,CUS000667,My order arrived late by 24 minutes.,Late Delivery
-TKT000685,ORD003023,CUS000478,My meal was spilled on arrival.,Food Quality
-TKT000686,ORD000632,CUS000457,The drink I ordered was not delivered.,Missing Items
-TKT000687,ORD002424,CUS000868,Please check my order.,Late Delivery
-TKT000688,ORD000116,CUS001135,My order arrived late by 99 minutes.,Late Delivery
-TKT000689,ORD001869,CUS001075,I want my money back for this order.,Refund
-TKT000690,ORD002801,CUS000507,I need help with my order.,Refund
-TKT000691,ORD003215,CUS000583,Please check my order.,Refund
-TKT000692,ORD003746,CUS000224,I was charged twice for this order.,Payment
-TKT000693,ORD000783,CUS000416,I was charged twice for this order.,Payment
-TKT000694,ORD000027,CUS000504,One item is missing from my order.,Missing Items
-TKT000695,ORD001424,CUS000358,My meal was spilled on arrival.,Food Quality
-TKT000696,ORD002768,CUS000354,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000697,ORD000210,CUS000185,My meal was spilled on arrival.,Food Quality
-TKT000698,ORD001284,CUS001119,The food was cold and poor quality.,Food Quality
-TKT000699,ORD001085,CUS000381,Please update my delivery instructions.,Other
-TKT000700,ORD000519,CUS000081,Please check my order.,Payment
-TKT000701,ORD000378,CUS000839,I need help with my account.,Other
-TKT000702,ORD002831,CUS001369,Please check my order.,Food Quality
-TKT000703,ORD000358,CUS000460,The drink I ordered was not delivered.,Missing Items
-TKT000704,ORD001832,CUS000237,I need help with my account.,Other
-TKT000705,ORD001356,CUS000429,I need help with my order.,Other
-TKT000706,ORD003482,CUS000463,One item is missing from my order.,Missing Items
-TKT000707,ORD002264,CUS000266,Please check my order.,Food Quality
-TKT000708,ORD003946,CUS000330,Please update my delivery instructions.,Other
-TKT000709,ORD000420,CUS001243,My order arrived late by 55 minutes.,Late Delivery
-TKT000710,ORD001364,CUS000376,Please update my delivery instructions.,Other
-TKT000711,ORD003354,CUS001311,Please update my delivery instructions.,Other
-TKT000712,ORD001292,CUS001058,I was charged twice for this order.,Payment
-TKT000713,ORD001023,CUS000861,Please refund my order.,Refund
-TKT000714,ORD002407,CUS000182,I need help with my account.,Other
-TKT000715,ORD003771,CUS001390,I was charged twice for this order.,Payment
-TKT000716,ORD003250,CUS000976,I need help with my account.,Other
-TKT000717,ORD003674,CUS001493,One item is missing from my order.,Missing Items
-TKT000718,ORD002486,CUS000436,Please refund my order.,Refund
-TKT000719,ORD001495,CUS001254,The drink I ordered was not delivered.,Missing Items
-TKT000720,ORD002236,CUS001190,My order arrived late by 102 minutes.,Late Delivery
-TKT000721,ORD003564,CUS001137,I need help with my account.,Other
-TKT000722,ORD003805,CUS000297,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000723,ORD003335,CUS001380,The drink I ordered was not delivered.,Missing Items
-TKT000724,ORD002641,CUS000495,Please refund my order.,Refund
-TKT000725,ORD002490,CUS001341,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000726,ORD003055,CUS000827,I was charged twice for this order.,Payment
-TKT000727,ORD001111,CUS001323,One item is missing from my order.,Missing Items
-TKT000728,ORD003424,CUS000372,My meal was spilled on arrival.,Food Quality
-TKT000729,ORD001871,CUS001333,My order arrived late by 101 minutes.,Late Delivery
-TKT000730,ORD001412,CUS001055,One item is missing from my order.,Missing Items
-TKT000731,ORD003931,CUS001297,Please refund my order.,Refund
-TKT000732,ORD003843,CUS001236,Please refund my order.,Refund
-TKT000733,ORD001863,CUS001291,The drink I ordered was not delivered.,Missing Items
-TKT000734,ORD000229,CUS000875,The drink I ordered was not delivered.,Missing Items
-TKT000735,ORD000535,CUS000601,My payment failed but money was deducted.,Payment
-TKT000736,ORD003507,CUS000090,I need help with my order.,Other
-TKT000737,ORD001372,CUS001249,I need help with my account.,Other
-TKT000738,ORD001058,CUS000298,The drink I ordered was not delivered.,Missing Items
-TKT000739,ORD003872,CUS001367,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000740,ORD002872,CUS000334,The food was cold and poor quality.,Food Quality
-TKT000741,ORD000120,CUS000922,Please refund my order.,Refund
-TKT000742,ORD001911,CUS000314,Please refund my order.,Refund
-TKT000743,ORD003438,CUS000160,The food was cold and poor quality.,Food Quality
-TKT000744,ORD000433,CUS000881,Please update my delivery instructions.,Other
-TKT000745,ORD002791,CUS000156,I need help with my account.,Other
-TKT000746,ORD000468,CUS000613,My meal was spilled on arrival.,Food Quality
-TKT000747,ORD001297,CUS000895,My payment failed but money was deducted.,Payment
-TKT000748,ORD001517,CUS000072,Please check my order.,Refund
-TKT000749,ORD000824,CUS000720,Please refund my order.,Refund
-TKT000750,ORD001117,CUS000399,My order arrived late by 21 minutes.,Late Delivery
-TKT000751,ORD003949,CUS000149,I was charged twice for this order.,Payment
-TKT000752,ORD001111,CUS001323,The drink I ordered was not delivered.,Missing Items
-TKT000753,ORD000884,CUS000738,The food was cold and poor quality.,Food Quality
-TKT000754,ORD000935,CUS001230,My order arrived late by 114 minutes.,Late Delivery
-TKT000755,ORD002153,CUS001131,My meal was spilled on arrival.,Food Quality
-TKT000756,ORD003666,CUS000119,I want my money back for this order.,Refund
-TKT000757,ORD003008,CUS000193,My meal was spilled on arrival.,Food Quality
-TKT000758,ORD000267,CUS000747,Please check my order.,Late Delivery
-TKT000759,ORD000957,CUS000071,My payment failed but money was deducted.,Payment
-TKT000760,ORD002334,CUS001363,The food was cold and poor quality.,Food Quality
-TKT000761,ORD002671,CUS000314,I need help with my account.,Other
-TKT000762,ORD001048,CUS000654,I was charged twice for this order.,Payment
-TKT000763,ORD001449,CUS001439,The food was cold and poor quality.,Food Quality
-TKT000764,ORD003666,CUS000119,I was charged twice for this order.,Payment
-TKT000765,ORD001239,CUS001202,I need help with my order.,Other
-TKT000766,ORD001155,CUS000103,I need help with my account.,Other
-TKT000767,ORD003335,CUS001380,The food was cold and poor quality.,Food Quality
-TKT000768,ORD001743,CUS001176,My order arrived late by 69 minutes.,Late Delivery
-TKT000769,ORD003329,CUS001391,I want my money back for this order.,Refund
-TKT000770,ORD002583,CUS000180,Please check my order.,Other
-TKT000771,ORD000359,CUS001015,I need help with my account.,Other
-TKT000772,ORD000641,CUS000396,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000773,ORD000809,CUS000618,I need help with my order.,Food Quality
-TKT000774,ORD001022,CUS000656,Please update my delivery instructions.,Other
-TKT000775,ORD003394,CUS001338,My payment failed but money was deducted.,Payment
-TKT000776,ORD001307,CUS001176,My payment failed but money was deducted.,Payment
-TKT000777,ORD002595,CUS000923,Please check my order.,Refund
-TKT000778,ORD000986,CUS000506,One item is missing from my order.,Missing Items
-TKT000779,ORD003664,CUS001031,Please update my delivery instructions.,Other
-TKT000780,ORD000538,CUS000853,One item is missing from my order.,Missing Items
-TKT000781,ORD002286,CUS001476,I need help with my account.,Other
-TKT000782,ORD000424,CUS000123,My meal was spilled on arrival.,Food Quality
-TKT000783,ORD001682,CUS000088,One item is missing from my order.,Missing Items
-TKT000784,ORD000445,CUS000344,The food was cold and poor quality.,Food Quality
-TKT000785,ORD000381,CUS001082,Please update my delivery instructions.,Other
-TKT000786,ORD000560,CUS000419,I was charged twice for this order.,Payment
-TKT000787,ORD001277,CUS000584,My order arrived late by 99 minutes.,Late Delivery
-TKT000788,ORD002216,CUS000279,One item is missing from my order.,Missing Items
-TKT000789,ORD001283,CUS000613,My order arrived late by 56 minutes.,Late Delivery
-TKT000790,ORD003486,CUS000068,I need help with my order.,Late Delivery
-TKT000791,ORD003235,CUS000503,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000792,ORD000592,CUS000806,One item is missing from my order.,Missing Items
-TKT000793,ORD003378,CUS001471,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000794,ORD000947,CUS000878,Please check my order.,Missing Items
-TKT000795,ORD002418,CUS000618,My payment failed but money was deducted.,Payment
-TKT000796,ORD000875,CUS000873,Please check my order.,Other
-TKT000797,ORD001685,CUS000896,I need help with my order.,Missing Items
-TKT000798,ORD002166,CUS000580,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000799,ORD001383,CUS001338,My order arrived late by 78 minutes.,Late Delivery
-TKT000800,ORD001433,CUS000131,Please refund my order.,Refund
-TKT000801,ORD000231,CUS000211,The food was cold and poor quality.,Food Quality
-TKT000802,ORD003479,CUS000843,My order arrived late by 66 minutes.,Late Delivery
-TKT000803,ORD002114,CUS000546,I was charged twice for this order.,Payment
-TKT000804,ORD001382,CUS000895,My order arrived late by 32 minutes.,Late Delivery
-TKT000805,ORD002584,CUS000846,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000806,ORD000547,CUS000501,I want my money back for this order.,Refund
-TKT000807,ORD002207,CUS000750,One item is missing from my order.,Missing Items
-TKT000808,ORD003185,CUS000830,My meal was spilled on arrival.,Food Quality
-TKT000809,ORD000154,CUS001008,The drink I ordered was not delivered.,Missing Items
-TKT000810,ORD001777,CUS001290,I was charged twice for this order.,Payment
-TKT000811,ORD002158,CUS000784,My meal was spilled on arrival.,Food Quality
-TKT000812,ORD001960,CUS000796,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000813,ORD000960,CUS000392,I was charged twice for this order.,Payment
-TKT000814,ORD001435,CUS001358,My payment failed but money was deducted.,Payment
-TKT000815,ORD001527,CUS000427,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000816,ORD000473,CUS001189,The drink I ordered was not delivered.,Missing Items
-TKT000817,ORD001663,CUS001064,My payment failed but money was deducted.,Payment
-TKT000818,ORD000699,CUS001304,Please update my delivery instructions.,Other
-TKT000819,ORD000230,CUS000066,My payment failed but money was deducted.,Payment
-TKT000820,ORD001139,CUS000800,The food was cold and poor quality.,Food Quality
-TKT000821,ORD003373,CUS000902,Please check my order.,Late Delivery
-TKT000822,ORD003224,CUS000804,One item is missing from my order.,Missing Items
-TKT000823,ORD001805,CUS001090,I need help with my account.,Other
-TKT000824,ORD001288,CUS001409,My payment failed but money was deducted.,Payment
-TKT000825,ORD003088,CUS000306,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000826,ORD003930,CUS001198,Please update my delivery instructions.,Other
-TKT000827,ORD003918,CUS000763,Please refund my order.,Refund
-TKT000828,ORD000463,CUS001060,Please refund my order.,Refund
-TKT000829,ORD003931,CUS001297,My meal was spilled on arrival.,Food Quality
-TKT000830,ORD000045,CUS001239,The drink I ordered was not delivered.,Missing Items
-TKT000831,ORD000425,CUS000604,Please check my order.,Other
-TKT000832,ORD002683,CUS000206,My payment failed but money was deducted.,Payment
-TKT000833,ORD001364,CUS000376,My order arrived late by 23 minutes.,Late Delivery
-TKT000834,ORD002570,CUS000536,Please refund my order.,Refund
-TKT000835,ORD001130,CUS001318,My meal was spilled on arrival.,Food Quality
-TKT000836,ORD000430,CUS001065,The drink I ordered was not delivered.,Missing Items
-TKT000837,ORD000097,CUS000742,One item is missing from my order.,Missing Items
-TKT000838,ORD003114,CUS000283,The drink I ordered was not delivered.,Missing Items
-TKT000839,ORD000322,CUS001329,My meal was spilled on arrival.,Food Quality
-TKT000840,ORD002551,CUS000550,Please update my delivery instructions.,Other
-TKT000841,ORD001531,CUS001126,One item is missing from my order.,Missing Items
-TKT000842,ORD001334,CUS000496,I need help with my account.,Other
-TKT000843,ORD002809,CUS000106,I was charged twice for this order.,Payment
-TKT000844,ORD000172,CUS001452,I want my money back for this order.,Refund
-TKT000845,ORD001702,CUS001082,The food was cold and poor quality.,Food Quality
-TKT000846,ORD002172,CUS000296,One item is missing from my order.,Missing Items
-TKT000847,ORD001105,CUS001183,Please refund my order.,Refund
-TKT000848,ORD000345,CUS000670,Please check my order.,Refund
-TKT000849,ORD003347,CUS000361,One item is missing from my order.,Missing Items
-TKT000850,ORD003997,CUS001390,My meal was spilled on arrival.,Food Quality
-TKT000851,ORD001572,CUS001275,One item is missing from my order.,Missing Items
-TKT000852,ORD000283,CUS000691,My meal was spilled on arrival.,Food Quality
-TKT000853,ORD002281,CUS000474,Please update my delivery instructions.,Other
-TKT000854,ORD000872,CUS001218,Please update my delivery instructions.,Other
-TKT000855,ORD000548,CUS000134,My payment failed but money was deducted.,Payment
-TKT000856,ORD002930,CUS000761,The food was cold and poor quality.,Food Quality
-TKT000857,ORD002875,CUS001469,My payment failed but money was deducted.,Payment
-TKT000858,ORD003329,CUS001391,My payment failed but money was deducted.,Payment
-TKT000859,ORD000626,CUS000340,One item is missing from my order.,Missing Items
-TKT000860,ORD000172,CUS001452,I was charged twice for this order.,Payment
-TKT000861,ORD002091,CUS000519,I was charged twice for this order.,Payment
-TKT000862,ORD003077,CUS001274,Please update my delivery instructions.,Other
-TKT000863,ORD001549,CUS000720,The drink I ordered was not delivered.,Missing Items
-TKT000864,ORD002587,CUS001182,Please update my delivery instructions.,Other
-TKT000865,ORD003178,CUS000682,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000866,ORD003953,CUS001031,The drink I ordered was not delivered.,Missing Items
-TKT000867,ORD000135,CUS001078,My order arrived late by 5 minutes.,Late Delivery
-TKT000868,ORD002342,CUS000942,I want my money back for this order.,Refund
-TKT000869,ORD003166,CUS000106,The drink I ordered was not delivered.,Missing Items
-TKT000870,ORD001845,CUS001045,I need help with my account.,Other
-TKT000871,ORD000845,CUS000271,The food was cold and poor quality.,Food Quality
-TKT000872,ORD002558,CUS000466,My payment failed but money was deducted.,Payment
-TKT000873,ORD003868,CUS000145,My order arrived late by 82 minutes.,Late Delivery
-TKT000874,ORD002607,CUS001357,Please refund my order.,Refund
-TKT000875,ORD000069,CUS001462,Please update my delivery instructions.,Other
-TKT000876,ORD003654,CUS000450,My order arrived late by 91 minutes.,Late Delivery
-TKT000877,ORD002611,CUS000838,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000878,ORD001742,CUS000538,My payment failed but money was deducted.,Payment
-TKT000879,ORD000728,CUS000372,I need help with my account.,Other
-TKT000880,ORD000229,CUS000875,The drink I ordered was not delivered.,Missing Items
-TKT000881,ORD000277,CUS000812,I need help with my account.,Other
-TKT000882,ORD001818,CUS000975,Please update my delivery instructions.,Other
-TKT000883,ORD002736,CUS000327,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000884,ORD003758,CUS000594,I need help with my account.,Other
-TKT000885,ORD002036,CUS001340,One item is missing from my order.,Missing Items
-TKT000886,ORD003436,CUS000837,Please check my order.,Refund
-TKT000887,ORD001802,CUS000913,One item is missing from my order.,Missing Items
-TKT000888,ORD002615,CUS000882,Please update my delivery instructions.,Other
-TKT000889,ORD002271,CUS000635,My meal was spilled on arrival.,Food Quality
-TKT000890,ORD000502,CUS001341,My payment failed but money was deducted.,Payment
-TKT000891,ORD003895,CUS000763,My order arrived late by 58 minutes.,Late Delivery
-TKT000892,ORD002506,CUS001462,I need help with my order.,Missing Items
-TKT000893,ORD002511,CUS001360,One item is missing from my order.,Missing Items
-TKT000894,ORD002142,CUS001497,The food was cold and poor quality.,Food Quality
-TKT000895,ORD001233,CUS000580,I need help with my account.,Other
-TKT000896,ORD001805,CUS001090,My payment failed but money was deducted.,Payment
-TKT000897,ORD003261,CUS000914,Please refund my order.,Refund
-TKT000898,ORD001192,CUS000854,One item is missing from my order.,Missing Items
-TKT000899,ORD000378,CUS000839,I need help with my account.,Other
-TKT000900,ORD002085,CUS000308,Please check my order.,Refund
-TKT000901,ORD001554,CUS000061,My order arrived late by 85 minutes.,Late Delivery
-TKT000902,ORD003926,CUS000806,Please check my order.,Payment
-TKT000903,ORD003668,CUS000933,One item is missing from my order.,Missing Items
-TKT000904,ORD001567,CUS000538,The drink I ordered was not delivered.,Missing Items
-TKT000905,ORD001052,CUS000114,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000906,ORD000295,CUS001430,My payment failed but money was deducted.,Payment
-TKT000907,ORD002373,CUS000800,The food was cold and poor quality.,Food Quality
-TKT000908,ORD001848,CUS000176,My meal was spilled on arrival.,Food Quality
-TKT000909,ORD003234,CUS001425,I was charged twice for this order.,Payment
-TKT000910,ORD001764,CUS000057,The food was cold and poor quality.,Food Quality
-TKT000911,ORD002867,CUS000673,One item is missing from my order.,Missing Items
-TKT000912,ORD000905,CUS000217,One item is missing from my order.,Missing Items
-TKT000913,ORD001252,CUS000276,One item is missing from my order.,Missing Items
-TKT000914,ORD002202,CUS000893,Please update my delivery instructions.,Other
-TKT000915,ORD001971,CUS001105,Please refund my order.,Refund
-TKT000916,ORD001951,CUS000542,The drink I ordered was not delivered.,Missing Items
-TKT000917,ORD002836,CUS001331,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000918,ORD001347,CUS000833,My payment failed but money was deducted.,Payment
-TKT000919,ORD003682,CUS000090,The food was cold and poor quality.,Food Quality
-TKT000920,ORD002130,CUS000467,The drink I ordered was not delivered.,Missing Items
-TKT000921,ORD000643,CUS000661,The drink I ordered was not delivered.,Missing Items
-TKT000922,ORD001058,CUS000298,I was charged twice for this order.,Payment
-TKT000923,ORD003585,CUS000076,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000924,ORD000394,CUS000889,I want my money back for this order.,Refund
-TKT000925,ORD000030,CUS000671,My meal was spilled on arrival.,Food Quality
-TKT000926,ORD003458,CUS001154,Please update my delivery instructions.,Other
-TKT000927,ORD003092,CUS001368,The food was cold and poor quality.,Food Quality
-TKT000928,ORD003887,CUS000383,Please refund my order.,Refund
-TKT000929,ORD002015,CUS001305,Please update my delivery instructions.,Other
-TKT000930,ORD001121,CUS001315,Please check my order.,Food Quality
-TKT000931,ORD003705,CUS001481,Please update my delivery instructions.,Other
-TKT000932,ORD002439,CUS001026,Please refund my order.,Refund
-TKT000933,ORD000577,CUS000543,The delivery is delayed; when will it arrive?,Late Delivery
-TKT000934,ORD002932,CUS000402,Please update my delivery instructions.,Other
-TKT000935,ORD000438,CUS001309,Please update my delivery instructions.,Other
-TKT000936,ORD002313,CUS001064,I want my money back for this order.,Refund
-TKT000937,ORD003066,CUS001043,My order arrived late by 49 minutes.,Late Delivery
-TKT000938,ORD001040,CUS001205,The food was cold and poor quality.,Food Quality
-TKT000939,ORD000222,CUS000397,The food was cold and poor quality.,Food Quality
-TKT000940,ORD000359,CUS001015,I was charged twice for this order.,Payment
-TKT000941,ORD000261,CUS000296,I need help with my order.,Other
-TKT000942,ORD002113,CUS000413,One item is missing from my order.,Missing Items
-TKT000943,ORD001969,CUS000635,Please update my delivery instructions.,Other
-TKT000944,ORD000161,CUS000564,Please check my order.,Food Quality
-TKT000945,ORD002319,CUS000673,I need help with my order.,Payment
-TKT000946,ORD003798,CUS001403,Please update my delivery instructions.,Other
-TKT000947,ORD002033,CUS000932,My meal was spilled on arrival.,Food Quality
-TKT000948,ORD003938,CUS001049,My order arrived late by 77 minutes.,Late Delivery
-TKT000949,ORD002735,CUS000266,Please update my delivery instructions.,Other
-TKT000950,ORD002707,CUS001095,My payment failed but money was deducted.,Payment
-TKT000951,ORD002905,CUS001014,My meal was spilled on arrival.,Food Quality
-TKT000952,ORD003594,CUS000294,I need help with my order.,Food Quality
-TKT000953,ORD003177,CUS000372,I want my money back for this order.,Refund
-TKT000954,ORD001555,CUS001126,My payment failed but money was deducted.,Payment
-TKT000955,ORD003797,CUS000638,I want my money back for this order.,Refund
-TKT000956,ORD003082,CUS000461,I was charged twice for this order.,Payment
-TKT000957,ORD001057,CUS000049,My payment failed but money was deducted.,Payment
-TKT000958,ORD000669,CUS000664,One item is missing from my order.,Missing Items
-TKT000959,ORD002210,CUS000176,One item is missing from my order.,Missing Items
-TKT000960,ORD001994,CUS000849,The drink I ordered was not delivered.,Missing Items
-TKT000961,ORD003268,CUS000548,I was charged twice for this order.,Payment
-TKT000962,ORD002604,CUS001326,I want my money back for this order.,Refund
-TKT000963,ORD003868,CUS000145,Please refund my order.,Refund
-TKT000964,ORD003616,CUS000414,I want my money back for this order.,Refund
-TKT000965,ORD000849,CUS000018,Please refund my order.,Refund
-TKT000966,ORD001255,CUS000436,One item is missing from my order.,Missing Items
-TKT000967,ORD000124,CUS000669,I need help with my account.,Other
-TKT000968,ORD002445,CUS001210,My order arrived late by 82 minutes.,Late Delivery
-TKT000969,ORD003723,CUS000729,Please update my delivery instructions.,Other
-TKT000970,ORD000530,CUS000255,I need help with my order.,Late Delivery
-TKT000971,ORD003470,CUS000316,Please refund my order.,Refund
-TKT000972,ORD003552,CUS001181,One item is missing from my order.,Missing Items
-TKT000973,ORD003855,CUS000569,Please update my delivery instructions.,Other
-TKT000974,ORD000184,CUS001314,One item is missing from my order.,Missing Items
-TKT000975,ORD000388,CUS000737,I was charged twice for this order.,Payment
-TKT000976,ORD002176,CUS000468,My order arrived late by 80 minutes.,Late Delivery
-TKT000977,ORD000101,CUS001241,I need help with my order.,Late Delivery
-TKT000978,ORD000204,CUS001430,Please check my order.,Late Delivery
-TKT000979,ORD000227,CUS000110,I was charged twice for this order.,Payment
-TKT000980,ORD001920,CUS000158,My order arrived late by 43 minutes.,Late Delivery
-TKT000981,ORD001291,CUS000855,My order arrived late by 117 minutes.,Late Delivery
-TKT000982,ORD000839,CUS001289,Please update my delivery instructions.,Other
-TKT000983,ORD001846,CUS000948,I was charged twice for this order.,Payment
-TKT000984,ORD000317,CUS000310,One item is missing from my order.,Missing Items
-TKT000985,ORD003498,CUS000497,My meal was spilled on arrival.,Food Quality
-TKT000986,ORD001140,CUS000553,The drink I ordered was not delivered.,Missing Items
-TKT000987,ORD001528,CUS000131,Please check my order.,Food Quality
-TKT000988,ORD002226,CUS000072,I was charged twice for this order.,Payment
-TKT000989,ORD001595,CUS001432,Please update my delivery instructions.,Other
-TKT000990,ORD001560,CUS001389,My payment failed but money was deducted.,Payment
-TKT000991,ORD000057,CUS000752,I want my money back for this order.,Refund
-TKT000992,ORD003662,CUS000842,I need help with my account.,Other
-TKT000993,ORD002721,CUS000382,I was charged twice for this order.,Payment
-TKT000994,ORD000751,CUS000539,My order arrived late by 53 minutes.,Late Delivery
-TKT000995,ORD000732,CUS001123,I need help with my account.,Other
-TKT000996,ORD002206,CUS001495,The food was cold and poor quality.,Food Quality
-TKT000997,ORD000050,CUS001351,Please update my delivery instructions.,Other
-TKT000998,ORD001818,CUS000975,My order arrived late by 39 minutes.,Late Delivery
-TKT000999,ORD001253,CUS000885,I need help with my account.,Other
-TKT001000,ORD001731,CUS000756,My order arrived late by 89 minutes.,Late Delivery
-TKT001001,ORD000016,CUS000757,The food was cold and poor quality.,Food Quality
-TKT001002,ORD000079,CUS000078,The drink I ordered was not delivered.,Missing Items
-TKT001003,ORD001431,CUS000921,Please update my delivery instructions.,Other
-TKT001004,ORD003942,CUS001498,I want my money back for this order.,Refund
-TKT001005,ORD002681,CUS001134,I need help with my order.,Late Delivery
-TKT001006,ORD000857,CUS000385,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001007,ORD002962,CUS000449,I want my money back for this order.,Refund
-TKT001008,ORD000195,CUS001326,I was charged twice for this order.,Payment
-TKT001009,ORD001454,CUS001205,One item is missing from my order.,Missing Items
-TKT001010,ORD000658,CUS001140,I was charged twice for this order.,Payment
-TKT001011,ORD002916,CUS000687,I need help with my account.,Other
-TKT001012,ORD000929,CUS000887,My payment failed but money was deducted.,Payment
-TKT001013,ORD002596,CUS000778,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001014,ORD002245,CUS001212,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001015,ORD003164,CUS000313,I was charged twice for this order.,Payment
-TKT001016,ORD002847,CUS000196,The drink I ordered was not delivered.,Missing Items
-TKT001017,ORD000027,CUS000504,The food was cold and poor quality.,Food Quality
-TKT001018,ORD003687,CUS001434,I want my money back for this order.,Refund
-TKT001019,ORD001493,CUS000929,I need help with my account.,Other
-TKT001020,ORD000890,CUS001145,One item is missing from my order.,Missing Items
-TKT001021,ORD002492,CUS000398,The drink I ordered was not delivered.,Missing Items
-TKT001022,ORD003675,CUS001464,The drink I ordered was not delivered.,Missing Items
-TKT001023,ORD000644,CUS000635,Please refund my order.,Refund
-TKT001024,ORD003246,CUS001256,Please refund my order.,Refund
-TKT001025,ORD002656,CUS000898,Please update my delivery instructions.,Other
-TKT001026,ORD002105,CUS001436,I need help with my account.,Other
-TKT001027,ORD002443,CUS001064,My order arrived late by 46 minutes.,Late Delivery
-TKT001028,ORD003446,CUS001321,The drink I ordered was not delivered.,Missing Items
-TKT001029,ORD000951,CUS000679,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001030,ORD003617,CUS001049,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001031,ORD000891,CUS000960,Please update my delivery instructions.,Other
-TKT001032,ORD002230,CUS000429,Please update my delivery instructions.,Other
-TKT001033,ORD003150,CUS000502,My meal was spilled on arrival.,Food Quality
-TKT001034,ORD002400,CUS001293,The drink I ordered was not delivered.,Missing Items
-TKT001035,ORD001769,CUS000136,Please update my delivery instructions.,Other
-TKT001036,ORD002497,CUS001003,My payment failed but money was deducted.,Payment
-TKT001037,ORD000363,CUS001420,I was charged twice for this order.,Payment
-TKT001038,ORD001572,CUS001275,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001039,ORD002117,CUS000667,My meal was spilled on arrival.,Food Quality
-TKT001040,ORD003343,CUS000732,The drink I ordered was not delivered.,Missing Items
-TKT001041,ORD001671,CUS000454,Please update my delivery instructions.,Other
-TKT001042,ORD000829,CUS001355,My payment failed but money was deducted.,Payment
-TKT001043,ORD000662,CUS000117,My meal was spilled on arrival.,Food Quality
-TKT001044,ORD003010,CUS000170,Please refund my order.,Refund
-TKT001045,ORD000785,CUS000429,Please refund my order.,Refund
-TKT001046,ORD003151,CUS000694,My payment failed but money was deducted.,Payment
-TKT001047,ORD001179,CUS001397,The food was cold and poor quality.,Food Quality
-TKT001048,ORD001726,CUS000678,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001049,ORD000330,CUS001000,The drink I ordered was not delivered.,Missing Items
-TKT001050,ORD003918,CUS000763,I need help with my account.,Other
-TKT001051,ORD001382,CUS000895,Please refund my order.,Refund
-TKT001052,ORD002218,CUS000446,My payment failed but money was deducted.,Payment
-TKT001053,ORD002346,CUS001372,The drink I ordered was not delivered.,Missing Items
-TKT001054,ORD003574,CUS000006,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001055,ORD001581,CUS000248,Please check my order.,Other
-TKT001056,ORD000754,CUS001128,Please update my delivery instructions.,Other
-TKT001057,ORD002359,CUS000731,I was charged twice for this order.,Payment
-TKT001058,ORD000354,CUS000486,I want my money back for this order.,Refund
-TKT001059,ORD001545,CUS000586,I need help with my account.,Other
-TKT001060,ORD003638,CUS000008,Please refund my order.,Refund
-TKT001061,ORD003620,CUS000338,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001062,ORD001659,CUS000803,One item is missing from my order.,Missing Items
-TKT001063,ORD003204,CUS000735,I was charged twice for this order.,Payment
-TKT001064,ORD003467,CUS001379,I need help with my order.,Payment
-TKT001065,ORD001395,CUS000712,My meal was spilled on arrival.,Food Quality
-TKT001066,ORD002576,CUS000191,One item is missing from my order.,Missing Items
-TKT001067,ORD003501,CUS001293,My meal was spilled on arrival.,Food Quality
-TKT001068,ORD002628,CUS001064,Please check my order.,Refund
-TKT001069,ORD002051,CUS000964,The food was cold and poor quality.,Food Quality
-TKT001070,ORD003753,CUS000604,I was charged twice for this order.,Payment
-TKT001071,ORD000322,CUS001329,My meal was spilled on arrival.,Food Quality
-TKT001072,ORD003934,CUS001011,I need help with my order.,Food Quality
-TKT001073,ORD000813,CUS000487,I was charged twice for this order.,Payment
-TKT001074,ORD003926,CUS000806,One item is missing from my order.,Missing Items
-TKT001075,ORD003183,CUS000381,I need help with my order.,Other
-TKT001076,ORD002772,CUS000431,The food was cold and poor quality.,Food Quality
-TKT001077,ORD002267,CUS001171,My payment failed but money was deducted.,Payment
-TKT001078,ORD003374,CUS000560,Please refund my order.,Refund
-TKT001079,ORD001486,CUS001045,My payment failed but money was deducted.,Payment
-TKT001080,ORD003548,CUS000776,The food was cold and poor quality.,Food Quality
-TKT001081,ORD001609,CUS000706,The drink I ordered was not delivered.,Missing Items
-TKT001082,ORD002359,CUS000731,The drink I ordered was not delivered.,Missing Items
-TKT001083,ORD001899,CUS000610,Please update my delivery instructions.,Other
-TKT001084,ORD002494,CUS000624,Please refund my order.,Refund
-TKT001085,ORD002566,CUS000162,The food was cold and poor quality.,Food Quality
-TKT001086,ORD001903,CUS001131,The food was cold and poor quality.,Food Quality
-TKT001087,ORD002699,CUS000057,Please refund my order.,Refund
-TKT001088,ORD003566,CUS001380,I want my money back for this order.,Refund
-TKT001089,ORD001731,CUS000756,One item is missing from my order.,Missing Items
-TKT001090,ORD003015,CUS000339,My order arrived late by 90 minutes.,Late Delivery
-TKT001091,ORD002965,CUS000268,My order arrived late by 103 minutes.,Late Delivery
-TKT001092,ORD003609,CUS001465,Please refund my order.,Refund
-TKT001093,ORD000371,CUS000390,The drink I ordered was not delivered.,Missing Items
-TKT001094,ORD002140,CUS000474,One item is missing from my order.,Missing Items
-TKT001095,ORD001693,CUS001188,The drink I ordered was not delivered.,Missing Items
-TKT001096,ORD001879,CUS000456,I want my money back for this order.,Refund
-TKT001097,ORD001260,CUS000238,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001098,ORD000644,CUS000635,Please update my delivery instructions.,Other
-TKT001099,ORD002924,CUS001453,My payment failed but money was deducted.,Payment
-TKT001100,ORD002945,CUS000979,One item is missing from my order.,Missing Items
-TKT001101,ORD001985,CUS000649,Please refund my order.,Refund
-TKT001102,ORD003430,CUS000969,The drink I ordered was not delivered.,Missing Items
-TKT001103,ORD002476,CUS001380,My payment failed but money was deducted.,Payment
-TKT001104,ORD003901,CUS000885,The drink I ordered was not delivered.,Missing Items
-TKT001105,ORD001576,CUS000727,One item is missing from my order.,Missing Items
-TKT001106,ORD002241,CUS000366,Please refund my order.,Refund
-TKT001107,ORD002485,CUS000207,My payment failed but money was deducted.,Payment
-TKT001108,ORD003266,CUS000179,I need help with my account.,Other
-TKT001109,ORD003419,CUS000341,One item is missing from my order.,Missing Items
-TKT001110,ORD000786,CUS000175,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001111,ORD003957,CUS001063,I need help with my account.,Other
-TKT001112,ORD003080,CUS000497,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001113,ORD001822,CUS000273,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001114,ORD000119,CUS000376,I was charged twice for this order.,Payment
-TKT001115,ORD000900,CUS000540,Please refund my order.,Refund
-TKT001116,ORD002787,CUS001430,Please check my order.,Missing Items
-TKT001117,ORD000486,CUS000056,I was charged twice for this order.,Payment
-TKT001118,ORD000350,CUS000993,My order arrived late by 23 minutes.,Late Delivery
-TKT001119,ORD003075,CUS000390,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001120,ORD000543,CUS000390,The food was cold and poor quality.,Food Quality
-TKT001121,ORD003156,CUS000388,My payment failed but money was deducted.,Payment
-TKT001122,ORD002157,CUS000484,Please update my delivery instructions.,Other
-TKT001123,ORD001920,CUS000158,I need help with my account.,Other
-TKT001124,ORD003140,CUS000424,I was charged twice for this order.,Payment
-TKT001125,ORD000753,CUS000023,I need help with my account.,Other
-TKT001126,ORD002169,CUS001199,I want my money back for this order.,Refund
-TKT001127,ORD003942,CUS001498,My payment failed but money was deducted.,Payment
-TKT001128,ORD000492,CUS001419,Please update my delivery instructions.,Other
-TKT001129,ORD000844,CUS000071,I need help with my order.,Payment
-TKT001130,ORD001042,CUS000771,Please refund my order.,Refund
-TKT001131,ORD001936,CUS000747,I want my money back for this order.,Refund
-TKT001132,ORD003796,CUS000494,I was charged twice for this order.,Payment
-TKT001133,ORD003295,CUS001345,I want my money back for this order.,Refund
-TKT001134,ORD000729,CUS001144,One item is missing from my order.,Missing Items
-TKT001135,ORD001513,CUS001277,My payment failed but money was deducted.,Payment
-TKT001136,ORD000087,CUS000111,The food was cold and poor quality.,Food Quality
-TKT001137,ORD002569,CUS000431,My order arrived late by 52 minutes.,Late Delivery
-TKT001138,ORD001820,CUS001280,My meal was spilled on arrival.,Food Quality
-TKT001139,ORD001791,CUS001374,My order arrived late by 106 minutes.,Late Delivery
-TKT001140,ORD001086,CUS001121,Please refund my order.,Refund
-TKT001141,ORD001474,CUS000332,Please refund my order.,Refund
-TKT001142,ORD001692,CUS001215,Please refund my order.,Refund
-TKT001143,ORD003215,CUS000583,I need help with my account.,Other
-TKT001144,ORD000757,CUS000301,The food was cold and poor quality.,Food Quality
-TKT001145,ORD003382,CUS000954,Please check my order.,Food Quality
-TKT001146,ORD003871,CUS000592,My order arrived late by 93 minutes.,Late Delivery
-TKT001147,ORD001236,CUS000127,Please refund my order.,Refund
-TKT001148,ORD003186,CUS000893,My meal was spilled on arrival.,Food Quality
-TKT001149,ORD003549,CUS001368,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001150,ORD000424,CUS000123,I need help with my account.,Other
-TKT001151,ORD003885,CUS001400,One item is missing from my order.,Missing Items
-TKT001152,ORD000721,CUS000665,Please refund my order.,Refund
-TKT001153,ORD001942,CUS000611,My order arrived late by 27 minutes.,Late Delivery
-TKT001154,ORD000652,CUS000823,Please check my order.,Payment
-TKT001155,ORD002794,CUS001121,The drink I ordered was not delivered.,Missing Items
-TKT001156,ORD002474,CUS001095,Please update my delivery instructions.,Other
-TKT001157,ORD001749,CUS000594,I was charged twice for this order.,Payment
-TKT001158,ORD001258,CUS000150,Please update my delivery instructions.,Other
-TKT001159,ORD002947,CUS000373,I want my money back for this order.,Refund
-TKT001160,ORD003066,CUS001043,My payment failed but money was deducted.,Payment
-TKT001161,ORD001552,CUS000222,The drink I ordered was not delivered.,Missing Items
-TKT001162,ORD002084,CUS000111,I want my money back for this order.,Refund
-TKT001163,ORD002499,CUS000535,My meal was spilled on arrival.,Food Quality
-TKT001164,ORD001808,CUS000111,Please update my delivery instructions.,Other
-TKT001165,ORD003192,CUS001346,My meal was spilled on arrival.,Food Quality
-TKT001166,ORD003695,CUS000870,My order arrived late by 19 minutes.,Late Delivery
-TKT001167,ORD003855,CUS000569,One item is missing from my order.,Missing Items
-TKT001168,ORD000872,CUS001218,One item is missing from my order.,Missing Items
-TKT001169,ORD002843,CUS001365,Please refund my order.,Refund
-TKT001170,ORD003303,CUS000151,I need help with my account.,Other
-TKT001171,ORD001707,CUS000825,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001172,ORD000472,CUS000119,Please update my delivery instructions.,Other
-TKT001173,ORD003939,CUS001070,The drink I ordered was not delivered.,Missing Items
-TKT001174,ORD003842,CUS000382,Please refund my order.,Refund
-TKT001175,ORD001688,CUS001452,My meal was spilled on arrival.,Food Quality
-TKT001176,ORD001611,CUS001195,My order arrived late by 19 minutes.,Late Delivery
-TKT001177,ORD001845,CUS001045,My order arrived late by 17 minutes.,Late Delivery
-TKT001178,ORD003665,CUS000083,My order arrived late by 61 minutes.,Late Delivery
-TKT001179,ORD002100,CUS001434,My payment failed but money was deducted.,Payment
-TKT001180,ORD000984,CUS001197,My order arrived late by 18 minutes.,Late Delivery
-TKT001181,ORD003169,CUS000242,My order arrived late by 117 minutes.,Late Delivery
-TKT001182,ORD003582,CUS001172,One item is missing from my order.,Missing Items
-TKT001183,ORD000350,CUS000993,Please check my order.,Payment
-TKT001184,ORD003060,CUS001106,I want my money back for this order.,Refund
-TKT001185,ORD000387,CUS000635,One item is missing from my order.,Missing Items
-TKT001186,ORD003391,CUS001118,I need help with my account.,Other
-TKT001187,ORD002515,CUS000450,Please refund my order.,Refund
-TKT001188,ORD003735,CUS000154,The food was cold and poor quality.,Food Quality
-TKT001189,ORD002122,CUS000601,Please update my delivery instructions.,Other
-TKT001190,ORD003439,CUS001443,The drink I ordered was not delivered.,Missing Items
-TKT001191,ORD000264,CUS000139,Please refund my order.,Refund
-TKT001192,ORD002843,CUS001365,I need help with my order.,Other
-TKT001193,ORD000230,CUS000066,I was charged twice for this order.,Payment
-TKT001194,ORD003923,CUS001367,My payment failed but money was deducted.,Payment
-TKT001195,ORD000729,CUS001144,I was charged twice for this order.,Payment
-TKT001196,ORD003885,CUS001400,The food was cold and poor quality.,Food Quality
-TKT001197,ORD000977,CUS000379,The delivery is delayed; when will it arrive?,Late Delivery
-TKT001198,ORD001927,CUS001432,My order arrived late by 14 minutes.,Late Delivery
-TKT001199,ORD001034,CUS000265,The drink I ordered was not delivered.,Missing Items
-TKT001200,ORD002499,CUS000535,One item is missing from my order.,Missing Items
+ticket_id,order_id,ticket_text,category
+T0545,ORD002918,"I was promised a refund but nothing has come back to my account, very disappointed!!!",refund_status
+T0161,ORD003102,"GOT PANEER INSTEAD OF CHICKEN, WRONG ITEM DELIVERED, THIS IS URGENT",wrong_or_missing_item
+T0439,ORD000893,"CARD WAS CHARGED AND THE APP SAYS PAYMENT PENDING, THIS IS URGENT",payment_failure
+T0261,ORD000839,"incomplete order delivered, the raita is absent https://help.example.com/t/6474",wrong_or_missing_item
+T0033,ORD002593,"order delayed by almost an hour, nobody is updating me, thanks",late_delivery
+T0390,ORD003441,"MONEY GOT DEBITED FROM MY ACCOUNT BUT THE ORDER WAS NOT CONFIRMED, ALSO FOOD QUALITY WAS TERRIBLE, KINDLY RESOLVE",payment_failure
+T0773,ORD000610,"Cannot log in, the otp never arrives on my phone!!!",app_or_account
+T0353,ORD001737,"money got debited from my account but the order was not confirmed, also how many more days will the refund take to reflect, thanks",payment_failure
+T0029,ORD002963,food still has not reached me after waiting so long,late_delivery
+T0555,ORD001206,"where is my refund, it has been 4 days since the cancellation",refund_status
+T0024,ORD003342,"order delayed by almost an hour, nobody is updating me",late_delivery
+T0317,ORD003230,"upi transaction stuck, the order shows unpaid but my bank charged me, also my order is very late",payment_failure
+T0471,ORD002185,"cancelled my order last week and the money has not returned, please help https://help.example.com/t/5162",refund_status
+T0542,ORD002527,"how many more days will the refund take to reflect, also why is my dinner so delayed, please help order #ORD003456",refund_status
+T0814,ORD001626,kyc verification is stuck and I cannot continue @support #worstservice,app_or_account
+T0617,ORD003762,"THE COLD COFFEE WAS SPILLED EVERYWHERE AND THE PACKING WAS LEAKING, ALSO MY ITEM WAS NOT IN THE PACKAGE AT ALL",food_quality
+T0880,ORD001558,"my account got locked after a password reset attempt, also quality is bad, very disappointed",app_or_account
+T0234,ORD002075,"INCOMPLETE ORDER DELIVERED, THE PANEER TIKKA IS ABSENT",wrong_or_missing_item
+T0419,ORD000769,"upi transaction stuck, the order shows unpaid but my bank charged me",payment_failure
+T0536,ORD001417,"where is my refund, it has been 8 days since the cancellation, kindly resolve",refund_status
+T0768,ORD003090,"cannot log in, the otp never arrives on my phone",app_or_account
+T0253,ORD001632,"got paneer instead of chicken, wrong item delivered, this is urgent",wrong_or_missing_item
+T0105,ORD002508,"why is my dinner so delayed, the eta keeps increasing, need a quick solution",late_delivery
+T0540,ORD003443,"cancelled my order last week and the money has not returned, need a quick solution",refund_status
+T0080,ORD001770,rider keeps circling and my order has not arrived yet,late_delivery
+T0008,ORD002956,"Why is my dinner so delayed, the eta keeps increasing, need a quick solution!!!",late_delivery
+T0781,ORD003121,The app keeps freezing on the payment page!!!,app_or_account
+T0607,ORD001724,the veg biryani was spilled everywhere and the packing was leaking,food_quality
+T0154,ORD000867,my veg biryani was not in the package at all,wrong_or_missing_item
+T0449,ORD002945,money got debited from my account but the order was not confirmed,payment_failure
+T0137,ORD003354,"MY ORDER IS VERY LATE, IT WAS SUPPOSED TO ARRIVE 49 MINUTES AGO, VERY DISAPPOINTED order #ORD003975",late_delivery
+T0153,ORD001789,"got paneer instead of chicken, wrong item delivered order #ORD000150",wrong_or_missing_item
+T0826,ORD003488,the app keeps freezing on the payment page @support #worstservice,app_or_account
+T0845,ORD003863,my account got locked after a password reset attempt order #ORD003838,app_or_account
+T0001,ORD002582,"why is my dinner so delayed, the eta keeps increasing, need a quick solution order #ORD001991",late_delivery
+T0800,ORD000440,I want to change my registered mobile number,app_or_account
+T0847,ORD002558,"cannot log in, the otp never arrives on my phone",app_or_account
+T0642,ORD003055,"the food was cold and tasted stale when it arrived, thanks",food_quality
+T0226,ORD002121,"received a different order, half of the items are not mine, also upi transaction stuck, please help",wrong_or_missing_item
+T0037,ORD003802,"food still has not reached me after waiting so long, kindly resolve",late_delivery
+T0348,ORD001105,payment failed twice and the amount was still deducted,payment_failure
+T0610,ORD002938,"quality is bad, vegetables were rotten in the curry, also my order is very late, this is urgent",food_quality
+T0766,ORD000666,the app crashes every time I open the cart,app_or_account
+T0399,ORD000876,card was charged and the app says payment pending,payment_failure
+T0130,ORD003261,"the delivery partner is taking forever and the tracker is stuck, this is urgent https://help.example.com/t/2070",late_delivery
+T0006,ORD001409,"delivery time showed 30 minutes but it has already been much longer, this is urgent",late_delivery
+T0027,ORD001542,"I have been waiting since 65 minutes beyond the promised time, this is urgent @support #worstservice",late_delivery
+T0324,ORD000205,paid 287 rupees online and no order was placed,payment_failure
+T0125,ORD001326,"I have been waiting since 62 minutes beyond the promised time, please help",late_delivery
+T0195,ORD000347,THE RAITA I PAID FOR IS MISSING IN THE DELIVERY,wrong_or_missing_item
+T0103,ORD000508,"food still has not reached me after waiting so long, please help",late_delivery
+T0171,ORD001998,"incomplete order delivered, the masala dosa is absent",wrong_or_missing_item
+T0117,ORD001675,"Why is my dinner so delayed, the eta keeps increasing!!!",late_delivery
+T0745,ORD002872,"the biryani smelled bad and the rice was not fresh, also rider keeps circling and my order has not arrived yet",food_quality
+T0280,ORD003644,"Incomplete order delivered, the paneer tikka is absent!!!",wrong_or_missing_item
+T0238,ORD001098,"MY MASALA DOSA WAS NOT IN THE PACKAGE AT ALL, KINDLY RESOLVE",wrong_or_missing_item
+T0603,ORD002455,"the biryani smelled bad and the rice was not fresh, this is urgent https://help.example.com/t/7391",food_quality
+T0497,ORD002501,"refund still not credited, please check the status, very disappointed",refund_status
+T0631,ORD000837,"The biryani smelled bad and the rice was not fresh, kindly resolve!!! https://help.example.com/t/2171 @support #worstservice",food_quality
+T0370,ORD000196,"double payment taken for a single order, this is urgent",payment_failure
+T0682,ORD002749,"the biryani smelled bad and the rice was not fresh, kindly resolve",food_quality
+T0568,ORD002902,refund shows processed but I have not received it in my bank,refund_status
+T0241,ORD001476,"one item is missing from my bag, I ordered raita but it was not there",wrong_or_missing_item
+T0362,ORD001586,"DOUBLE PAYMENT TAKEN FOR A SINGLE ORDER, VERY DISAPPOINTED",payment_failure
+T0694,ORD002795,"The biryani smelled bad and the rice was not fresh, also got paneer instead of chicken!!!",food_quality
+T0503,ORD000309,cancelled my order last week and the money has not returned,refund_status
+T0218,ORD002941,the masala dosa I paid for is missing in the delivery,wrong_or_missing_item
+T0003,ORD000485,"the delivery partner is taking forever and the tracker is stuck, this is urgent",late_delivery
+T0720,ORD003306,"portion size was tiny and the taste was awful, need a quick solution",food_quality
+T0456,ORD003304,"PLEASE SHARE THE REFUND REFERENCE, AMOUNT NOT RECEIVED, THIS IS URGENT @support #worstservice",refund_status
+T0333,ORD003925,"the wallet payment did not go through yet money is gone, also unable to update my delivery address in the application",payment_failure
+T0718,ORD001298,"THE VEG BIRYANI WAS BURNT AND INEDIBLE, ALSO THE PROMO CODE FIELD DOES NOT LOAD AND THE SCREEN GOES BLANK, PLEASE HELP",food_quality
+T0310,ORD001922,"UPI TRANSACTION STUCK, THE ORDER SHOWS UNPAID BUT MY BANK CHARGED ME, THANKS",payment_failure
+T0111,ORD001982,"MY ORDER IS VERY LATE, IT WAS SUPPOSED TO ARRIVE 48 MINUTES AGO, ALSO GOT PANEER INSTEAD OF CHICKEN https://help.example.com/t/4320",late_delivery
+T0866,ORD000075,"The app crashes every time i open the cart, very disappointed!!!",app_or_account
+T0036,ORD002866,"why is my dinner so delayed, the eta keeps increasing",late_delivery
+T0754,ORD003919,"the promo code field does not load and the screen goes blank, kindly resolve",app_or_account
+T0711,ORD000807,"FOOD QUALITY WAS TERRIBLE, SOGGY AND UNDERCOOKED, NEED A QUICK SOLUTION order #ORD002492",food_quality
+T0533,ORD002131,"waiting for my money back from a cancelled order, need a quick solution https://help.example.com/t/7313",refund_status
+T0884,ORD003534,"I want to change my registered mobile number, kindly resolve order #ORD003434",app_or_account
+T0758,ORD000818,"the promo code field does not load and the screen goes blank, also my item was not in the package at all, need a quick solution order #ORD002317",app_or_account
+T0539,ORD001492,waiting for my money back from a cancelled order,refund_status
+T0585,ORD003631,how many more days will the refund take to reflect,refund_status
+T0148,ORD003528,"my order is very late, it was supposed to arrive 64 minutes ago order #ORD000387",late_delivery
+T0200,ORD001637,"you sent the wrong dish, I asked for raita and received something else, very disappointed",wrong_or_missing_item
+T0640,ORD000571,Portion size was tiny and the taste was awful!!!,food_quality
+T0131,ORD001690,"food still has not reached me after waiting so long, need a quick solution",late_delivery
+T0209,ORD000751,"you sent the wrong dish, I asked for paneer tikka and received something else, also food still has not reached me after waiting so long, please help",wrong_or_missing_item
+T0462,ORD002773,"refund still not credited, please check the status",refund_status
+T0700,ORD001991,"Found a hair in my masala dosa, this is unhygienic!!!",food_quality
+T0676,ORD003300,"QUALITY IS BAD, VEGETABLES WERE ROTTEN IN THE CURRY, ALSO MONEY GOT DEBITED FROM MY ACCOUNT BUT THE ORDER WAS NOT CONFIRMED order #ORD000737",food_quality
+T0420,ORD003332,payment failed twice and the amount was still deducted,payment_failure
+T0096,ORD001085,"why is my dinner so delayed, the eta keeps increasing, also kyc verification is stuck and I cannot continue",late_delivery
+T0763,ORD002477,"the app crashes every time I open the cart, thanks @support #worstservice",app_or_account
+T0580,ORD003687,"WHERE IS MY REFUND, IT HAS BEEN 7 DAYS SINCE THE CANCELLATION, THIS IS URGENT",refund_status
+T0804,ORD001174,"the app keeps freezing on the payment page, also one item is missing from my bag",app_or_account
+T0858,ORD000188,"THE APP CRASHES EVERY TIME I OPEN THE CART, PLEASE HELP",app_or_account
+T0633,ORD003843,the biryani smelled bad and the rice was not fresh,food_quality
+T0563,ORD003931,"REFUND STILL NOT CREDITED, PLEASE CHECK THE STATUS, ALSO UNABLE TO UPDATE MY DELIVERY ADDRESS IN THE APPLICATION, THANKS",refund_status
+T0802,ORD003277,kyc verification is stuck and I cannot continue,app_or_account
+T0777,ORD001356,My account got locked after a password reset attempt!!!,app_or_account
+T0321,ORD003301,card was charged and the app says payment pending,payment_failure
+T0867,ORD003843,THE PROMO CODE FIELD DOES NOT LOAD AND THE SCREEN GOES BLANK,app_or_account
+T0265,ORD002272,"incomplete order delivered, the gulab jamun is absent, thanks",wrong_or_missing_item
+T0645,ORD000328,"quality is bad, vegetables were rotten in the curry",food_quality
+T0829,ORD001677,"I want to change my registered mobile number, need a quick solution",app_or_account
+T0524,ORD003065,"Please share the refund reference, amount not received, also the app crashes every time i open the cart!!!",refund_status
+T0285,ORD000675,"received a different order, half of the items are not mine",wrong_or_missing_item
+T0577,ORD000001,"Waiting for my money back from a cancelled order, need a quick solution!!! order #ORD002092",refund_status
+T0264,ORD002214,"one item is missing from my bag, I ordered raita but it was not there, this is urgent",wrong_or_missing_item
+T0454,ORD001666,"refund shows processed but I have not received it in my bank, kindly resolve @support #worstservice",refund_status
+T0343,ORD002203,double payment taken for a single order,payment_failure
+T0619,ORD000196,"found a hair in my cold coffee, this is unhygienic, also money got debited from my account but the order was not confirmed, kindly resolve order #ORD003656",food_quality
+T0295,ORD002964,"they packed the wrong item and forgot the extra side, kindly resolve",wrong_or_missing_item
+T0342,ORD000204,"card was charged and the app says payment pending, very disappointed",payment_failure
+T0570,ORD000393,Refund shows processed but i have not received it in my bank!!!,refund_status
+T0025,ORD002144,"I have been waiting since 30 minutes beyond the promised time, thanks",late_delivery
+T0842,ORD001869,the app keeps freezing on the payment page,app_or_account
+T0608,ORD002928,"portion size was tiny and the taste was awful, please help",food_quality
+T0647,ORD002572,"quality is bad, vegetables were rotten in the curry, please help",food_quality
+T0837,ORD002862,"I want to change my registered mobile number, kindly resolve",app_or_account
+T0018,ORD001196,"why is my dinner so delayed, the eta keeps increasing, also one item is missing from my bag",late_delivery
+T0109,ORD001152,"why is my dinner so delayed, the eta keeps increasing",late_delivery
+T0250,ORD003840,"they packed the wrong item and forgot the extra side, need a quick solution",wrong_or_missing_item
+T0715,ORD002380,"the food was cold and tasted stale when it arrived, very disappointed",food_quality
+T0098,ORD002100,the delivery partner is taking forever and the tracker is stuck,late_delivery
+T0338,ORD000469,"upi transaction stuck, the order shows unpaid but my bank charged me, also the biryani smelled bad and the rice was not fresh",payment_failure
+T0797,ORD002733,"I want to change my registered mobile number, this is urgent",app_or_account
+T0030,ORD002165,"order delayed by almost an hour, nobody is updating me, also upi transaction stuck, very disappointed",late_delivery
+T0703,ORD002003,"food quality was terrible, soggy and undercooked, need a quick solution @support #worstservice",food_quality
+T0060,ORD001584,delivery time showed 30 minutes but it has already been much longer,late_delivery
+T0840,ORD002721,the promo code field does not load and the screen goes blank,app_or_account
+T0893,ORD002140,"I want to change my registered mobile number, also found a hair in my item, please help",app_or_account
+T0335,ORD000380,Card was charged and the app says payment pending!!!,payment_failure
+T0827,ORD002628,"THE APP KEEPS FREEZING ON THE PAYMENT PAGE, THIS IS URGENT",app_or_account
+T0116,ORD000715,"why is my dinner so delayed, the eta keeps increasing, this is urgent",late_delivery
+T0707,ORD000253,"the veg biryani was burnt and inedible, also why is my dinner so delayed, thanks",food_quality
+T0846,ORD002519,"cannot log in, the otp never arrives on my phone, also payment failed twice and the amount was still deducted, thanks",app_or_account
+T0588,ORD002908,"refund still not credited, please check the status",refund_status
+T0501,ORD000528,I was promised a refund but nothing has come back to my account,refund_status
+T0418,ORD001951,"card was charged and the app says payment pending, kindly resolve",payment_failure
+T0548,ORD001198,"waiting for my money back from a cancelled order, thanks @support #worstservice",refund_status
+T0692,ORD002034,the food was cold and tasted stale when it arrived,food_quality
+T0716,ORD000352,"food quality was terrible, soggy and undercooked",food_quality
+T0788,ORD002695,the promo code field does not load and the screen goes blank @support #worstservice,app_or_account
+T0657,ORD001599,"quality is bad, vegetables were rotten in the curry, need a quick solution",food_quality
+T0233,ORD001952,"my raita was not in the package at all, very disappointed order #ORD001899",wrong_or_missing_item
+T0134,ORD003277,"my order is very late, it was supposed to arrive 56 minutes ago, please help",late_delivery
+T0069,ORD001881,"my order is very late, it was supposed to arrive 67 minutes ago",late_delivery
+T0256,ORD000388,"got paneer instead of chicken, wrong item delivered",wrong_or_missing_item
+T0350,ORD003426,CARD WAS CHARGED AND THE APP SAYS PAYMENT PENDING,payment_failure
+T0297,ORD002858,"they packed the wrong item and forgot the extra side, also the app crashes every time I open the cart",wrong_or_missing_item
+T0625,ORD000979,"QUALITY IS BAD, VEGETABLES WERE ROTTEN IN THE CURRY, NEED A QUICK SOLUTION",food_quality
+T0606,ORD003817,"THE MASALA DOSA WAS SPILLED EVERYWHERE AND THE PACKING WAS LEAKING, VERY DISAPPOINTED",food_quality
+T0367,ORD001545,Paid 282 rupees online and no order was placed!!! @support #worstservice,payment_failure
+T0138,ORD003545,"Rider keeps circling and my order has not arrived yet, thanks!!!",late_delivery
+T0349,ORD003148,"double payment taken for a single order, also order delayed by almost an hour, need a quick solution",payment_failure
+T0739,ORD000971,"the biryani smelled bad and the rice was not fresh, kindly resolve",food_quality
+T0346,ORD000830,"PAID 759 RUPEES ONLINE AND NO ORDER WAS PLACED, ALSO WAITING FOR MY MONEY BACK FROM A CANCELLED ORDER",payment_failure
+T0690,ORD002560,"the fried rice was burnt and inedible, need a quick solution",food_quality
+T0767,ORD002193,"the promo code field does not load and the screen goes blank, also got paneer instead of chicken",app_or_account
+T0092,ORD003644,"my order is very late, it was supposed to arrive 65 minutes ago, also they packed the wrong item and forgot the extra side",late_delivery
+T0252,ORD002736,"incomplete order delivered, the veg biryani is absent",wrong_or_missing_item
+T0699,ORD002663,"found a hair in my gulab jamun, this is unhygienic",food_quality
+T0702,ORD003866,"the biryani smelled bad and the rice was not fresh, this is urgent",food_quality
+T0806,ORD001464,"the app crashes every time I open the cart, also double payment taken for a single order",app_or_account
+T0410,ORD003953,"double payment taken for a single order, please help",payment_failure
+T0319,ORD003888,paid 377 rupees online and no order was placed order #ORD001052,payment_failure
+T0738,ORD000831,"quality is bad, vegetables were rotten in the curry @support #worstservice",food_quality
+T0230,ORD002458,"One item is missing from my bag, i ordered fried rice but it was not there, kindly resolve!!!",wrong_or_missing_item
+T0550,ORD002856,"cancelled my order last week and the money has not returned, kindly resolve",refund_status
+T0115,ORD000515,"delivery time showed 30 minutes but it has already been much longer, need a quick solution",late_delivery
+T0391,ORD003013,"payment failed twice and the amount was still deducted, need a quick solution",payment_failure
+T0309,ORD002791,"upi transaction stuck, the order shows unpaid but my bank charged me, need a quick solution @support #worstservice",payment_failure
+T0723,ORD003087,"the biryani smelled bad and the rice was not fresh, also my item was not in the package at all, need a quick solution order #ORD000391",food_quality
+T0301,ORD002218,"MONEY GOT DEBITED FROM MY ACCOUNT BUT THE ORDER WAS NOT CONFIRMED, THIS IS URGENT",payment_failure
+T0573,ORD003204,"cancelled my order last week and the money has not returned, very disappointed",refund_status
+T0729,ORD001055,portion size was tiny and the taste was awful,food_quality
+T0761,ORD003069,the app keeps freezing on the payment page,app_or_account
+T0813,ORD000540,my account got locked after a password reset attempt,app_or_account
+T0375,ORD003379,"double payment taken for a single order, this is urgent",payment_failure
+T0100,ORD002348,rider keeps circling and my order has not arrived yet order #ORD003999,late_delivery
+T0048,ORD000793,I have been waiting since 71 minutes beyond the promised time,late_delivery
+T0416,ORD001359,"paid 712 rupees online and no order was placed, also they packed the wrong item and forgot the extra side",payment_failure
+T0469,ORD000813,"I was promised a refund but nothing has come back to my account, also double payment taken for a single order, please help",refund_status
+T0185,ORD001073,"incomplete order delivered, the raita is absent",wrong_or_missing_item
+T0869,ORD002028,the app crashes every time I open the cart,app_or_account
+T0291,ORD000750,"My raita was not in the package at all, also unable to update my delivery address in the application, please help!!!",wrong_or_missing_item
+T0104,ORD001169,The delivery partner is taking forever and the tracker is stuck!!!,late_delivery
+T0530,ORD001889,"I was promised a refund but nothing has come back to my account, also my order is very late",refund_status
+T0480,ORD002933,waiting for my money back from a cancelled order,refund_status
+T0188,ORD001546,"incomplete order delivered, the fried rice is absent https://help.example.com/t/1490",wrong_or_missing_item
+T0849,ORD000405,"kyc verification is stuck and I cannot continue, please help",app_or_account
+T0701,ORD003731,"quality is bad, vegetables were rotten in the curry, need a quick solution",food_quality
+T0595,ORD000468,"REFUND STILL NOT CREDITED, PLEASE CHECK THE STATUS, ALSO ORDER DELAYED BY ALMOST AN HOUR",refund_status
+T0163,ORD001896,"one item is missing from my bag, I ordered raita but it was not there, thanks",wrong_or_missing_item
+T0361,ORD000096,"Upi transaction stuck, the order shows unpaid but my bank charged me!!!",payment_failure
+T0385,ORD002651,Double payment taken for a single order!!!,payment_failure
+T0611,ORD001128,"found a hair in my butter naan, this is unhygienic",food_quality
+T0068,ORD000305,"order delayed by almost an hour, nobody is updating me, also double payment taken for a single order, thanks order #ORD000274",late_delivery
+T0251,ORD000173,"got paneer instead of chicken, wrong item delivered, also food quality was terrible, this is urgent",wrong_or_missing_item
+T0204,ORD002044,"got paneer instead of chicken, wrong item delivered, very disappointed",wrong_or_missing_item
+T0629,ORD002825,"The paneer tikka was spilled everywhere and the packing was leaking, also the app keeps freezing on the payment page, please help!!!",food_quality
+T0326,ORD001253,"card was charged and the app says payment pending, also refund shows processed but I have not received it in my bank order #ORD003576",payment_failure
+T0009,ORD002929,"order delayed by almost an hour, nobody is updating me, very disappointed @support #worstservice",late_delivery
+T0669,ORD003240,"quality is bad, vegetables were rotten in the curry",food_quality
+T0440,ORD001036,transaction declined error but balance reduced,payment_failure
+T0841,ORD002984,"unable to update my delivery address in the application, please help @support #worstservice",app_or_account
+T0484,ORD001491,I was promised a refund but nothing has come back to my account,refund_status
+T0534,ORD000347,I was promised a refund but nothing has come back to my account,refund_status
+T0289,ORD002392,"received a different order, half of the items are not mine, also my order is very late",wrong_or_missing_item
+T0398,ORD000905,"money got debited from my account but the order was not confirmed, also the promo code field does not load and the screen goes blank",payment_failure
+T0184,ORD003979,"they packed the wrong item and forgot the extra side, very disappointed",wrong_or_missing_item
+T0413,ORD002754,MONEY GOT DEBITED FROM MY ACCOUNT BUT THE ORDER WAS NOT CONFIRMED,payment_failure
+T0522,ORD001399,Cancelled my order last week and the money has not returned!!!,refund_status
+T0372,ORD000329,double payment taken for a single order,payment_failure
+T0521,ORD002760,"waiting for my money back from a cancelled order, very disappointed",refund_status
+T0376,ORD000338,"card was charged and the app says payment pending, thanks",payment_failure
+T0706,ORD002118,"The food was cold and tasted stale when it arrived, need a quick solution!!!",food_quality
+T0466,ORD003577,how many more days will the refund take to reflect,refund_status
+T0495,ORD001738,I was promised a refund but nothing has come back to my account,refund_status
+T0422,ORD003864,"double payment taken for a single order, please help",payment_failure
+T0769,ORD003944,"my account got locked after a password reset attempt, also rider keeps circling and my order has not arrived yet, this is urgent",app_or_account
+T0697,ORD001350,"food quality was terrible, soggy and undercooked, kindly resolve",food_quality
+T0779,ORD002321,The app crashes every time i open the cart!!!,app_or_account
+T0811,ORD000155,"the promo code field does not load and the screen goes blank, also order delayed by almost an hour",app_or_account
+T0307,ORD000606,"transaction declined error but balance reduced, please help",payment_failure
+T0663,ORD001074,"the food was cold and tasted stale when it arrived, thanks",food_quality
+T0551,ORD001800,"please share the refund reference, amount not received, also my item was not in the package at all",refund_status
+T0050,ORD001662,"I HAVE BEEN WAITING SINCE 37 MINUTES BEYOND THE PROMISED TIME, ALSO ONE ITEM IS MISSING FROM MY BAG, KINDLY RESOLVE",late_delivery
+T0817,ORD001879,Kyc verification is stuck and i cannot continue!!!,app_or_account
+T0135,ORD003530,"I have been waiting since 46 minutes beyond the promised time, please help",late_delivery
+T0268,ORD000478,the gulab jamun I paid for is missing in the delivery,wrong_or_missing_item
+T0597,ORD003685,"I was promised a refund but nothing has come back to my account, very disappointed!!! order #ORD001042",refund_status
+T0156,ORD003594,"received a different order, half of the items are not mine, this is urgent",wrong_or_missing_item
+T0872,ORD001031,"unable to update my delivery address in the application, very disappointed",app_or_account
+T0737,ORD001827,"portion size was tiny and the taste was awful, kindly resolve",food_quality
+T0254,ORD003830,My masala dosa was not in the package at all!!!,wrong_or_missing_item
+T0221,ORD002051,"got paneer instead of chicken, wrong item delivered",wrong_or_missing_item
+T0646,ORD000054,"The food was cold and tasted stale when it arrived, also i was promised a refund but nothing has come back to my account, this is urgent!!!",food_quality
+T0554,ORD002405,"refund still not credited, please check the status",refund_status
+T0710,ORD002587,"the biryani smelled bad and the rice was not fresh, also my item was not in the package at all, need a quick solution",food_quality
+T0835,ORD000055,I want to change my registered mobile number,app_or_account
+T0757,ORD000808,the promo code field does not load and the screen goes blank,app_or_account
+T0746,ORD002200,"found a hair in my veg biryani, this is unhygienic",food_quality
+T0556,ORD000882,"please share the refund reference, amount not received, this is urgent @support #worstservice",refund_status
+T0770,ORD000792,"I want to change my registered mobile number, also the delivery partner is taking forever and the tracker is stuck",app_or_account
+T0305,ORD000021,"paid 476 rupees online and no order was placed, please help",payment_failure
+T0273,ORD000971,"the masala dosa I paid for is missing in the delivery, also I was promised a refund but nothing has come back to my account",wrong_or_missing_item
+T0424,ORD003434,money got debited from my account but the order was not confirmed,payment_failure
+T0181,ORD002657,"received a different order, half of the items are not mine",wrong_or_missing_item
+T0475,ORD001215,refund shows processed but I have not received it in my bank @support #worstservice,refund_status
+T0719,ORD001687,"food quality was terrible, soggy and undercooked",food_quality
+T0724,ORD002123,"food quality was terrible, soggy and undercooked, also the wallet payment did not go through yet money is gone, kindly resolve https://help.example.com/t/6491",food_quality
+T0672,ORD000635,the food was cold and tasted stale when it arrived,food_quality
+T0141,ORD003768,"my order is very late, it was supposed to arrive 82 minutes ago, also refund shows processed but I have not received it in my bank https://help.example.com/t/2354",late_delivery
+T0662,ORD001379,portion size was tiny and the taste was awful order #ORD001445 @support #worstservice,food_quality
+T0487,ORD001294,"how many more days will the refund take to reflect, thanks",refund_status
+T0047,ORD002269,I have been waiting since 41 minutes beyond the promised time order #ORD002839,late_delivery
+T0714,ORD002802,"the food was cold and tasted stale when it arrived, very disappointed",food_quality
+T0558,ORD001714,"Refund shows processed but i have not received it in my bank, also the item was spilled everywhere and the packing was leaking!!! order #ORD002149",refund_status
+T0803,ORD001057,"my account got locked after a password reset attempt, thanks",app_or_account
+T0176,ORD001697,"received a different order, half of the items are not mine, please help",wrong_or_missing_item
+T0636,ORD002597,"quality is bad, vegetables were rotten in the curry",food_quality
+T0620,ORD001116,"portion size was tiny and the taste was awful, kindly resolve",food_quality
+T0400,ORD002634,"card was charged and the app says payment pending, this is urgent order #ORD000164",payment_failure
+T0897,ORD002627,"unable to update my delivery address in the application, also why is my dinner so delayed, thanks",app_or_account
+T0712,ORD001061,the biryani smelled bad and the rice was not fresh,food_quality
+T0838,ORD001742,the app crashes every time I open the cart,app_or_account
+T0578,ORD001590,how many more days will the refund take to reflect,refund_status
+T0026,ORD001110,The delivery partner is taking forever and the tracker is stuck!!!,late_delivery
+T0002,ORD000818,rider keeps circling and my order has not arrived yet,late_delivery
+T0894,ORD003717,"cannot log in, the otp never arrives on my phone, this is urgent",app_or_account
+T0514,ORD003898,"cancelled my order last week and the money has not returned, also the app crashes every time I open the cart, thanks order #ORD000755 @support #worstservice",refund_status
+T0286,ORD003640,the cold coffee I paid for is missing in the delivery,wrong_or_missing_item
+T0259,ORD001894,"incomplete order delivered, the paneer tikka is absent, need a quick solution",wrong_or_missing_item
+T0627,ORD003709,"quality is bad, vegetables were rotten in the curry, this is urgent",food_quality
+T0172,ORD000733,"incomplete order delivered, the masala dosa is absent, this is urgent",wrong_or_missing_item
+T0180,ORD001881,"you sent the wrong dish, I asked for cold coffee and received something else",wrong_or_missing_item
+T0630,ORD000566,"the food was cold and tasted stale when it arrived, also refund shows processed but I have not received it in my bank",food_quality
+T0314,ORD000941,"transaction declined error but balance reduced, thanks",payment_failure
+T0434,ORD003539,"double payment taken for a single order, this is urgent",payment_failure
+T0160,ORD003780,"RECEIVED A DIFFERENT ORDER, HALF OF THE ITEMS ARE NOT MINE order #ORD001441",wrong_or_missing_item
+T0844,ORD001047,"the promo code field does not load and the screen goes blank, please help",app_or_account
+T0119,ORD003915,"why is my dinner so delayed, the eta keeps increasing",late_delivery
+T0810,ORD001213,"the promo code field does not load and the screen goes blank, need a quick solution",app_or_account
+T0878,ORD003059,kyc verification is stuck and I cannot continue,app_or_account
+T0046,ORD001502,"my order is very late, it was supposed to arrive 88 minutes ago order #ORD000556",late_delivery
+T0564,ORD000533,"where is my refund, it has been 9 days since the cancellation",refund_status
+T0279,ORD001321,my gulab jamun was not in the package at all https://help.example.com/t/3295,wrong_or_missing_item
+T0448,ORD002904,"card was charged and the app says payment pending, very disappointed",payment_failure
+T0077,ORD002470,"rider keeps circling and my order has not arrived yet, need a quick solution",late_delivery
+T0639,ORD000038,"the biryani smelled bad and the rice was not fresh, please help",food_quality
+T0830,ORD003282,"the promo code field does not load and the screen goes blank, thanks",app_or_account
+T0496,ORD003637,"where is my refund, it has been 11 days since the cancellation https://help.example.com/t/6055",refund_status
+T0121,ORD000429,the delivery partner is taking forever and the tracker is stuck,late_delivery
+T0182,ORD002752,"received a different order, half of the items are not mine, this is urgent",wrong_or_missing_item
+T0675,ORD001338,"the biryani smelled bad and the rice was not fresh, kindly resolve https://help.example.com/t/3525",food_quality
+T0128,ORD001396,delivery time showed 30 minutes but it has already been much longer,late_delivery
+T0330,ORD002962,"money got debited from my account but the order was not confirmed, kindly resolve https://help.example.com/t/4149",payment_failure
+T0246,ORD001694,"Received a different order, half of the items are not mine, need a quick solution!!! order #ORD002159",wrong_or_missing_item
+T0196,ORD002270,"one item is missing from my bag, I ordered fried rice but it was not there",wrong_or_missing_item
+T0531,ORD003585,waiting for my money back from a cancelled order,refund_status
+T0144,ORD001591,"My order is very late, it was supposed to arrive 46 minutes ago, need a quick solution!!!",late_delivery
+T0734,ORD000101,the paneer tikka was burnt and inedible,food_quality
+T0059,ORD002927,food still has not reached me after waiting so long,late_delivery
+T0824,ORD001187,"my account got locked after a password reset attempt, thanks @support #worstservice",app_or_account
+T0726,ORD000883,the fried rice was spilled everywhere and the packing was leaking,food_quality
+T0879,ORD003038,"the app crashes every time I open the cart, this is urgent",app_or_account
+T0028,ORD000519,"WHY IS MY DINNER SO DELAYED, THE ETA KEEPS INCREASING order #ORD001694",late_delivery
+T0529,ORD002284,refund shows processed but I have not received it in my bank @support #worstservice,refund_status
+T0683,ORD002976,"Found a hair in my paneer tikka, this is unhygienic!!!",food_quality
+T0684,ORD003240,the food was cold and tasted stale when it arrived,food_quality
+T0409,ORD002652,card was charged and the app says payment pending order #ORD003699,payment_failure
+T0106,ORD003338,"I have been waiting since 45 minutes beyond the promised time, very disappointed @support #worstservice",late_delivery
+T0650,ORD001540,"food quality was terrible, soggy and undercooked, kindly resolve",food_quality
+T0051,ORD003032,"ORDER DELAYED BY ALMOST AN HOUR, NOBODY IS UPDATING ME, PLEASE HELP",late_delivery
+T0870,ORD001343,"the app crashes every time I open the cart, also where is my refund",app_or_account
+T0900,ORD002202,"cannot log in, the otp never arrives on my phone",app_or_account
+T0114,ORD001316,"my order is very late, it was supposed to arrive 63 minutes ago",late_delivery
+T0819,ORD003738,"cannot log in, the otp never arrives on my phone, thanks",app_or_account
+T0075,ORD000116,"Why is my dinner so delayed, the eta keeps increasing, thanks!!!",late_delivery
+T0622,ORD002071,"found a hair in my raita, this is unhygienic",food_quality
+T0427,ORD001606,"payment failed twice and the amount was still deducted, very disappointed",payment_failure
+T0778,ORD003275,Kyc verification is stuck and i cannot continue!!!,app_or_account
+T0425,ORD003141,double payment taken for a single order @support #worstservice,payment_failure
+T0065,ORD003780,"delivery time showed 30 minutes but it has already been much longer, thanks @support #worstservice",late_delivery
+T0512,ORD002856,"waiting for my money back from a cancelled order, very disappointed",refund_status
+T0155,ORD001919,"received a different order, half of the items are not mine",wrong_or_missing_item
+T0560,ORD001640,"refund still not credited, please check the status, also delivery time showed 30 minutes but it has already been much longer https://help.example.com/t/1400",refund_status
+T0584,ORD000796,I was promised a refund but nothing has come back to my account!!!,refund_status
+T0088,ORD000748,"I have been waiting since 72 minutes beyond the promised time, very disappointed",late_delivery
+T0455,ORD001659,cancelled my order last week and the money has not returned,refund_status
+T0686,ORD003311,"the food was cold and tasted stale when it arrived, also delivery time showed 30 minutes but it has already been much longer",food_quality
+T0649,ORD003510,portion size was tiny and the taste was awful https://help.example.com/t/3399,food_quality
+T0404,ORD001714,"payment failed twice and the amount was still deducted, very disappointed",payment_failure
+T0282,ORD002480,"my veg biryani was not in the package at all, thanks",wrong_or_missing_item
+T0583,ORD003742,waiting for my money back from a cancelled order,refund_status
+T0057,ORD001593,food still has not reached me after waiting so long order #ORD003431,late_delivery
+T0165,ORD003289,"Received a different order, half of the items are not mine, this is urgent!!! @support #worstservice",wrong_or_missing_item
+T0839,ORD001877,"The app crashes every time i open the cart, very disappointed!!!",app_or_account
+T0695,ORD000751,the veg biryani was burnt and inedible order #ORD001051,food_quality
+T0107,ORD001662,"my order is very late, it was supposed to arrive 58 minutes ago, need a quick solution order #ORD000949",late_delivery
+T0021,ORD002183,"the delivery partner is taking forever and the tracker is stuck, also the item I paid for is missing in the delivery",late_delivery
+T0451,ORD000795,"cancelled my order last week and the money has not returned, this is urgent https://help.example.com/t/2050",refund_status
+T0476,ORD000058,"refund still not credited, please check the status, very disappointed",refund_status
+T0423,ORD003337,"upi transaction stuck, the order shows unpaid but my bank charged me, need a quick solution",payment_failure
+T0665,ORD001387,portion size was tiny and the taste was awful,food_quality
+T0113,ORD000236,"order delayed by almost an hour, nobody is updating me",late_delivery
+T0638,ORD002110,"food quality was terrible, soggy and undercooked, also the delivery partner is taking forever and the tracker is stuck",food_quality
+T0435,ORD000685,"money got debited from my account but the order was not confirmed, also I want to change my registered mobile number, very disappointed",payment_failure
+T0224,ORD001553,The butter naan i paid for is missing in the delivery!!!,wrong_or_missing_item
+T0765,ORD003250,kyc verification is stuck and I cannot continue @support #worstservice,app_or_account
+T0223,ORD001826,"one item is missing from my bag, I ordered raita but it was not there, thanks order #ORD003204",wrong_or_missing_item
+T0093,ORD001791,the delivery partner is taking forever and the tracker is stuck,late_delivery
+T0360,ORD003981,transaction declined error but balance reduced,payment_failure
+T0192,ORD003095,"They packed the wrong item and forgot the extra side, this is urgent!!! @support #worstservice",wrong_or_missing_item
+T0876,ORD001327,"my account got locked after a password reset attempt, also rider keeps circling and my order has not arrived yet",app_or_account
+T0780,ORD003087,"kyc verification is stuck and I cannot continue, this is urgent",app_or_account
+T0648,ORD000315,"food quality was terrible, soggy and undercooked, also the item I paid for is missing in the delivery",food_quality
+T0807,ORD001110,my account got locked after a password reset attempt,app_or_account
+T0288,ORD001928,"you sent the wrong dish, I asked for raita and received something else, need a quick solution https://help.example.com/t/2152",wrong_or_missing_item
+T0149,ORD001120,"rider keeps circling and my order has not arrived yet, kindly resolve",late_delivery
+T0843,ORD000959,"My account got locked after a password reset attempt, also got paneer instead of chicken!!!",app_or_account
+T0671,ORD001621,"the veg biryani was spilled everywhere and the packing was leaking, need a quick solution",food_quality
+T0290,ORD001978,"incomplete order delivered, the paneer tikka is absent",wrong_or_missing_item
+T0397,ORD002222,"payment failed twice and the amount was still deducted, thanks",payment_failure
+T0306,ORD002393,"PAYMENT FAILED TWICE AND THE AMOUNT WAS STILL DEDUCTED, ALSO RECEIVED A DIFFERENT ORDER",payment_failure
+T0284,ORD002758,"you sent the wrong dish, I asked for butter naan and received something else, need a quick solution",wrong_or_missing_item
+T0602,ORD000774,"the biryani smelled bad and the rice was not fresh, also card was charged and the app says payment pending",food_quality
+T0478,ORD002902,"How many more days will the refund take to reflect, also received a different order, thanks!!! order #ORD002970",refund_status
+T0854,ORD001694,"the app crashes every time I open the cart, need a quick solution",app_or_account
+T0789,ORD002432,"cannot log in, the otp never arrives on my phone",app_or_account
+T0208,ORD003154,THEY PACKED THE WRONG ITEM AND FORGOT THE EXTRA SIDE https://help.example.com/t/9856,wrong_or_missing_item
+T0825,ORD000648,"the app crashes every time I open the cart, also how many more days will the refund take to reflect",app_or_account
+T0205,ORD000279,"my gulab jamun was not in the package at all, very disappointed",wrong_or_missing_item
+T0082,ORD000712,"food still has not reached me after waiting so long, also upi transaction stuck, kindly resolve",late_delivery
+T0371,ORD001960,"payment failed twice and the amount was still deducted, this is urgent",payment_failure
+T0336,ORD002923,payment failed twice and the amount was still deducted order #ORD000159,payment_failure
+T0175,ORD003870,"got paneer instead of chicken, wrong item delivered, thanks",wrong_or_missing_item
+T0493,ORD002410,"Please share the refund reference, amount not received!!!",refund_status
+T0249,ORD002310,"My fried rice was not in the package at all, very disappointed!!!",wrong_or_missing_item
+T0446,ORD000977,"card was charged and the app says payment pending, kindly resolve",payment_failure
+T0322,ORD000830,"payment failed twice and the amount was still deducted, also my account got locked after a password reset attempt, kindly resolve",payment_failure
+T0053,ORD003144,"I have been waiting since 82 minutes beyond the promised time, also cancelled my order last week and the money has not returned, this is urgent!!!",late_delivery
+T0741,ORD002009,"THE RAITA WAS SPILLED EVERYWHERE AND THE PACKING WAS LEAKING, NEED A QUICK SOLUTION",food_quality
+T0822,ORD001477,"cannot log in, the otp never arrives on my phone, also the biryani smelled bad and the rice was not fresh",app_or_account
+T0569,ORD003506,"please share the refund reference, amount not received, also delivery time showed 30 minutes but it has already been much longer",refund_status
+T0513,ORD003206,Cancelled my order last week and the money has not returned!!!,refund_status
+T0202,ORD003129,"incomplete order delivered, the butter naan is absent",wrong_or_missing_item
+T0040,ORD000160,"my order is very late, it was supposed to arrive 64 minutes ago, kindly resolve",late_delivery
+T0691,ORD001340,the paneer tikka was burnt and inedible,food_quality
+T0582,ORD001924,"waiting for my money back from a cancelled order, kindly resolve",refund_status
+T0150,ORD001719,"my order is very late, it was supposed to arrive 85 minutes ago, also they packed the wrong item and forgot the extra side, please help",late_delivery
+T0621,ORD000759,"found a hair in my paneer tikka, this is unhygienic",food_quality
+T0217,ORD003066,"received a different order, half of the items are not mine, this is urgent https://help.example.com/t/2541",wrong_or_missing_item
+T0240,ORD003103,"they packed the wrong item and forgot the extra side, thanks",wrong_or_missing_item
+T0081,ORD000842,"my order is very late, it was supposed to arrive 71 minutes ago, also the wallet payment did not go through yet money is gone, thanks",late_delivery
+T0366,ORD001751,"the wallet payment did not go through yet money is gone, thanks",payment_failure
+T0731,ORD002651,"the biryani smelled bad and the rice was not fresh, need a quick solution order #ORD003578",food_quality
+T0363,ORD001424,"TRANSACTION DECLINED ERROR BUT BALANCE REDUCED, KINDLY RESOLVE",payment_failure
+T0730,ORD003242,"portion size was tiny and the taste was awful, very disappointed",food_quality
+T0145,ORD000887,"My order is very late, it was supposed to arrive 58 minutes ago, need a quick solution!!!",late_delivery
+T0169,ORD000846,"you sent the wrong dish, I asked for gulab jamun and received something else, also I want to change my registered mobile number",wrong_or_missing_item
+T0651,ORD002690,the veg biryani was burnt and inedible,food_quality
+T0772,ORD000709,"kyc verification is stuck and I cannot continue, thanks",app_or_account
+T0122,ORD001016,"food still has not reached me after waiting so long, also how many more days will the refund take to reflect, thanks",late_delivery
+T0873,ORD000987,"kyc verification is stuck and I cannot continue, also upi transaction stuck, this is urgent",app_or_account
+T0133,ORD000090,"rider keeps circling and my order has not arrived yet, also portion size was tiny and the taste was awful",late_delivery
+T0874,ORD000388,I want to change my registered mobile number,app_or_account
+T0660,ORD001719,portion size was tiny and the taste was awful,food_quality
+T0237,ORD003101,"INCOMPLETE ORDER DELIVERED, THE COLD COFFEE IS ABSENT",wrong_or_missing_item
+T0673,ORD000546,"quality is bad, vegetables were rotten in the curry, also I want to change my registered mobile number",food_quality
+T0408,ORD002884,"upi transaction stuck, the order shows unpaid but my bank charged me, need a quick solution",payment_failure
+T0525,ORD003312,cancelled my order last week and the money has not returned,refund_status
+T0302,ORD002366,"payment failed twice and the amount was still deducted, also why is my dinner so delayed",payment_failure
+T0504,ORD001924,how many more days will the refund take to reflect,refund_status
+T0680,ORD000135,"the masala dosa was spilled everywhere and the packing was leaking, kindly resolve",food_quality
+T0881,ORD003391,the promo code field does not load and the screen goes blank,app_or_account
+T0687,ORD001096,"portion size was tiny and the taste was awful, this is urgent",food_quality
+T0637,ORD001134,"quality is bad, vegetables were rotten in the curry https://help.example.com/t/6618",food_quality
+T0762,ORD003761,"cannot log in, the otp never arrives on my phone, kindly resolve",app_or_account
+T0293,ORD003381,"one item is missing from my bag, I ordered butter naan but it was not there",wrong_or_missing_item
+T0447,ORD003957,"Upi transaction stuck, the order shows unpaid but my bank charged me, this is urgent!!!",payment_failure
+T0612,ORD002170,"the biryani smelled bad and the rice was not fresh, need a quick solution",food_quality
+T0147,ORD003091,"why is my dinner so delayed, the eta keeps increasing",late_delivery
+T0572,ORD003966,"Please share the refund reference, amount not received, very disappointed!!! https://help.example.com/t/8138",refund_status
+T0191,ORD002122,"Received a different order, half of the items are not mine, this is urgent!!!",wrong_or_missing_item
+T0231,ORD002487,"my fried rice was not in the package at all, very disappointed",wrong_or_missing_item
+T0774,ORD003065,my account got locked after a password reset attempt,app_or_account
+T0831,ORD000542,"The app crashes every time i open the cart, please help!!!",app_or_account
+T0379,ORD002716,"upi transaction stuck, the order shows unpaid but my bank charged me, kindly resolve",payment_failure
+T0162,ORD001636,"one item is missing from my bag, I ordered masala dosa but it was not there",wrong_or_missing_item
+T0709,ORD001563,"Found a hair in my raita, this is unhygienic, need a quick solution!!!",food_quality
+T0355,ORD002550,"transaction declined error but balance reduced, also food still has not reached me after waiting so long, kindly resolve",payment_failure
+T0805,ORD000650,kyc verification is stuck and I cannot continue,app_or_account
+T0287,ORD000851,"the paneer tikka I paid for is missing in the delivery, need a quick solution",wrong_or_missing_item
+T0211,ORD000207,"got paneer instead of chicken, wrong item delivered order #ORD002791",wrong_or_missing_item
+T0374,ORD002922,"card was charged and the app says payment pending, need a quick solution",payment_failure
+T0755,ORD001105,My account got locked after a password reset attempt!!!,app_or_account
+T0415,ORD002192,THE WALLET PAYMENT DID NOT GO THROUGH YET MONEY IS GONE https://help.example.com/t/2334,payment_failure
+T0351,ORD002450,"money got debited from my account but the order was not confirmed, this is urgent",payment_failure
+T0598,ORD002607,"Refund still not credited, please check the status, kindly resolve!!!",refund_status
+T0613,ORD001107,"food quality was terrible, soggy and undercooked",food_quality
+T0546,ORD002499,cancelled my order last week and the money has not returned,refund_status
+T0089,ORD003485,"order delayed by almost an hour, nobody is updating me, also cancelled my order last week and the money has not returned, please help",late_delivery
+T0124,ORD000660,rider keeps circling and my order has not arrived yet @support #worstservice,late_delivery
+T0491,ORD003398,I was promised a refund but nothing has come back to my account,refund_status
+T0851,ORD002360,kyc verification is stuck and I cannot continue,app_or_account
+T0258,ORD000837,"received a different order, half of the items are not mine, thanks",wrong_or_missing_item
+T0123,ORD000666,"my order is very late, it was supposed to arrive 30 minutes ago",late_delivery
+T0359,ORD001282,Payment failed twice and the amount was still deducted!!!,payment_failure
+T0248,ORD000144,"one item is missing from my bag, I ordered veg biryani but it was not there order #ORD003438",wrong_or_missing_item
+T0358,ORD003566,"card was charged and the app says payment pending, also delivery time showed 30 minutes but it has already been much longer, very disappointed",payment_failure
+T0277,ORD000587,"you sent the wrong dish, I asked for butter naan and received something else",wrong_or_missing_item
+T0232,ORD000357,"they packed the wrong item and forgot the extra side, thanks",wrong_or_missing_item
+T0890,ORD002497,the app keeps freezing on the payment page,app_or_account
+T0616,ORD001970,"portion size was tiny and the taste was awful, very disappointed",food_quality
+T0721,ORD003167,"the paneer tikka was spilled everywhere and the packing was leaking, this is urgent order #ORD003514",food_quality
+T0604,ORD001956,the food was cold and tasted stale when it arrived https://help.example.com/t/2604,food_quality
+T0526,ORD001811,"Please share the refund reference, amount not received!!!",refund_status
+T0312,ORD001484,"paid 826 rupees online and no order was placed, also portion size was tiny and the taste was awful, need a quick solution",payment_failure
+T0753,ORD001031,"the promo code field does not load and the screen goes blank, also rider keeps circling and my order has not arrived yet",app_or_account
+T0581,ORD001928,how many more days will the refund take to reflect,refund_status
+T0510,ORD003794,cancelled my order last week and the money has not returned,refund_status
+T0269,ORD000391,"received a different order, half of the items are not mine, also kyc verification is stuck and I cannot continue order #ORD000792",wrong_or_missing_item
+T0140,ORD001883,I have been waiting since 56 minutes beyond the promised time,late_delivery
+T0228,ORD003939,the cold coffee I paid for is missing in the delivery,wrong_or_missing_item
+T0049,ORD003560,"why is my dinner so delayed, the eta keeps increasing, also double payment taken for a single order",late_delivery
+T0083,ORD002368,I have been waiting since 50 minutes beyond the promised time,late_delivery
+T0467,ORD001535,"Please share the refund reference, amount not received, thanks!!!",refund_status
+T0071,ORD002599,"food still has not reached me after waiting so long, very disappointed",late_delivery
+T0020,ORD003414,"my order is very late, it was supposed to arrive 68 minutes ago, this is urgent",late_delivery
+T0340,ORD002023,"double payment taken for a single order, also got paneer instead of chicken, please help",payment_failure
+T0311,ORD000388,paid 687 rupees online and no order was placed,payment_failure
+T0243,ORD001172,"received a different order, half of the items are not mine, thanks",wrong_or_missing_item
+T0635,ORD000601,the biryani smelled bad and the rice was not fresh,food_quality
+T0565,ORD001341,how many more days will the refund take to reflect,refund_status
+T0821,ORD003222,"the app keeps freezing on the payment page, very disappointed",app_or_account
+T0828,ORD002939,unable to update my delivery address in the application,app_or_account
+T0801,ORD000287,my account got locked after a password reset attempt,app_or_account
+T0494,ORD001072,"please share the refund reference, amount not received order #ORD000536",refund_status
+T0110,ORD001773,"order delayed by almost an hour, nobody is updating me, very disappointed",late_delivery
+T0194,ORD001851,"received a different order, half of the items are not mine, also refund shows processed but I have not received it in my bank",wrong_or_missing_item
+T0344,ORD001782,"double payment taken for a single order, also rider keeps circling and my order has not arrived yet order #ORD002785",payment_failure
+T0473,ORD003640,"where is my refund, it has been 9 days since the cancellation",refund_status
+T0666,ORD000832,"the masala dosa was burnt and inedible, also one item is missing from my bag, thanks https://help.example.com/t/2885",food_quality
+T0382,ORD002780,"Money got debited from my account but the order was not confirmed, need a quick solution!!! @support #worstservice",payment_failure
+T0747,ORD002158,the food was cold and tasted stale when it arrived https://help.example.com/t/6383,food_quality
+T0235,ORD002835,the cold coffee I paid for is missing in the delivery,wrong_or_missing_item
+T0063,ORD002330,"order delayed by almost an hour, nobody is updating me @support #worstservice",late_delivery
+T0337,ORD003179,"Card was charged and the app says payment pending, also found a hair in my item, thanks!!!",payment_failure
+T0511,ORD002498,"I was promised a refund but nothing has come back to my account, please help",refund_status
+T0868,ORD003164,the app crashes every time I open the cart,app_or_account
+T0199,ORD001537,"RECEIVED A DIFFERENT ORDER, HALF OF THE ITEMS ARE NOT MINE, THANKS",wrong_or_missing_item
+T0677,ORD002540,"found a hair in my veg biryani, this is unhygienic, also the app crashes every time I open the cart",food_quality
+T0325,ORD003266,"TRANSACTION DECLINED ERROR BUT BALANCE REDUCED, NEED A QUICK SOLUTION",payment_failure
+T0852,ORD001751,"the app crashes every time I open the cart, need a quick solution",app_or_account
+T0222,ORD003938,"incomplete order delivered, the masala dosa is absent, need a quick solution",wrong_or_missing_item
+T0329,ORD001518,"transaction declined error but balance reduced, also you sent the wrong dish order #ORD000968",payment_failure
+T0552,ORD003463,"refund still not credited, please check the status, kindly resolve",refund_status
+T0247,ORD002343,"my fried rice was not in the package at all, this is urgent",wrong_or_missing_item
+T0485,ORD003429,"I was promised a refund but nothing has come back to my account, please help",refund_status
+T0034,ORD000781,"I have been waiting since 42 minutes beyond the promised time, also kyc verification is stuck and I cannot continue @support #worstservice",late_delivery
+T0579,ORD000009,cancelled my order last week and the money has not returned,refund_status
+T0377,ORD001441,paid 837 rupees online and no order was placed,payment_failure
+T0023,ORD001412,"order delayed by almost an hour, nobody is updating me",late_delivery
+T0300,ORD000677,they packed the wrong item and forgot the extra side,wrong_or_missing_item
+T0352,ORD002267,double payment taken for a single order,payment_failure
+T0798,ORD001436,the app keeps freezing on the payment page order #ORD000272,app_or_account
+T0693,ORD003447,the paneer tikka was burnt and inedible,food_quality
+T0143,ORD003099,"I have been waiting since 21 minutes beyond the promised time, also cannot log in, kindly resolve",late_delivery
+T0605,ORD000106,the veg biryani was burnt and inedible,food_quality
+T0848,ORD002454,my account got locked after a password reset attempt,app_or_account
+T0850,ORD000716,"the app keeps freezing on the payment page, also quality is bad https://help.example.com/t/5198",app_or_account
+T0395,ORD001844,"Upi transaction stuck, the order shows unpaid but my bank charged me, thanks!!!",payment_failure
+T0055,ORD000857,I have been waiting since 60 minutes beyond the promised time order #ORD001388,late_delivery
+T0809,ORD002051,the app keeps freezing on the payment page,app_or_account
+T0086,ORD002886,"order delayed by almost an hour, nobody is updating me, also the app keeps freezing on the payment page",late_delivery
+T0012,ORD001953,"my order is very late, it was supposed to arrive 62 minutes ago",late_delivery
+T0787,ORD000562,"Unable to update my delivery address in the application, need a quick solution!!!",app_or_account
+T0017,ORD000401,"food still has not reached me after waiting so long, need a quick solution",late_delivery
+T0334,ORD002349,"money got debited from my account but the order was not confirmed, also delivery time showed 30 minutes but it has already been much longer",payment_failure
+T0014,ORD000459,DELIVERY TIME SHOWED 30 MINUTES BUT IT HAS ALREADY BEEN MUCH LONGER,late_delivery
+T0038,ORD001914,"WHY IS MY DINNER SO DELAYED, THE ETA KEEPS INCREASING, PLEASE HELP",late_delivery
+T0005,ORD001224,The delivery partner is taking forever and the tracker is stuck!!! @support #worstservice,late_delivery
+T0356,ORD000930,"UPI TRANSACTION STUCK, THE ORDER SHOWS UNPAID BUT MY BANK CHARGED ME",payment_failure
+T0502,ORD000097,"I was promised a refund but nothing has come back to my account, very disappointed",refund_status
+T0696,ORD003839,"the fried rice was spilled everywhere and the packing was leaking, this is urgent",food_quality
+T0016,ORD001018,"why is my dinner so delayed, the eta keeps increasing, this is urgent",late_delivery
+T0387,ORD001146,"the wallet payment did not go through yet money is gone, thanks",payment_failure
+T0507,ORD002346,HOW MANY MORE DAYS WILL THE REFUND TAKE TO REFLECT,refund_status
+T0679,ORD002254,the food was cold and tasted stale when it arrived,food_quality
+T0860,ORD003909,"unable to update my delivery address in the application, thanks order #ORD003193",app_or_account
+T0354,ORD003168,"double payment taken for a single order, thanks",payment_failure
+T0743,ORD000881,the biryani smelled bad and the rice was not fresh,food_quality
+T0833,ORD003216,"I want to change my registered mobile number, thanks https://help.example.com/t/5020",app_or_account
+T0186,ORD002131,"one item is missing from my bag, I ordered cold coffee but it was not there, thanks",wrong_or_missing_item
+T0320,ORD000850,"upi transaction stuck, the order shows unpaid but my bank charged me",payment_failure
+T0520,ORD003655,"where is my refund, it has been 9 days since the cancellation, kindly resolve",refund_status
+T0791,ORD002018,"kyc verification is stuck and I cannot continue, thanks",app_or_account
+T0888,ORD003699,unable to update my delivery address in the application,app_or_account
+T0593,ORD003317,"please share the refund reference, amount not received, also the food was cold and tasted stale when it arrived, thanks @support #worstservice",refund_status
+T0590,ORD003430,"WAITING FOR MY MONEY BACK FROM A CANCELLED ORDER, ALSO ONE ITEM IS MISSING FROM MY BAG, THIS IS URGENT",refund_status
+T0303,ORD000593,money got debited from my account but the order was not confirmed order #ORD002346,payment_failure
+T0655,ORD001627,"the raita was burnt and inedible, kindly resolve order #ORD003038 https://help.example.com/t/7126",food_quality
+T0465,ORD002028,"waiting for my money back from a cancelled order, also got paneer instead of chicken, this is urgent",refund_status
+T0139,ORD003042,"Order delayed by almost an hour, nobody is updating me!!! order #ORD002451",late_delivery
+T0624,ORD003617,"QUALITY IS BAD, VEGETABLES WERE ROTTEN IN THE CURRY",food_quality
+T0296,ORD001782,"got paneer instead of chicken, wrong item delivered, also unable to update my delivery address in the application order #ORD003410",wrong_or_missing_item
+T0245,ORD002867,the cold coffee I paid for is missing in the delivery,wrong_or_missing_item
+T0126,ORD002936,"I have been waiting since 38 minutes beyond the promised time, also the wallet payment did not go through yet money is gone order #ORD003864",late_delivery
+T0812,ORD002646,MY ACCOUNT GOT LOCKED AFTER A PASSWORD RESET ATTEMPT,app_or_account
+T0087,ORD002494,"I have been waiting since 68 minutes beyond the promised time, also unable to update my delivery address in the application",late_delivery
+T0689,ORD003017,"the food was cold and tasted stale when it arrived, also the app keeps freezing on the payment page, thanks",food_quality
+T0373,ORD001030,paid 342 rupees online and no order was placed,payment_failure
+T0599,ORD002936,"WHERE IS MY REFUND, IT HAS BEEN 3 DAYS SINCE THE CANCELLATION, ALSO PAYMENT FAILED TWICE AND THE AMOUNT WAS STILL DEDUCTED",refund_status
+T0506,ORD003881,how many more days will the refund take to reflect,refund_status
+T0461,ORD001757,"where is my refund, it has been 7 days since the cancellation",refund_status
+T0007,ORD000090,"rider keeps circling and my order has not arrived yet, also my account got locked after a password reset attempt",late_delivery
+T0220,ORD003428,"received a different order, half of the items are not mine, need a quick solution",wrong_or_missing_item
+T0331,ORD003274,double payment taken for a single order,payment_failure
+T0120,ORD002472,"my order is very late, it was supposed to arrive 37 minutes ago, need a quick solution",late_delivery
+T0474,ORD003086,"please share the refund reference, amount not received",refund_status
+T0705,ORD002064,"found a hair in my paneer tikka, this is unhygienic, also incomplete order delivered, please help",food_quality
+T0722,ORD002567,Portion size was tiny and the taste was awful!!!,food_quality
+T0101,ORD001907,"Why is my dinner so delayed, the eta keeps increasing!!!",late_delivery
+T0678,ORD001373,"quality is bad, vegetables were rotten in the curry",food_quality
+T0538,ORD002077,"how many more days will the refund take to reflect, need a quick solution",refund_status
+T0263,ORD002121,they packed the wrong item and forgot the extra side,wrong_or_missing_item
+T0685,ORD002389,"the masala dosa was spilled everywhere and the packing was leaking, also the item I paid for is missing in the delivery order #ORD001101",food_quality
+T0411,ORD002051,"the wallet payment did not go through yet money is gone, need a quick solution",payment_failure
+T0429,ORD001657,"money got debited from my account but the order was not confirmed, also unable to update my delivery address in the application, this is urgent order #ORD000151",payment_failure
+T0644,ORD003221,"quality is bad, vegetables were rotten in the curry, kindly resolve",food_quality
+T0856,ORD002656,"kyc verification is stuck and I cannot continue, need a quick solution",app_or_account
+T0339,ORD002507,"money got debited from my account but the order was not confirmed, kindly resolve",payment_failure
+T0213,ORD000988,"GOT PANEER INSTEAD OF CHICKEN, WRONG ITEM DELIVERED, KINDLY RESOLVE https://help.example.com/t/6449",wrong_or_missing_item
+T0215,ORD002354,"received a different order, half of the items are not mine, also card was charged and the app says payment pending, need a quick solution",wrong_or_missing_item
+T0197,ORD001730,"you sent the wrong dish, I asked for cold coffee and received something else, also the food was cold and tasted stale when it arrived",wrong_or_missing_item
+T0626,ORD002864,"the butter naan was burnt and inedible, kindly resolve https://help.example.com/t/2189",food_quality
+T0889,ORD003804,I want to change my registered mobile number!!!,app_or_account
+T0535,ORD000674,"refund shows processed but I have not received it in my bank, thanks",refund_status
+T0808,ORD003095,the app keeps freezing on the payment page,app_or_account
+T0658,ORD000650,the masala dosa was burnt and inedible,food_quality
+T0015,ORD002363,"why is my dinner so delayed, the eta keeps increasing, kindly resolve",late_delivery
+T0823,ORD002243,"The app crashes every time i open the cart, please help!!! @support #worstservice",app_or_account
+T0011,ORD001006,"I have been waiting since 60 minutes beyond the promised time, also the food was cold and tasted stale when it arrived, kindly resolve!!!",late_delivery
+T0861,ORD003648,"CANNOT LOG IN, THE OTP NEVER ARRIVES ON MY PHONE, ALSO PLEASE SHARE THE REFUND REFERENCE, KINDLY RESOLVE order #ORD000263",app_or_account
+T0596,ORD002734,"Cancelled my order last week and the money has not returned, also they packed the wrong item and forgot the extra side, this is urgent!!!",refund_status
+T0274,ORD001504,"incomplete order delivered, the cold coffee is absent, also rider keeps circling and my order has not arrived yet @support #worstservice",wrong_or_missing_item
+T0043,ORD000799,"I have been waiting since 39 minutes beyond the promised time, need a quick solution @support #worstservice",late_delivery
+T0853,ORD002325,"my account got locked after a password reset attempt, also cancelled my order last week and the money has not returned",app_or_account
+T0464,ORD001310,"REFUND STILL NOT CREDITED, PLEASE CHECK THE STATUS, KINDLY RESOLVE",refund_status
+T0864,ORD001263,"cannot log in, the otp never arrives on my phone",app_or_account
+T0242,ORD003761,"the veg biryani I paid for is missing in the delivery, this is urgent",wrong_or_missing_item
+T0483,ORD003709,how many more days will the refund take to reflect,refund_status
+T0438,ORD000670,card was charged and the app says payment pending,payment_failure
+T0688,ORD002248,"found a hair in my cold coffee, this is unhygienic, also payment failed twice and the amount was still deducted",food_quality
+T0067,ORD000630,"delivery time showed 30 minutes but it has already been much longer, need a quick solution",late_delivery
+T0479,ORD001789,how many more days will the refund take to reflect,refund_status
+T0752,ORD003698,"the promo code field does not load and the screen goes blank, please help @support #worstservice",app_or_account
+T0431,ORD001575,"transaction declined error but balance reduced, very disappointed https://help.example.com/t/5176",payment_failure
+T0499,ORD002722,I was promised a refund but nothing has come back to my account @support #worstservice,refund_status
+T0173,ORD000270,"got paneer instead of chicken, wrong item delivered",wrong_or_missing_item
+T0790,ORD002631,The app crashes every time i open the cart!!!,app_or_account
+T0281,ORD003361,"one item is missing from my bag, I ordered fried rice but it was not there, also cannot log in, thanks",wrong_or_missing_item
+T0749,ORD001146,"PORTION SIZE WAS TINY AND THE TASTE WAS AWFUL, KINDLY RESOLVE",food_quality
+T0058,ORD000698,the delivery partner is taking forever and the tracker is stuck,late_delivery
+T0725,ORD002532,"the cold coffee was spilled everywhere and the packing was leaking, this is urgent",food_quality
+T0214,ORD002007,"got paneer instead of chicken, wrong item delivered, this is urgent order #ORD000227",wrong_or_missing_item
+T0430,ORD002078,"Double payment taken for a single order, also i want to change my registered mobile number!!!",payment_failure
+T0708,ORD000330,"the food was cold and tasted stale when it arrived, very disappointed",food_quality
+T0601,ORD000900,"The fried rice was spilled everywhere and the packing was leaking, also the app keeps freezing on the payment page, this is urgent!!!",food_quality
+T0553,ORD001928,"refund still not credited, please check the status, very disappointed",refund_status
+T0437,ORD000304,"paid 355 rupees online and no order was placed, please help",payment_failure
+T0600,ORD003708,"Waiting for my money back from a cancelled order, very disappointed!!!",refund_status
+T0433,ORD003945,money got debited from my account but the order was not confirmed,payment_failure
+T0174,ORD002074,"the paneer tikka I paid for is missing in the delivery, thanks",wrong_or_missing_item
+T0668,ORD003837,"quality is bad, vegetables were rotten in the curry",food_quality
+T0378,ORD002838,"DOUBLE PAYMENT TAKEN FOR A SINGLE ORDER, NEED A QUICK SOLUTION",payment_failure
+T0062,ORD003835,"food still has not reached me after waiting so long, also unable to update my delivery address in the application",late_delivery
+T0044,ORD001505,"the delivery partner is taking forever and the tracker is stuck, this is urgent",late_delivery
+T0142,ORD002681,"food still has not reached me after waiting so long, kindly resolve @support #worstservice",late_delivery
+T0775,ORD002702,kyc verification is stuck and I cannot continue,app_or_account
+T0066,ORD000478,"WHY IS MY DINNER SO DELAYED, THE ETA KEEPS INCREASING, NEED A QUICK SOLUTION",late_delivery
+T0785,ORD002914,unable to update my delivery address in the application,app_or_account
+T0097,ORD000658,"order delayed by almost an hour, nobody is updating me",late_delivery
+T0544,ORD002836,waiting for my money back from a cancelled order,refund_status
+T0477,ORD002602,"I was promised a refund but nothing has come back to my account, this is urgent!!!",refund_status
+T0357,ORD003724,PAYMENT FAILED TWICE AND THE AMOUNT WAS STILL DEDUCTED order #ORD000169,payment_failure
+T0193,ORD003700,"Got paneer instead of chicken, wrong item delivered, very disappointed!!!",wrong_or_missing_item
+T0257,ORD002769,"one item is missing from my bag, I ordered raita but it was not there, also money got debited from my account but the order was not confirmed",wrong_or_missing_item
+T0489,ORD001100,"refund shows processed but I have not received it in my bank, this is urgent",refund_status
+T0327,ORD001051,Card was charged and the app says payment pending!!!,payment_failure
+T0444,ORD002104,money got debited from my account but the order was not confirmed,payment_failure
+T0212,ORD000666,"They packed the wrong item and forgot the extra side, this is urgent!!! @support #worstservice",wrong_or_missing_item
+T0227,ORD000341,"they packed the wrong item and forgot the extra side, very disappointed order #ORD001194",wrong_or_missing_item
+T0407,ORD002234,"payment failed twice and the amount was still deducted, please help",payment_failure
+T0836,ORD003800,"kyc verification is stuck and I cannot continue, also the delivery partner is taking forever and the tracker is stuck",app_or_account
+T0727,ORD001887,"portion size was tiny and the taste was awful, need a quick solution",food_quality
+T0190,ORD001349,"THE COLD COFFEE I PAID FOR IS MISSING IN THE DELIVERY, ALSO UNABLE TO UPDATE MY DELIVERY ADDRESS IN THE APPLICATION, NEED A QUICK SOLUTION",wrong_or_missing_item
+T0010,ORD001089,"My order is very late, it was supposed to arrive 54 minutes ago, also where is my refund!!! https://help.example.com/t/4665",late_delivery
+T0865,ORD000385,"unable to update my delivery address in the application, very disappointed",app_or_account
+T0364,ORD000744,double payment taken for a single order,payment_failure
+T0877,ORD002574,"THE APP KEEPS FREEZING ON THE PAYMENT PAGE, NEED A QUICK SOLUTION",app_or_account
+T0328,ORD002405,the wallet payment did not go through yet money is gone,payment_failure
+T0782,ORD002021,the promo code field does not load and the screen goes blank,app_or_account
+T0078,ORD003140,I have been waiting since 61 minutes beyond the promised time,late_delivery
+T0661,ORD003795,"food quality was terrible, soggy and undercooked, also unable to update my delivery address in the application, kindly resolve",food_quality
+T0567,ORD001544,I was promised a refund but nothing has come back to my account,refund_status
+T0566,ORD001195,I was promised a refund but nothing has come back to my account,refund_status
+T0384,ORD001439,"double payment taken for a single order, also how many more days will the refund take to reflect @support #worstservice",payment_failure
+T0178,ORD001393,"incomplete order delivered, the cold coffee is absent",wrong_or_missing_item
+T0216,ORD002678,"the masala dosa I paid for is missing in the delivery, also my order is very late, kindly resolve",wrong_or_missing_item
+T0486,ORD002150,"where is my refund, it has been 8 days since the cancellation",refund_status
+T0275,ORD002618,"Incomplete order delivered, the fried rice is absent!!!",wrong_or_missing_item
+T0381,ORD000996,"PAID 884 RUPEES ONLINE AND NO ORDER WAS PLACED, THANKS https://help.example.com/t/2805",payment_failure
+T0136,ORD000064,"the delivery partner is taking forever and the tracker is stuck, very disappointed order #ORD003547",late_delivery
+T0891,ORD001090,"the app crashes every time I open the cart, please help",app_or_account
+T0414,ORD001764,"payment failed twice and the amount was still deducted, very disappointed",payment_failure
+T0084,ORD000877,"RIDER KEEPS CIRCLING AND MY ORDER HAS NOT ARRIVED YET, ALSO THE ITEM WAS BURNT AND INEDIBLE, PLEASE HELP",late_delivery
+T0039,ORD003381,"my order is very late, it was supposed to arrive 47 minutes ago, please help",late_delivery
+T0054,ORD000935,"food still has not reached me after waiting so long, also the wallet payment did not go through yet money is gone",late_delivery
+T0052,ORD000974,"my order is very late, it was supposed to arrive 72 minutes ago, also I want to change my registered mobile number",late_delivery
+T0013,ORD001293,"rider keeps circling and my order has not arrived yet, also they packed the wrong item and forgot the extra side",late_delivery
+T0818,ORD000869,"I want to change my registered mobile number, this is urgent",app_or_account
+T0210,ORD003002,"Received a different order, half of the items are not mine, also money got debited from my account but the order was not confirmed, please help!!!",wrong_or_missing_item
+T0498,ORD003562,"REFUND STILL NOT CREDITED, PLEASE CHECK THE STATUS, KINDLY RESOLVE https://help.example.com/t/9716",refund_status
+T0401,ORD001778,"paid 504 rupees online and no order was placed, very disappointed",payment_failure
+T0664,ORD000857,"food quality was terrible, soggy and undercooked, also refund still not credited, need a quick solution order #ORD000591 https://help.example.com/t/3331",food_quality
+T0615,ORD003817,"THE COLD COFFEE WAS SPILLED EVERYWHERE AND THE PACKING WAS LEAKING, ALSO UPI TRANSACTION STUCK, VERY DISAPPOINTED",food_quality
+T0157,ORD001372,"You sent the wrong dish, i asked for butter naan and received something else!!!",wrong_or_missing_item
+T0035,ORD001233,"delivery time showed 30 minutes but it has already been much longer, very disappointed",late_delivery
+T0168,ORD001907,"One item is missing from my bag, i ordered fried rice but it was not there, very disappointed!!!",wrong_or_missing_item
+T0733,ORD001663,the biryani smelled bad and the rice was not fresh,food_quality
+T0896,ORD002885,The promo code field does not load and the screen goes blank!!! order #ORD000033,app_or_account
+T0225,ORD001081,"one item is missing from my bag, I ordered paneer tikka but it was not there, also the item was burnt and inedible",wrong_or_missing_item
+T0794,ORD001847,"I want to change my registered mobile number, also found a hair in my item, very disappointed",app_or_account
+T0004,ORD001261,"rider keeps circling and my order has not arrived yet, also where is my refund, kindly resolve",late_delivery
+T0219,ORD003915,the veg biryani I paid for is missing in the delivery,wrong_or_missing_item
+T0332,ORD000152,"the wallet payment did not go through yet money is gone, this is urgent order #ORD003148 https://help.example.com/t/6717",payment_failure
+T0518,ORD002530,refund shows processed but I have not received it in my bank,refund_status
+T0445,ORD002615,paid 180 rupees online and no order was placed,payment_failure
+T0368,ORD001937,"paid 868 rupees online and no order was placed, also received a different order",payment_failure
+T0713,ORD003722,The food was cold and tasted stale when it arrived!!! @support #worstservice,food_quality
+T0207,ORD001616,THE BUTTER NAAN I PAID FOR IS MISSING IN THE DELIVERY,wrong_or_missing_item
+T0045,ORD000421,"rider keeps circling and my order has not arrived yet, also refund shows processed but I have not received it in my bank",late_delivery
+T0396,ORD002653,paid 526 rupees online and no order was placed,payment_failure
+T0470,ORD003319,waiting for my money back from a cancelled order,refund_status
+T0260,ORD000564,"my butter naan was not in the package at all, also I was promised a refund but nothing has come back to my account",wrong_or_missing_item
+T0345,ORD000508,"money got debited from my account but the order was not confirmed, please help",payment_failure
+T0206,ORD003843,"you sent the wrong dish, I asked for gulab jamun and received something else",wrong_or_missing_item
+T0816,ORD000573,"kyc verification is stuck and I cannot continue, please help",app_or_account
+T0323,ORD002639,transaction declined error but balance reduced,payment_failure
+T0019,ORD000292,"Rider keeps circling and my order has not arrived yet, please help!!! https://help.example.com/t/4499",late_delivery
+T0403,ORD003927,"the wallet payment did not go through yet money is gone, also incomplete order delivered, this is urgent",payment_failure
+T0271,ORD000626,"got paneer instead of chicken, wrong item delivered, thanks",wrong_or_missing_item
+T0421,ORD000844,"Card was charged and the app says payment pending, also got paneer instead of chicken!!!",payment_failure
+T0239,ORD003829,"my veg biryani was not in the package at all, this is urgent",wrong_or_missing_item
+T0793,ORD003755,"Cannot log in, the otp never arrives on my phone, need a quick solution!!!",app_or_account
+T0855,ORD001294,"Cannot log in, the otp never arrives on my phone!!!",app_or_account
+T0490,ORD002738,Cancelled my order last week and the money has not returned!!! order #ORD003688 @support #worstservice,refund_status
+T0159,ORD003077,"got paneer instead of chicken, wrong item delivered, also please share the refund reference, kindly resolve order #ORD002404",wrong_or_missing_item
+T0383,ORD000352,"card was charged and the app says payment pending, also food still has not reached me after waiting so long, thanks",payment_failure
+T0158,ORD000390,"one item is missing from my bag, I ordered butter naan but it was not there, kindly resolve",wrong_or_missing_item
+T0072,ORD002582,"the delivery partner is taking forever and the tracker is stuck, also how many more days will the refund take to reflect, very disappointed",late_delivery
+T0632,ORD000473,"QUALITY IS BAD, VEGETABLES WERE ROTTEN IN THE CURRY, VERY DISAPPOINTED order #ORD001744 @support #worstservice",food_quality
+T0365,ORD000992,"upi transaction stuck, the order shows unpaid but my bank charged me, need a quick solution",payment_failure
+T0432,ORD000385,Payment failed twice and the amount was still deducted!!!,payment_failure
+T0740,ORD002357,"the food was cold and tasted stale when it arrived, very disappointed",food_quality
+T0862,ORD003174,kyc verification is stuck and I cannot continue,app_or_account
+T0589,ORD001011,"how many more days will the refund take to reflect, need a quick solution https://help.example.com/t/7292",refund_status
+T0313,ORD002886,"card was charged and the app says payment pending, also my item was not in the package at all, need a quick solution https://help.example.com/t/9735",payment_failure
+T0198,ORD000818,"my veg biryani was not in the package at all, this is urgent",wrong_or_missing_item
+T0562,ORD001752,"refund shows processed but I have not received it in my bank, this is urgent order #ORD000295",refund_status
+T0500,ORD002345,cancelled my order last week and the money has not returned order #ORD003369,refund_status
+T0742,ORD001823,"portion size was tiny and the taste was awful, this is urgent https://help.example.com/t/8734",food_quality
+T0457,ORD000655,"refund still not credited, please check the status",refund_status
+T0392,ORD002882,"the wallet payment did not go through yet money is gone, thanks",payment_failure
+T0278,ORD000525,"one item is missing from my bag, I ordered butter naan but it was not there, kindly resolve",wrong_or_missing_item
+T0229,ORD003008,"received a different order, half of the items are not mine, thanks",wrong_or_missing_item
+T0386,ORD003709,CARD WAS CHARGED AND THE APP SAYS PAYMENT PENDING,payment_failure
+T0634,ORD002797,"FOUND A HAIR IN MY MASALA DOSA, THIS IS UNHYGIENIC, ALSO FOOD STILL HAS NOT REACHED ME AFTER WAITING SO LONG order #ORD001341",food_quality
+T0587,ORD001023,"Waiting for my money back from a cancelled order, also food still has not reached me after waiting so long, need a quick solution!!!",refund_status
+T0882,ORD001355,"cannot log in, the otp never arrives on my phone",app_or_account
+T0170,ORD000213,THEY PACKED THE WRONG ITEM AND FORGOT THE EXTRA SIDE,wrong_or_missing_item
+T0892,ORD003223,the app keeps freezing on the payment page,app_or_account
+T0895,ORD003964,THE APP CRASHES EVERY TIME I OPEN THE CART,app_or_account
+T0735,ORD001337,"food quality was terrible, soggy and undercooked, please help",food_quality
+T0748,ORD003250,"quality is bad, vegetables were rotten in the curry",food_quality
+T0426,ORD001210,"transaction declined error but balance reduced, kindly resolve @support #worstservice",payment_failure
+T0717,ORD002854,the masala dosa was burnt and inedible,food_quality
+T0887,ORD002668,I want to change my registered mobile number!!!,app_or_account
+T0609,ORD001729,the raita was spilled everywhere and the packing was leaking,food_quality
+T0594,ORD000688,"where is my refund, it has been 3 days since the cancellation",refund_status
+T0443,ORD002578,transaction declined error but balance reduced,payment_failure
+T0796,ORD003907,THE APP CRASHES EVERY TIME I OPEN THE CART,app_or_account
+T0674,ORD002023,portion size was tiny and the taste was awful,food_quality
+T0481,ORD002806,I was promised a refund but nothing has come back to my account!!!,refund_status
+T0482,ORD002054,"refund shows processed but I have not received it in my bank, also payment failed twice and the amount was still deducted",refund_status
+T0152,ORD003686,"you sent the wrong dish, I asked for masala dosa and received something else, thanks",wrong_or_missing_item
+T0276,ORD002089,"received a different order, half of the items are not mine, this is urgent",wrong_or_missing_item
+T0079,ORD000822,THE DELIVERY PARTNER IS TAKING FOREVER AND THE TRACKER IS STUCK,late_delivery
+T0129,ORD001675,the delivery partner is taking forever and the tracker is stuck,late_delivery
+T0728,ORD003216,portion size was tiny and the taste was awful,food_quality
+T0559,ORD000148,"where is my refund, it has been 8 days since the cancellation, kindly resolve",refund_status
+T0380,ORD002895,"the wallet payment did not go through yet money is gone, very disappointed",payment_failure
+T0292,ORD002238,"got paneer instead of chicken, wrong item delivered, very disappointed",wrong_or_missing_item
+T0298,ORD003405,"received a different order, half of the items are not mine, very disappointed",wrong_or_missing_item
+T0792,ORD003274,"the app crashes every time I open the cart, kindly resolve",app_or_account
+T0203,ORD000102,"received a different order, half of the items are not mine",wrong_or_missing_item
+T0056,ORD003667,"The delivery partner is taking forever and the tracker is stuck, need a quick solution!!!",late_delivery
+T0517,ORD003753,waiting for my money back from a cancelled order,refund_status
+T0820,ORD003361,"The promo code field does not load and the screen goes blank, need a quick solution!!!",app_or_account
+T0112,ORD000507,"Food still has not reached me after waiting so long, thanks!!!",late_delivery
+T0166,ORD000414,"incomplete order delivered, the gulab jamun is absent, also please share the refund reference, need a quick solution @support #worstservice",wrong_or_missing_item
+T0452,ORD000179,"REFUND STILL NOT CREDITED, PLEASE CHECK THE STATUS",refund_status
+T0799,ORD003279,unable to update my delivery address in the application,app_or_account
+T0201,ORD001399,"Incomplete order delivered, the cold coffee is absent, please help!!! @support #worstservice",wrong_or_missing_item
+T0073,ORD001959,rider keeps circling and my order has not arrived yet,late_delivery
+T0508,ORD000318,"Please share the refund reference, amount not received!!!",refund_status
+T0543,ORD001398,I was promised a refund but nothing has come back to my account,refund_status
+T0428,ORD001445,"paid 805 rupees online and no order was placed, also food quality was terrible, kindly resolve",payment_failure
+T0318,ORD001630,"UPI TRANSACTION STUCK, THE ORDER SHOWS UNPAID BUT MY BANK CHARGED ME, THANKS",payment_failure
+T0369,ORD000509,"upi transaction stuck, the order shows unpaid but my bank charged me, very disappointed",payment_failure
+T0670,ORD000723,THE BIRYANI SMELLED BAD AND THE RICE WAS NOT FRESH order #ORD002240,food_quality
+T0557,ORD002849,refund shows processed but I have not received it in my bank,refund_status
+T0899,ORD003099,"The app keeps freezing on the payment page, also card was charged and the app says payment pending!!!",app_or_account
+T0586,ORD002578,"refund shows processed but I have not received it in my bank, thanks",refund_status
+T0659,ORD002546,"Portion size was tiny and the taste was awful, very disappointed!!! @support #worstservice",food_quality
+T0094,ORD001232,"I HAVE BEEN WAITING SINCE 61 MINUTES BEYOND THE PROMISED TIME, PLEASE HELP order #ORD002165",late_delivery
+T0832,ORD000034,"the app crashes every time I open the cart, thanks",app_or_account
+T0064,ORD002378,"I have been waiting since 83 minutes beyond the promised time, thanks",late_delivery
+T0885,ORD001187,"kyc verification is stuck and I cannot continue, please help",app_or_account
+T0315,ORD003541,"upi transaction stuck, the order shows unpaid but my bank charged me order #ORD002005",payment_failure
+T0618,ORD002362,the veg biryani was spilled everywhere and the packing was leaking,food_quality
+T0515,ORD001771,"please share the refund reference, amount not received",refund_status
+T0389,ORD003845,"paid 593 rupees online and no order was placed, thanks order #ORD001395",payment_failure
+T0468,ORD002158,"refund shows processed but I have not received it in my bank, also the food was cold and tasted stale when it arrived",refund_status
+T0653,ORD000964,"The cold coffee was burnt and inedible, kindly resolve!!!",food_quality
+T0591,ORD002949,"cancelled my order last week and the money has not returned, kindly resolve",refund_status
+T0189,ORD003181,my masala dosa was not in the package at all,wrong_or_missing_item
+T0460,ORD000601,"how many more days will the refund take to reflect, very disappointed",refund_status
+T0750,ORD003284,"found a hair in my butter naan, this is unhygienic, also my order is very late, need a quick solution",food_quality
+T0304,ORD000909,"The wallet payment did not go through yet money is gone, also food still has not reached me after waiting so long!!!",payment_failure
+T0177,ORD003886,"MY COLD COFFEE WAS NOT IN THE PACKAGE AT ALL, ALSO THE DELIVERY PARTNER IS TAKING FOREVER AND THE TRACKER IS STUCK order #ORD000288 @support #worstservice",wrong_or_missing_item
+T0561,ORD000001,"refund still not credited, please check the status",refund_status
+T0857,ORD003697,"kyc verification is stuck and I cannot continue, please help",app_or_account
+T0764,ORD003912,"unable to update my delivery address in the application, thanks",app_or_account
+T0760,ORD002615,"kyc verification is stuck and I cannot continue, also portion size was tiny and the taste was awful",app_or_account
+T0883,ORD002261,"I want to change my registered mobile number, please help",app_or_account
+T0388,ORD003519,"upi transaction stuck, the order shows unpaid but my bank charged me, need a quick solution",payment_failure
+T0085,ORD002281,"delivery time showed 30 minutes but it has already been much longer, thanks",late_delivery
+T0736,ORD003684,The cold coffee was spilled everywhere and the packing was leaking!!!,food_quality
+T0871,ORD003007,"kyc verification is stuck and I cannot continue, kindly resolve",app_or_account
+T0132,ORD003672,the delivery partner is taking forever and the tracker is stuck,late_delivery
+T0417,ORD000230,"Upi transaction stuck, the order shows unpaid but my bank charged me, kindly resolve!!!",payment_failure
+T0667,ORD002129,"The biryani smelled bad and the rice was not fresh, very disappointed!!!",food_quality
+T0771,ORD003221,"the promo code field does not load and the screen goes blank, kindly resolve",app_or_account
+T0412,ORD000763,double payment taken for a single order,payment_failure
+T0519,ORD003281,cancelled my order last week and the money has not returned,refund_status
+T0532,ORD000979,"where is my refund, it has been 7 days since the cancellation, also I want to change my registered mobile number",refund_status
+T0458,ORD001435,"I was promised a refund but nothing has come back to my account, this is urgent",refund_status
+T0576,ORD003096,"Where is my refund, it has been 11 days since the cancellation, this is urgent!!! https://help.example.com/t/1834",refund_status
+T0472,ORD003815,"refund shows processed but I have not received it in my bank, also I have been waiting since 30 minutes beyond the promised time, kindly resolve",refund_status
+T0643,ORD000713,the food was cold and tasted stale when it arrived,food_quality
+T0441,ORD001999,"transaction declined error but balance reduced, this is urgent",payment_failure
+T0032,ORD001363,"my order is very late, it was supposed to arrive 48 minutes ago, also unable to update my delivery address in the application",late_delivery
+T0875,ORD001934,"cannot log in, the otp never arrives on my phone, also they packed the wrong item and forgot the extra side, thanks",app_or_account
+T0575,ORD001958,refund shows processed but I have not received it in my bank https://help.example.com/t/3193,refund_status
+T0859,ORD001119,THE APP KEEPS FREEZING ON THE PAYMENT PAGE,app_or_account
+T0698,ORD001518,"the fried rice was burnt and inedible, please help",food_quality
+T0505,ORD000258,"PLEASE SHARE THE REFUND REFERENCE, AMOUNT NOT RECEIVED, THIS IS URGENT",refund_status
+T0436,ORD001734,"payment failed twice and the amount was still deducted, thanks",payment_failure
+T0308,ORD000189,"payment failed twice and the amount was still deducted, kindly resolve order #ORD000280",payment_failure
+T0270,ORD000337,"They packed the wrong item and forgot the extra side, kindly resolve!!!",wrong_or_missing_item
+T0492,ORD002769,"cancelled my order last week and the money has not returned, thanks",refund_status
+T0547,ORD001237,"refund shows processed but I have not received it in my bank, also transaction declined error but balance reduced, thanks",refund_status
+T0453,ORD001677,"please share the refund reference, amount not received",refund_status
+T0488,ORD002388,cancelled my order last week and the money has not returned,refund_status
+T0076,ORD003968,the delivery partner is taking forever and the tracker is stuck,late_delivery
+T0041,ORD002413,"my order is very late, it was supposed to arrive 30 minutes ago, kindly resolve",late_delivery
+T0183,ORD000787,"my gulab jamun was not in the package at all, need a quick solution order #ORD001282",wrong_or_missing_item
+T0031,ORD000185,"delivery time showed 30 minutes but it has already been much longer, please help",late_delivery
+T0244,ORD001075,"incomplete order delivered, the cold coffee is absent, need a quick solution",wrong_or_missing_item
+T0815,ORD003966,kyc verification is stuck and I cannot continue order #ORD002603,app_or_account
+T0751,ORD001519,"cannot log in, the otp never arrives on my phone, also received a different order",app_or_account
+T0795,ORD003310,"the promo code field does not load and the screen goes blank, need a quick solution",app_or_account
+T0756,ORD002552,"unable to update my delivery address in the application, also the wallet payment did not go through yet money is gone order #ORD001761",app_or_account
+T0151,ORD002836,"one item is missing from my bag, I ordered veg biryani but it was not there",wrong_or_missing_item
+T0042,ORD002464,I have been waiting since 70 minutes beyond the promised time order #ORD000837,late_delivery
+T0537,ORD003618,"how many more days will the refund take to reflect, also incomplete order delivered",refund_status
+T0108,ORD001961,"order delayed by almost an hour, nobody is updating me, also paid 300 rupees online and no order was placed, this is urgent",late_delivery
+T0099,ORD000330,I have been waiting since 41 minutes beyond the promised time,late_delivery
+T0164,ORD003075,"one item is missing from my bag, I ordered fried rice but it was not there, also unable to update my delivery address in the application order #ORD003657",wrong_or_missing_item
+T0628,ORD003848,"found a hair in my butter naan, this is unhygienic order #ORD002770",food_quality
+T0459,ORD003508,"waiting for my money back from a cancelled order, kindly resolve",refund_status
+T0294,ORD003014,"you sent the wrong dish, I asked for cold coffee and received something else, please help order #ORD000231",wrong_or_missing_item
+T0704,ORD000660,"found a hair in my veg biryani, this is unhygienic, this is urgent",food_quality
+T0783,ORD003953,"the app crashes every time I open the cart, very disappointed",app_or_account
+T0732,ORD002125,"The butter naan was spilled everywhere and the packing was leaking, also order delayed by almost an hour, thanks!!!",food_quality
+T0179,ORD001994,they packed the wrong item and forgot the extra side https://help.example.com/t/6631,wrong_or_missing_item
+T0102,ORD001989,"I have been waiting since 27 minutes beyond the promised time, also cancelled my order last week and the money has not returned",late_delivery
+T0571,ORD003553,how many more days will the refund take to reflect,refund_status
+T0744,ORD002492,"FOUND A HAIR IN MY BUTTER NAAN, THIS IS UNHYGIENIC, ALSO THE APP CRASHES EVERY TIME I OPEN THE CART",food_quality
+T0784,ORD002618,"the app crashes every time I open the cart, this is urgent",app_or_account
+T0623,ORD000375,"the veg biryani was spilled everywhere and the packing was leaking, need a quick solution",food_quality
+T0299,ORD002652,"they packed the wrong item and forgot the extra side, very disappointed",wrong_or_missing_item
+T0074,ORD002799,"food still has not reached me after waiting so long, also the wallet payment did not go through yet money is gone",late_delivery
+T0187,ORD000864,"got paneer instead of chicken, wrong item delivered",wrong_or_missing_item
+T0528,ORD001457,"REFUND SHOWS PROCESSED BUT I HAVE NOT RECEIVED IT IN MY BANK, PLEASE HELP",refund_status
+T0090,ORD003569,"I have been waiting since 43 minutes beyond the promised time, need a quick solution order #ORD000904",late_delivery
+T0070,ORD003353,"ORDER DELAYED BY ALMOST AN HOUR, NOBODY IS UPDATING ME",late_delivery
+T0316,ORD002077,"Payment failed twice and the amount was still deducted, need a quick solution!!!",payment_failure
+T0527,ORD000985,waiting for my money back from a cancelled order,refund_status
+T0283,ORD000245,"you sent the wrong dish, I asked for cold coffee and received something else, need a quick solution",wrong_or_missing_item
+T0118,ORD003956,"The delivery partner is taking forever and the tracker is stuck, kindly resolve!!!",late_delivery
+T0255,ORD000712,"you sent the wrong dish, I asked for masala dosa and received something else, kindly resolve",wrong_or_missing_item
+T0272,ORD003769,"GOT PANEER INSTEAD OF CHICKEN, WRONG ITEM DELIVERED, ALSO DELIVERY TIME SHOWED 30 MINUTES BUT IT HAS ALREADY BEEN MUCH LONGER",wrong_or_missing_item
+T0450,ORD001376,the wallet payment did not go through yet money is gone,payment_failure
+T0061,ORD003296,"rider keeps circling and my order has not arrived yet, also waiting for my money back from a cancelled order, please help",late_delivery
+T0405,ORD002730,"the wallet payment did not go through yet money is gone, very disappointed",payment_failure
+T0402,ORD002286,"card was charged and the app says payment pending, please help",payment_failure
+T0266,ORD000597,"received a different order, half of the items are not mine, kindly resolve",wrong_or_missing_item
+T0656,ORD000735,"THE FOOD WAS COLD AND TASTED STALE WHEN IT ARRIVED, ALSO RIDER KEEPS CIRCLING AND MY ORDER HAS NOT ARRIVED YET https://help.example.com/t/9313",food_quality
+T0095,ORD000697,The delivery partner is taking forever and the tracker is stuck!!!,late_delivery
+T0834,ORD003268,"cannot log in, the otp never arrives on my phone, also portion size was tiny and the taste was awful, this is urgent",app_or_account
+T0641,ORD001212,"portion size was tiny and the taste was awful, also incomplete order delivered, thanks",food_quality
+T0863,ORD002383,kyc verification is stuck and I cannot continue https://help.example.com/t/3494,app_or_account
+T0406,ORD001310,transaction declined error but balance reduced,payment_failure
+T0898,ORD000443,"THE APP CRASHES EVERY TIME I OPEN THE CART, ALSO WHERE IS MY REFUND, THANKS",app_or_account
+T0236,ORD001612,"one item is missing from my bag, I ordered cold coffee but it was not there, kindly resolve",wrong_or_missing_item
+T0549,ORD003527,"refund shows processed but I have not received it in my bank, also my order is very late",refund_status
+T0776,ORD001908,the app keeps freezing on the payment page,app_or_account
+T0393,ORD000927,"the wallet payment did not go through yet money is gone, kindly resolve order #ORD001954",payment_failure
+T0654,ORD001478,"QUALITY IS BAD, VEGETABLES WERE ROTTEN IN THE CURRY, THIS IS URGENT",food_quality
+T0347,ORD001391,"money got debited from my account but the order was not confirmed, please help @support #worstservice",payment_failure
+T0442,ORD001680,transaction declined error but balance reduced,payment_failure
+T0022,ORD002821,"I have been waiting since 80 minutes beyond the promised time, need a quick solution",late_delivery
+T0463,ORD000612,"REFUND SHOWS PROCESSED BUT I HAVE NOT RECEIVED IT IN MY BANK, THIS IS URGENT",refund_status
+T0267,ORD003304,"they packed the wrong item and forgot the extra side, kindly resolve",wrong_or_missing_item
+T0681,ORD001620,the biryani smelled bad and the rice was not fresh,food_quality
+T0091,ORD000989,"the delivery partner is taking forever and the tracker is stuck, also the promo code field does not load and the screen goes blank",late_delivery
+T0394,ORD003993,"upi transaction stuck, the order shows unpaid but my bank charged me",payment_failure
+T0146,ORD000995,I have been waiting since 28 minutes beyond the promised time,late_delivery
+T0592,ORD001567,"where is my refund, it has been 5 days since the cancellation, kindly resolve",refund_status
+T0523,ORD002876,"I was promised a refund but nothing has come back to my account, very disappointed",refund_status
+T0127,ORD003885,"why is my dinner so delayed, the eta keeps increasing, very disappointed order #ORD001418",late_delivery
+T0786,ORD002054,"THE PROMO CODE FIELD DOES NOT LOAD AND THE SCREEN GOES BLANK, VERY DISAPPOINTED",app_or_account
+T0341,ORD000374,payment failed twice and the amount was still deducted,payment_failure
+T0541,ORD002749,"CANCELLED MY ORDER LAST WEEK AND THE MONEY HAS NOT RETURNED, ALSO ORDER DELAYED BY ALMOST AN HOUR",refund_status
+T0516,ORD003056,"waiting for my money back from a cancelled order, also order delayed by almost an hour, need a quick solution order #ORD000195",refund_status
+T0886,ORD000526,"KYC VERIFICATION IS STUCK AND I CANNOT CONTINUE, ALSO PORTION SIZE WAS TINY AND THE TASTE WAS AWFUL",app_or_account
+T0262,ORD002071,"one item is missing from my bag, I ordered veg biryani but it was not there",wrong_or_missing_item
+T0614,ORD001894,"food quality was terrible, soggy and undercooked",food_quality
+T0652,ORD002399,"the cold coffee was burnt and inedible, very disappointed",food_quality
+T0759,ORD003366,"the app keeps freezing on the payment page, also my order is very late",app_or_account
+T0509,ORD002034,"I was promised a refund but nothing has come back to my account, also the promo code field does not load and the screen goes blank, please help!!!",refund_status
+T0167,ORD003112,they packed the wrong item and forgot the extra side,wrong_or_missing_item
+T0574,ORD000198,"refund shows processed but I have not received it in my bank, this is urgent",refund_status

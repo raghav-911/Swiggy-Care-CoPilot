@@ -4,61 +4,58 @@
 
 | Statistic | order_value_inr | delivery_distance_km | actual_delivery_min | restaurant_rating |
 |---|---:|---:|---:|---:|
-| min | 90.000 | 0.400 | 12.000 | 1.300 |
-| 25% | 128.530 | 2.230 | 40.000 | 3.400 |
-| 50% | 196.840 | 3.850 | 51.000 | 3.900 |
-| 75% | 295.440 | 6.220 | 63.000 | 4.400 |
-| max | 1499.720 | 28.000 | 129.000 | 5.000 |
+| min | 95.000 | 0.400 | 13.000 | 2.500 |
+| 25% | 244.750 | 2.400 | 39.000 | 3.700 |
+| 50% | 312.000 | 3.700 | 49.000 | 4.100 |
+| 75% | 430.000 | 5.400 | 59.000 | 4.400 |
+| max | 8874.000 | 14.000 | 290.000 | 5.000 |
 
-## Skew and outliers
+## Skew and IQR outliers
 
-Largest absolute skew: **order_value_inr** (skewness 2.234). A positive skew indicates a long upper tail; this is expected for order spend where occasional large baskets sit above many ordinary orders.
+The largest absolute skew is `order_value_inr` (12.3420); its long tail reflects a small number of unusually large values relative to typical observations.
 
 | Column | Lower fence | Upper fence | Outlier count |
 |---|---:|---:|---:|
-| order_value_inr | -121.835 | 545.805 | 210 |
-| delivery_distance_km | -3.755 | 12.205 | 122 |
-| actual_delivery_min | 5.500 | 97.500 | 9 |
-| restaurant_rating | 1.900 | 5.900 | 13 |
+| order_value_inr | -33.125 | 707.875 | 421 |
+| delivery_distance_km | -2.100 | 9.900 | 106 |
+| actual_delivery_min | 9.000 | 89.000 | 108 |
+| restaurant_rating | 2.650 | 5.450 | 13 |
 
-## Numeric correlations with refund_requested
+## Correlation with refund_requested, sorted by absolute value
 
-| Feature | Correlation |
+| Numeric column | Correlation |
 |---|---:|
-| actual_delivery_min | 0.2405 |
-| restaurant_rating | -0.1079 |
-| delivery_distance_km | 0.0663 |
-| promised_delivery_min | -0.0206 |
-| customer_age | 0.0172 |
-| order_value_inr | 0.0152 |
-| item_count | -0.0008 |
+| actual_delivery_min | 0.33432 |
+| restaurant_rating | -0.12036 |
+| order_hour | 0.07692 |
+| items_count | 0.05116 |
+| orders_last_90d | -0.03367 |
+| avg_order_value_inr | 0.03337 |
+| delivery_distance_km | 0.01971 |
+| promised_eta_min | 0.01701 |
+| customer_tenure_days | -0.01539 |
+| customer_age | -0.00618 |
+| order_value_inr | 0.00041 |
 
-## Feature preparation notes
+## Refund rate by city_tier
 
-`distance_band` uses right-closed bins: (−∞, 2] km = near; (2, 5] km = short; (5, 10] km = medium; (10, ∞) km = far. Features are not scaled here because scaling is model-dependent: tree models do not need it, while later distance-based or linear models can fit scaling inside their training pipeline to avoid leakage.
+| Group | Orders | Refund rate |
+|---|---:|---:|
+| Tier-2 | 838 | 13.13% |
+| Metro | 3242 | 10.06% |
 
-## Refund rates by city_tier
+## Refund rate by payment_mode
 
-| Group | Refund rate |
-|---|---:|
-| Tier1 | 18.2192% |
-| Tier2 | 17.2771% |
-| Tier3 | 16.8576% |
+| Group | Orders | Refund rate |
+|---|---:|---:|
+| Cash on Delivery | 696 | 12.07% |
+| Wallet | 418 | 11.48% |
+| Card | 758 | 10.95% |
+| UPI | 2208 | 10.01% |
 
-## Refund rates by payment_mode
+## Refund rate by weather
 
-| Group | Refund rate |
-|---|---:|
-| Wallet | 19.3764% |
-| UPI | 17.6071% |
-| Cash | 17.3643% |
-| Card | 17.2205% |
-
-## Refund rates by weather
-
-| Group | Refund rate |
-|---|---:|
-| Storm | 27.1255% |
-| Rain | 22.8601% |
-| Clear | 15.4508% |
-| Hot | 13.5823% |
+| Group | Orders | Refund rate |
+|---|---:|---:|
+| Rain | 781 | 14.47% |
+| Clear | 3299 | 9.79% |

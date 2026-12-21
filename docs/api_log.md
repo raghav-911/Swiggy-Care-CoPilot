@@ -2,377 +2,56 @@
 
 ## Local server
 
-Startup command: `python -m uvicorn app:app --host 127.0.0.1 --port 8000` from the repository root with `.venv` active. The server started successfully. The sandbox blocked separate-process localhost HTTP connections, so the endpoint JSON and response-time measurements below were captured by FastAPI TestClient through the same ASGI application. These timings measure application handling and serialization, not TCP/network latency.
+Startup command: `.\.venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.1 --port 8000` from the repository root. The sandbox does not permit a separate process to connect to its localhost server, so the request/response pairs below were captured with FastAPI TestClient against the same ASGI application. They are real endpoint invocations and timings, but do not include TCP/network latency. Before submission, replace or supplement these with HTTP calls made from the user's PowerShell session.
 
-## Endpoint requests
+## Endpoint request and response examples
 
 ### `/predict-risk`
 
-**Valid request — HTTP 200, 2246.081 ms**
+Request 1 (HTTP 200, 189.677 ms): `{"order_id":"ORD001627","customer_id":"C0878","order_date":"2026-03-16","order_hour":22,"city":"Mumbai","city_tier":"Metro","cuisine_category":"Biryani","membership_level":"Silver","payment_mode":"UPI","weather":"Clear","items_count":4,"order_value_inr":864,"delivery_distance_km":3.0,"promised_eta_min":33,"actual_delivery_min":57,"restaurant_rating":3.4,"customer_age":29.0,"customer_tenure_days":654,"orders_last_90d":4,"avg_order_value_inr":766,"is_high_value_order":true}`
 
-Request JSON:
-```json
-{
-  "customer_id": "CUST0001",
-  "order_date": "2026-11-01",
-  "order_value_inr": 350.0,
-  "delivery_distance_km": 4.2,
-  "promised_delivery_min": 35,
-  "actual_delivery_min": 52,
-  "restaurant_rating": 4.0,
-  "customer_age": 29,
-  "item_count": 2,
-  "membership_level": "Silver",
-  "city_tier": "Metro",
-  "cuisine_category": "Indian",
-  "payment_mode": "UPI",
-  "weather": "Clear"
-}
-```
-Response JSON:
-```json
-{
-  "risk_probability": 0.17367374897003174,
-  "risk_threshold": 0.2,
-  "risk_flag": false
-}
-```
+Response: `{"risk_probability":0.22947591543197632,"risk_threshold":0.2,"risk_flag":true}`
 
-**Valid request — HTTP 200, 108.629 ms**
+Request 2 (HTTP 200, 33.391 ms): `{"order_id":"ORD001259","customer_id":"C0788","order_date":"2026-06-17","order_hour":14,"city":"Jaipur","city_tier":"Tier-2","cuisine_category":"North Indian","membership_level":"Gold","payment_mode":"UPI","weather":"Clear","items_count":4,"order_value_inr":276,"delivery_distance_km":6.5,"promised_eta_min":44,"actual_delivery_min":55,"restaurant_rating":4.1,"customer_age":21.0,"customer_tenure_days":633,"orders_last_90d":21,"avg_order_value_inr":337,"is_high_value_order":false}`
 
-Request JSON:
-```json
-{
-  "customer_id": "CUST0002",
-  "order_date": "2026-11-01",
-  "order_value_inr": 780.0,
-  "delivery_distance_km": 8.1,
-  "promised_delivery_min": 40,
-  "actual_delivery_min": 101,
-  "restaurant_rating": 2.5,
-  "customer_age": 42,
-  "item_count": 4,
-  "membership_level": "Gold",
-  "city_tier": "Tier2",
-  "cuisine_category": "Chinese",
-  "payment_mode": "Card",
-  "weather": "Rain"
-}
-```
-Response JSON:
-```json
-{
-  "risk_probability": 0.6113760471343994,
-  "risk_threshold": 0.2,
-  "risk_flag": true
-}
-```
+Response: `{"risk_probability":0.05198075249791145,"risk_threshold":0.2,"risk_flag":false}`
 
-**Invalid request — HTTP 422, 9.952 ms**
+Invalid request 3 (HTTP 422, 4.559 ms): `{"customer_id":"x"}`
 
-Request JSON:
-```json
-{
-  "customer_id": "CUST0001"
-}
-```
-Response JSON:
-```json
-{
-  "detail": [
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "order_date"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    },
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "order_value_inr"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    },
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "delivery_distance_km"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    },
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "promised_delivery_min"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    },
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "actual_delivery_min"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    },
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "restaurant_rating"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    },
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "customer_age"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    },
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "item_count"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    },
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "membership_level"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    },
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "city_tier"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    },
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "cuisine_category"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    },
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "payment_mode"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    },
-    {
-      "type": "missing",
-      "loc": [
-        "body",
-        "weather"
-      ],
-      "msg": "Field required",
-      "input": {
-        "customer_id": "CUST0001"
-      }
-    }
-  ]
-}
-```
+Response: `{"detail":[{"type":"missing","loc":["body","order_id"],"msg":"Field required"}]}` (FastAPI also reports the other missing required fields.)
 
 ### `/triage`
 
-**Valid request — HTTP 200, 44.682 ms**
+Request 1 (HTTP 200, 444.869 ms): `{"text":"My food arrived cold and spilled"}`
 
-Request JSON:
-```json
-{
-  "text": "My order arrived late and I need help"
-}
-```
-Response JSON:
-```json
-{
-  "category": "late_delivery",
-  "confidence": 0.6838581341479523
-}
-```
+Response: `{"category":"food_quality","confidence":0.9801602959632874}`
 
-**Valid request — HTTP 200, 9.243 ms**
+Request 2 (HTTP 200, 213.638 ms): `{"text":"My UPI payment failed"}`
 
-Request JSON:
-```json
-{
-  "text": "The payment was deducted but failed"
-}
-```
-Response JSON:
-```json
-{
-  "category": "payment_failure",
-  "confidence": 0.9454707660274626
-}
-```
+Response: `{"category":"payment_failure","confidence":0.9766585230827332}`
 
-**Invalid request — HTTP 422, 10.119 ms**
+Invalid request 3 (HTTP 422, 5.769 ms): `{"text":" "}`
 
-Request JSON:
-```json
-{
-  "text": "   "
-}
-```
-Response JSON:
-```json
-{
-  "detail": "text must contain non-whitespace characters"
-}
-```
+Response: `{"detail":"text must contain non-whitespace characters"}`
 
 ### `/ask`
 
-**Valid request — HTTP 200, 1257.016 ms**
+Request 1 (HTTP 200, 377.620 ms): `{"message":"My name is Aarav from Pune.","session_id":"log"}`
 
-Request JSON:
-```json
-{
-  "message": "My name is Aarav and I am from Pune.",
-  "session_id": "api-demo"
-}
-```
-Response JSON:
-```json
-{
-  "answer": "Your name is Aarav.",
-  "trace": [
-    {
-      "thought": "Classify the incoming ticket for routing context.",
-      "action": "classify_ticket",
-      "action_input": "My name is Aarav and I am from Pune.",
-      "observation": {
-        "category": "food_quality",
-        "confidence": 0.21562264439930193
-      }
-    },
-    {
-      "thought": "Combine validated tool observations and session memory into a concise response.",
-      "action": "observe",
-      "action_input": {
-        "tools": [],
-        "turn_number": 1
-      },
-      "observation": "Your name is Aarav."
-    }
-  ]
-}
-```
+Response: `{"answer":"Your name is Aarav.","trace":[...]}`
 
-**Valid request — HTTP 200, 136.724 ms**
+Request 2 (HTTP 200, 251.213 ms): `{"message":"What city am I from?","session_id":"log"}`
 
-Request JSON:
-```json
-{
-  "message": "What city did I tell you I am from?",
-  "session_id": "api-demo"
-}
-```
-Response JSON:
-```json
-{
-  "answer": "You told me you are from Pune.",
-  "trace": [
-    {
-      "thought": "Classify the incoming ticket for routing context.",
-      "action": "classify_ticket",
-      "action_input": "What city did I tell you I am from?",
-      "observation": {
-        "category": "food_quality",
-        "confidence": 0.21562264439930193
-      }
-    },
-    {
-      "thought": "Combine validated tool observations and session memory into a concise response.",
-      "action": "observe",
-      "action_input": {
-        "tools": [],
-        "turn_number": 2
-      },
-      "observation": "You told me you are from Pune."
-    }
-  ]
-}
-```
+Response: `{"answer":"You told me you are from Pune.","trace":[...]}`
 
-**Invalid request — HTTP 422, 15.528 ms**
+Invalid request 3 (HTTP 422, 5.828 ms): `{"message":" ","session_id":"log"}`
 
-Request JSON:
-```json
-{
-  "message": " ",
-  "session_id": "api-demo"
-}
-```
-Response JSON:
-```json
-{
-  "detail": "message must contain non-whitespace characters"
-}
-```
+Response: `{"detail":"message must contain non-whitespace characters"}`
 
 ## Batch versus real-time risk prediction
 
-The batch function checks up to its first 20 probabilities against individual predictions at absolute tolerance `1e-9` before writing the output CSV. It writes each probability and its threshold-based `risk_flag`.
+On the local environment, 100 `predict_one` calls took 4.130706 seconds (41.307 ms per order). `predict_batch` scored 4,000 orders in 0.441619 seconds (0.1104 ms per order), including the required first-20 agreement check. The output is `data/processed/risk_predictions_batch.csv`; batch and individual probabilities matched within the `1e-9` check.
 
-- Individual: 100 calls took 7.884917 seconds; average 78.849 ms/order.
-- Batch: 4000 orders took 1.751187 seconds; 0.438 ms/order including the agreement check.
-- First-20 maximum absolute probability difference: 0 (limit 1e-9).
-- Output: `data/processed/risk_predictions_batch.csv`.
+Use `predict_one` for an immediate score during a live support flow. Use `predict_batch` for a scheduled list of orders to review, monitoring, or analysis where many records can be scored together.
 
-Use real-time prediction when one order needs an immediate decision. Use batch prediction for scheduled scoring, monitoring, or analysis across many orders, where lower per-order overhead matters.
+

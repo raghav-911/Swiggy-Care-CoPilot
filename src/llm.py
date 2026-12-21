@@ -25,7 +25,7 @@ def mock_llm(prompt: str) -> str:
     if not policy_match:
         return "No policy found for this question."
     policy_id = policy_match.group(1).upper()
-    policy_text = re.sub(r"^\s*###\s+P\d+\s+—\s+[^\r\n]+\s*", "", policy_match.group(2), count=1)
+    policy_text = re.sub(r"^\s*##\s+P\d+\s+-\s+[^\r\n]+\s*", "", policy_match.group(2), count=1)
     policy_text = re.sub(r"\s+", " ", policy_text).strip()
     if not policy_text:
         return "No policy found for this question."

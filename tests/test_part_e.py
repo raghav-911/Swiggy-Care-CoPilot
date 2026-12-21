@@ -9,8 +9,8 @@ from src.tools import check_delay_compensation, get_order_details
 
 class PartETests(unittest.TestCase):
     def test_order_and_compensation_boundaries(self):
-        expected = {"ORD000267": (29, 0), "ORD000268": (30, 50),
-                    "ORD000269": (60, 100), "ORD000266": (104, 100)}
+        expected = {"ORD000001": (29, 0), "ORD000009": (30, 50),
+                    "ORD000047": (58, 50), "ORD000266": (104, 100)}
         for order_id, (delay, compensation) in expected.items():
             self.assertEqual(get_order_details(order_id)["delay_min"], delay)
             self.assertEqual(check_delay_compensation(order_id)["compensation_inr"], compensation)

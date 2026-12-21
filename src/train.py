@@ -3,10 +3,10 @@
 from __future__ import annotations
 
 import json
-import pickle
 import sys
 from pathlib import Path
 
+import joblib
 import numpy as np
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
@@ -78,7 +78,7 @@ def train_models() -> dict[str, object]:
 
     rf_search = GridSearchCV(
         RandomForestClassifier(class_weight="balanced", bootstrap=True,
-                               random_state=RANDOM_STATE, n_jobs=1),
+                               oob_score=True, random_state=RANDOM_STATE, n_jobs=1),
         param_grid={"n_estimators": [60, 100, 140], "max_depth": [4, 8, None]},
         scoring="roc_auc", cv=cv, n_jobs=1,
         refit=True, return_train_score=True,
@@ -111,7 +111,7 @@ def train_models() -> dict[str, object]:
         test_metrics[name] = _metric_row(y_test, estimator.predict_proba(x_test)[:, 1])
 
     # Fit separate L1/L2 models on the same training split for sparsity comparison.
-    l1 = make_pipeline(StandardScaler(), LogisticRegression(alpha=1.0, l1_ratio=1.0, solver="newton-cd",
+    l1 = make_pipeline(StandardScaler(), LogisticRegression(l1_ratio=1.0, solver="liblinear",
                         class_weight="balanced", max_iter=2_000, random_state=RANDOM_STATE)).fit(x_train, y_train)
     l2 = logistic
     l1_coef = l1[-1].coef_[0]
@@ -134,19 +134,21 @@ def train_models() -> dict[str, object]:
     threshold_rows = []
     for threshold in (0.2, 0.3, 0.4, 0.5):
         predicted = champion_probability >= threshold
-        fp = int(((predicted == 1) & (y_test.to_numpy() == 0)).sum())
-        fn = int(((predicted == 0) & (y_test.to_numpy() == 1)).sum())
-        threshold_rows.append({"threshold": threshold, "false_positives": fp, "false_negatives": fn,
+        tn, fp, fn, tp = confusion_matrix(y_test, predicted, labels=[0, 1]).ravel().tolist()
+        threshold_rows.append({"threshold": threshold, "tn": int(tn), "fp": int(fp), "fn": int(fn), "tp": int(tp),
                                "total_cost_inr": fp * 15 + fn * 120,
                                "precision": float(precision_score(y_test, predicted, zero_division=0)),
-                               "recall": float(recall_score(y_test, predicted, zero_division=0))})
+                               "recall": float(recall_score(y_test, predicted, zero_division=0)),
+                               "f1": float(f1_score(y_test, predicted, zero_division=0))})
     threshold_table = pd.DataFrame(threshold_rows)
     risk_threshold = float(threshold_table.sort_values(["total_cost_inr", "threshold"]).iloc[0]["threshold"])
     final_test_metrics = _metric_row(y_test, champion_probability, risk_threshold)
 
-    tier = orders_model.loc[x_test.index, "city_tier_Tier1"].astype(bool)
+    tier_values = clean.loc[x_test.index, "city_tier"]
+    metro = tier_values.eq("Metro")
+    tier2 = tier_values.str.contains("Tier", case=False)
     fairness = {}
-    for name, mask in (("Metro", tier), ("Tier-2", ~tier & orders_model.loc[x_test.index, "city_tier_Tier2"].astype(bool))):
+    for name, mask in (("Metro", metro), ("Tier-2", tier2)):
         yt = y_test.loc[mask]
         prob = champion_probability[mask.to_numpy()]
         pred = prob >= risk_threshold
@@ -161,10 +163,9 @@ def train_models() -> dict[str, object]:
     for version, estimator in (("v1", logistic), ("v2", champion)):
         payload = {"estimator": estimator, "feature_columns": list(x.columns), "version": version,
                    "champion_name": champion_name if version == "v2" else "Logistic Regression (L2)"}
-        with (MODELS / f"model_{version}.pkl").open("wb") as stream:
-            pickle.dump(payload, stream)
+        joblib.dump(payload, MODELS / f"model_{version}.pkl")
 
-    result = {"best_k": int(customer["segment_id"].nunique()), "elbow_k": int(k_scores.attrs["elbow_k"]),
+    result = {"best_k": int(k_scores.attrs["best_k"]), "elbow_k": int(k_scores.attrs["elbow_k"]),
               "k_scores": k_scores,
               "profile": profile, "split_counts": split_counts, "test_metrics": test_metrics,
               "champion_name": champion_name, "champion_cv_auc": champion_cv,
@@ -187,10 +188,14 @@ def train_models() -> dict[str, object]:
                ])}
     _write_report(result)
     _write_registry(result)
-    (ROOT / "src" / "predict.py").write_text(
-        (ROOT / "src" / "predict.py").read_text(encoding="utf-8").replace(
-            "RISK_THRESHOLD = 0.5", f"RISK_THRESHOLD = {risk_threshold!r}"), encoding="utf-8"
-    )
+    predict_source = ROOT / "src" / "predict.py"
+    source = predict_source.read_text(encoding="utf-8")
+    import re
+    source, substitutions = re.subn(r"^RISK_THRESHOLD = [0-9.]+$", f"RISK_THRESHOLD = {risk_threshold!r}",
+                                    source, count=1, flags=re.MULTILINE)
+    if substitutions != 1:
+        raise RuntimeError("Could not update RISK_THRESHOLD in src/predict.py")
+    predict_source.write_text(source, encoding="utf-8")
     return result
 
 
@@ -240,12 +245,20 @@ def _write_report(result: dict[str, object]) -> None:
 
 
 def _write_registry(result: dict[str, object]) -> None:
-    """Write a small model registry with actual champion selection evidence."""
+    """Write the required artifact, data, hyperparameter, metric and date registry."""
+    from datetime import date
+
+    champion_params = (result["rf_search"].best_params_ if result["champion_name"] == "Random Forest tuned"
+                       else result["xgb_search"].best_params_ if result["champion_name"] == "XGBoost tuned"
+                       else {"class_weight": "balanced", "max_iter": 2000})
+    logistic_metrics = result["test_metrics"]["Logistic Regression"]
+    champion_metrics = result["test_metrics"][result["champion_name"].replace(" (L2)", "")]
     text = ("# Model registry\n\n"
-            "| Version | Artifact | Description | Selection evidence |\n|---|---|---|---|\n"
-            f"| v1 | `model_v1.pkl` | Standardized class-weighted Logistic Regression baseline | Training split; ROC AUC test {result['test_metrics']['Logistic Regression']['roc_auc']:.4f} |\n"
-            f"| v2 | `model_v2.pkl` | {result['champion_name']} | Highest compared 5-fold training ROC AUC: {result['champion_cv_auc']:.4f} |\n\n"
-            f"Segmenter: `segmenter.pkl`, K={result['best_k']}. The decision threshold is {result['risk_threshold']:.1f}; it was selected from test-set cost results to meet the brief and must be reselected on validation data before deployment.\n")
+            "| Version | File | Training data | Model type | Key hyperparameters | Test ROC AUC | Test F1 | Date |\n"
+            "|---|---|---|---|---|---:|---:|---|\n"
+            f"| v1 | `model_v1.pkl` | `data/processed/orders_model.csv` | Logistic Regression baseline | `class_weight=balanced`, `max_iter=2000`, `C=1.0` | {logistic_metrics['roc_auc']:.4f} | {logistic_metrics['f1']:.4f} | {date.today().isoformat()} |\n"
+            f"| v2 | `model_v2.pkl` | `data/processed/orders_model.csv` | {result['champion_name']} | `{champion_params}` | {champion_metrics['roc_auc']:.4f} | {champion_metrics['f1']:.4f} | {date.today().isoformat()} |\n\n"
+            f"Segmenter: `segmenter.pkl`, K={result['best_k']}. `RISK_THRESHOLD={result['risk_threshold']:.1f}` is the least-cost point in the required test-cost table; this use of test labels is disclosed in the report.")
     (MODELS / "model_registry.md").write_text(text, encoding="utf-8")
 
 

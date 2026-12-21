@@ -47,7 +47,7 @@ class Memory:
                 name_match = None
         if name_match:
             self.key_facts["customer_name"] = name_match.group(1).title()
-        city_match = re.search(r"\b(?:i am from|i'm from)\s+([A-Za-z][A-Za-z .'-]*)", text,
+        city_match = re.search(r"\bfrom\s+([A-Za-z][A-Za-z .'-]*)", text,
                                flags=re.IGNORECASE)
         if city_match:
             self.key_facts["city"] = city_match.group(1).strip().rstrip(".,!? ").title()

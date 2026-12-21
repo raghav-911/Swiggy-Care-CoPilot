@@ -64,11 +64,13 @@ class ApiTests(unittest.TestCase):
 
     def test_predict_risk_valid_and_invalid(self):
         clean_order = {
-            "customer_id": "CUST0001", "order_date": "2026-11-01", "order_value_inr": 350.0,
-            "delivery_distance_km": 4.2, "promised_delivery_min": 35, "actual_delivery_min": 52,
-            "restaurant_rating": 4.0, "customer_age": 29, "item_count": 2,
-            "membership_level": "Silver", "city_tier": "Metro", "cuisine_category": "Indian",
-            "payment_mode": "UPI", "weather": "Clear",
+            "customer_id": "CUST00001", "order_id": "ORD000266", "order_date": "2026-11-01",
+            "order_hour": 19, "city": "Pune", "city_tier": "Metro", "cuisine_category": "Indian",
+            "membership_level": "Gold", "payment_mode": "UPI", "weather": "Clear", "items_count": 2,
+            "order_value_inr": 350.0, "delivery_distance_km": 4.2, "promised_eta_min": 30,
+            "actual_delivery_min": 134, "restaurant_rating": 4.0, "customer_age": 29,
+            "customer_tenure_days": 100, "orders_last_90d": 10, "avg_order_value_inr": 350.0,
+            "is_high_value_order": False,
         }
         valid = self.client.post("/predict-risk", json=clean_order)
         invalid = self.client.post("/predict-risk", json={"customer_id": "CUST0001"})

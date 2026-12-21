@@ -58,10 +58,10 @@ The project virtual environment uses Python 3.14.7. Direct dependencies are pinn
 
 | Part | Result |
 |---|---|
-| A | 4,001 raw generated rows cleaned to 4,000 unique orders; see [data audit](docs/data_audit.md). |
-| B | Tuned XGBoost champion: training-only 5-fold ROC AUC 0.7200 ± 0.0221; test ROC AUC 0.7038 and test F1 0.0658 at threshold 0.5. The selected test-cost threshold is 0.2 (INR 10,335 test cost), with test-label selection leakage disclosed; see [modelling report](docs/modelling_report.md). |
-| C | Test macro-F1: TF-IDF + Logistic Regression 0.9309; MiniLM MLP 0.9309; see [text report](docs/text_report.md). |
-| D | Section retrieval Hit@1 12/12 (100%) and Hit@3 12/12 (100%); see [RAG report](docs/rag_report.md). |
+| A | 4,080 raw rows (80 exact duplicates), 4,000 unique cleaned orders, 1,048 customers, and 427 refund requests; see [data audit](docs/data_audit.md). |
+| B | XGBoost tuned champion: training-only 5-fold ROC AUC 0.7743 ± 0.0312; test ROC AUC 0.7942 and F1 0.3168 at threshold 0.5. The selected test-cost threshold is 0.2; test-label selection leakage is disclosed; see [modelling report](docs/modelling_report.md). |
+| C | Test macro-F1: TF-IDF + Logistic Regression 0.9266; MiniLM MLP 0.9665; see [text report](docs/text_report.md). |
+| D | Section retrieval Hit@1 10/12 (83.3%) and Hit@3 11/12 (91.7%); see [RAG report](docs/rag_report.md). |
 | E | Eight authored scenarios passed, including compensation boundaries and memory checks; see [agent report](docs/agent_report.md). |
 | F | API request validation and batch probability/flag agreement checks are recorded in the [API log](docs/api_log.md). |
 
@@ -79,7 +79,7 @@ All examples are generated synthetic data, not actual Swiggy customer records. T
 
 ### Metrics and fairness
 
-XGBoost training-only five-fold ROC AUC is 0.7200 ± 0.0221; held-out test ROC AUC is 0.7038. Ticket macro-F1 is 0.9309 for both compared classifiers. At the required threshold, Metro and Tier-2 synthetic test slices have recall 0.5556 and 0.6122, respectively, and predicted-risk shares 0.2815 and 0.3690. The predicted-risk-share gap is 0.0875. These small synthetic slices cannot establish real-world fairness. The test-selected threshold is subject to leakage and must be reselected on separate validation data before any operational use.
+XGBoost training-only five-fold ROC AUC is 0.7743 ± 0.0312; held-out test ROC AUC is 0.7942. Ticket macro-F1 is 0.9266 for TF-IDF + Logistic Regression and 0.9665 for MiniLM MLP. At the required threshold, Metro and Tier-2 synthetic test slices have recall 0.4478 and 0.5000, respectively, and predicted-risk shares 0.1057 and 0.1867. The predicted-risk-share gap is 0.0811. These small synthetic slices cannot establish real-world fairness. The test-selected threshold is subject to leakage and must be reselected on separate validation data before any operational use.
 
 ### Limitations and oversight
 

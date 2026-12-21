@@ -40,11 +40,11 @@ def get_order_details(order_id: str) -> dict[str, Any]:
     if error:
         return error
     assert row is not None
-    delay = int(row["actual_delivery_min"] - row["promised_delivery_min"])
+    delay = int(row["actual_delivery_min"] - row["promised_eta_min"])
     return {
         "order_id": str(row["order_id"]), "city": str(row["city"]),
         "payment_mode": str(row["payment_mode"]),
-        "promised_delivery_min": int(row["promised_delivery_min"]),
+        "promised_delivery_min": int(row["promised_eta_min"]),
         "actual_delivery_min": int(row["actual_delivery_min"]),
         "delay_min": delay, "order_value_inr": float(row["order_value_inr"]),
         "membership_level": str(row["membership_level"]),
@@ -57,7 +57,7 @@ def check_delay_compensation(order_id: str) -> dict[str, Any]:
     if error:
         return error
     assert row is not None
-    delay = max(0, int(row["actual_delivery_min"] - row["promised_delivery_min"]))
+    delay = max(0, int(row["actual_delivery_min"] - row["promised_eta_min"]))
     compensation = 0 if delay < 30 else 50 if delay < 60 else 100
     return {"order_id": order_id, "delay_min": delay, "compensation_inr": compensation, "policy_id": "P01"}
 

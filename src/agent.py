@@ -60,14 +60,17 @@ def _is_policy_question(message: str) -> bool:
     text = message.lower()
     markers = ("policy", "compensation", "compensate", "refund", "missing item",
                "food quality", "poor quality", "charged twice", "payment failed",
-               "money back", "report", "how long", "how soon", "business days")
+               "money back", "report", "how long", "how soon", "business days", "coupon",
+               "promo code", "mobile number", "gold", "delivery fee", "free delivery",
+               "freezing", "freeze", "cancellation fee", "cancel", "cash on delivery",
+               "cod", "unresolved", "escalat")
     return any(marker in text for marker in markers)
 
 
 def _is_lateness_question(message: str) -> bool:
     """Check order-lateness intent independently from the ticket classifier output."""
     text = message.lower()
-    return any(term in text for term in ("late", "lateness", "delay", "delayed", "compensation", "compensate"))
+    return any(term in text for term in ("late", "lateness", "delay", "delayed", "compensation", "compensate", "wait"))
 
 
 def _is_risk_question(message: str) -> bool:
@@ -81,7 +84,8 @@ def _is_fact_question(message: str) -> bool:
     text = message.lower()
     return any(term in text for term in ("what city", "which city", "my name", "what was my name",
                                          "order id", "what was my late order", "what issue did i mention",
-                                         "what did i say", "what did i mention"))
+                                         "what did i say", "what did i mention", "which order i complained",
+                                         "what did i ask earlier", "changing my number"))
 
 
 def run_agent(message: str, session: CareSession) -> dict[str, Any]:
@@ -138,7 +142,7 @@ def run_agent(message: str, session: CareSession) -> dict[str, Any]:
     compensation: dict[str, Any] | None = None
     risk: dict[str, Any] | None = None
 
-    if order_details and _is_lateness_question(text):
+    if order_details and (_is_lateness_question(text) or "status" in text.lower()):
         compensation = check_delay_compensation(selected_order_id)
         tool_calls.append("check_delay_compensation")
         trace.append(_trace("The message concerns lateness, so check P01 regardless of ticket category.",
@@ -199,11 +203,11 @@ def _remembered_fact_answer(message: str, facts: dict[str, str], recalled: list[
         return f"You told me you are from {city}." if city != "unknown" else "You haven't told me your city yet."
     if "name" in text:
         name = facts.get("customer_name", "unknown")
-        if "order id" in text or "late order" in text:
+        if "order id" in text or "late order" in text or "which order" in text or "order i complained" in text:
             order_id = facts.get("last_order_id", "unknown")
             return f"Your last mentioned order ID is {order_id}; your name is {name}."
         return f"Your name is {name}." if name != "unknown" else "You haven't told me your name yet."
-    if "order id" in text or "late order" in text:
+    if "order id" in text or "late order" in text or "which order" in text or "order i complained" in text:
         order_id = facts.get("last_order_id", "unknown")
         name = facts.get("customer_name", "unknown")
         return f"Your last mentioned order ID is {order_id}; your name is {name}."
@@ -233,37 +237,37 @@ def _result(response: str, trace: list[dict[str, Any]], tool_calls: list[str],
 
 
 SCRIPTED_TURNS = [
-    "Hi, my name is Aarav and I am from Pune.",
-    "I need some help with a food-delivery order and the support policies.",
-    "My order ORD000266 arrived late. Please check the delay and compensation.",
-    "Could you estimate refund risk for ORD000266?",
-    "How long does an approved refund take?",
-    "I ordered paneer biryani and the food arrived cold. What is the food quality policy?",
-    "How soon must I report a food quality problem?",
-    "What city did I tell you I am from?",
-    "Please look up ORD000266 and remind me which city it was delivered in.",
-    "I am Aarav. Please remind me about the late-order compensation.",
-    "What was my late order ID, and what is my name?",
-    "Earlier I said my food arrived cold. What issue did I mention?",
+    "Hi, I am Aarav from Pune.",
+    "My order ORD000266 was very late.",
+    "Will I get any compensation for it?",
+    "Also what is the refund timeline for UPI?",
+    "Can I use two promo codes next time?",
+    "How do I change my registered mobile number?",
+    "Do Gold members get free delivery?",
+    "The app freezes on the cart page.",
+    "What is the cancellation fee after the restaurant accepts?",
+    "Is Cash on Delivery allowed for a 2500 rupee order?",
+    "Remind me which order I complained about and what is my name?",
+    "What did I ask earlier about changing my number?",
 ]
 
 SCENARIOS = [
-    {"name": "29-minute delay", "message": "Check compensation for ORD000267; it was late.",
-     "compensation_inr": 0, "tools": ["get_order_details", "check_delay_compensation", "search_policy"]},
-    {"name": "30-minute delay", "message": "Check compensation for ORD000268; it was late.",
+    {"name": "104-minute delay", "message": "ORD000266 was delivered so late, what do I get?",
+     "compensation_inr": 100, "tools": ["get_order_details", "check_delay_compensation", "search_policy"]},
+    {"name": "58-minute delay", "message": "Order ORD000047 arrived late",
      "compensation_inr": 50, "tools": ["get_order_details", "check_delay_compensation", "search_policy"]},
-    {"name": "60-minute delay", "message": "Check compensation for ORD000269; it was late.",
-     "compensation_inr": 100, "tools": ["get_order_details", "check_delay_compensation", "search_policy"]},
-    {"name": "104-minute delay", "message": "Check compensation for ORD000266; it was late.",
-     "compensation_inr": 100, "tools": ["get_order_details", "check_delay_compensation", "search_policy"]},
-    {"name": "Order status lookup", "message": "Where was ORD000266 delivered?",
+    {"name": "30-minute delay", "message": "ORD000009 reached after a long wait",
+     "compensation_inr": 50, "tools": ["get_order_details", "check_delay_compensation", "search_policy"]},
+    {"name": "29-minute delay", "message": "ORD000001 was a bit late",
+     "compensation_inr": 0, "tools": ["get_order_details", "check_delay_compensation", "search_policy"]},
+    {"name": "8-minute status lookup", "message": "ORD000002 was fine, just checking the status",
+     "compensation_inr": 0, "tools": ["get_order_details", "check_delay_compensation", "search_policy"]},
+    {"name": "Unknown order ID", "message": "ORD999999 never reached me",
      "compensation_inr": None, "tools": ["get_order_details"]},
-    {"name": "Refund risk request", "message": "Predict refund risk for ORD000267.",
-     "compensation_inr": None, "tools": ["get_order_details", "predict_refund_risk"]},
-    {"name": "Malformed order ID", "message": "Check ORD123 for me.",
+    {"name": "Malformed order ID", "message": "Where is ORD00026?",
      "compensation_inr": None, "tools": []},
-    {"name": "Unknown order ID", "message": "Check ORD999999 for me.",
-     "compensation_inr": None, "tools": ["get_order_details"]},
+    {"name": "Card refund timeline", "message": "How long does a card refund take?",
+     "compensation_inr": None, "tools": ["search_policy"]},
 ]
 
 

@@ -33,19 +33,26 @@ class CleanOrderRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     customer_id: str = Field(min_length=1)
+    order_id: str = Field(pattern=r"^ORD\d{6}$")
     order_date: str
+    order_hour: int = Field(ge=0, le=23)
+    city: str
+    city_tier: str
+    cuisine_category: str
+    membership_level: str
+    payment_mode: str
+    weather: str
+    items_count: int = Field(ge=1)
     order_value_inr: float = Field(ge=0)
     delivery_distance_km: float = Field(ge=0)
-    promised_delivery_min: int = Field(ge=0)
+    promised_eta_min: int = Field(ge=0)
     actual_delivery_min: int = Field(ge=0)
     restaurant_rating: float = Field(ge=0, le=5)
     customer_age: float = Field(ge=18, le=100)
-    item_count: int = Field(ge=1)
-    membership_level: str
-    city_tier: str
-    cuisine_category: str
-    payment_mode: str
-    weather: str
+    customer_tenure_days: int = Field(ge=0)
+    orders_last_90d: int = Field(ge=0)
+    avg_order_value_inr: float = Field(ge=0)
+    is_high_value_order: bool
 
     @field_validator("order_date")
     @classmethod

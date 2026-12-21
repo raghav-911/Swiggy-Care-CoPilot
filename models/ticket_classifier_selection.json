@@ -1,5 +1,5 @@
 {
-  "selected": "tfidf",
-  "tfidf_macro_f1": 0.930866039145549,
-  "mlp_macro_f1": 0.930866039145549
+  "selected": "mlp",
+  "tfidf_macro_f1": 0.926619033886368,
+  "mlp_macro_f1": 0.9664627363737487
 }
