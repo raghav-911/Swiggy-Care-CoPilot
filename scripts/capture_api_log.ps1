@@ -1,4 +1,4 @@
-$ErrorActionPreference = "Stop"
+﻿$ErrorActionPreference = "Stop"
 $projectRoot = Split-Path -Parent $PSScriptRoot
 Set-Location $projectRoot
 
@@ -21,7 +21,7 @@ function Invoke-LoggedPost {
     $response = $client.PostAsync("http://127.0.0.1:8000$Path", $content).GetAwaiter().GetResult()
     $timer.Stop()
     $responseText = $response.Content.ReadAsStringAsync().GetAwaiter().GetResult()
-    $responseObject = ConvertFrom-Json -InputObject $responseText -AsHashtable
+    $responseObject = ConvertFrom-Json -InputObject $responseText
 
     return [pscustomobject]@{
         Path = $Path
@@ -84,7 +84,8 @@ try {
             $item = $endpointResults[$i]
             $label = if ($item.Status -ge 400) { "Invalid request" } else { "Request" }
             $lines.Add("")
-            $lines.Add("**$label $($i + 1) — HTTP $($item.Status), $($item.Milliseconds) ms**")
+            $requestHeading = "**$label $($i + 1) - HTTP $($item.Status), $($item.Milliseconds) ms**"
+            $lines.Add($requestHeading)
             $lines.Add("")
             $lines.Add("Request JSON:")
             $lines.Add('```json')
@@ -99,13 +100,13 @@ try {
     }
 
     $apiLogPath = Join-Path $projectRoot "docs/api_log.md"
-    $existing = Get-Content -LiteralPath $apiLogPath -Raw
+    $existing = [System.IO.File]::ReadAllText($apiLogPath, [System.Text.Encoding]::UTF8)
     $batchSection = [regex]::Match($existing, '(?s)## Batch versus real-time risk prediction\s*.*$')
     if (-not $batchSection.Success) {
         throw "Could not find the batch performance section in docs/api_log.md"
     }
     $prefix = @"
-# API and prediction performance log — Part F
+# API and prediction performance log - Part F
 
 ## Local server
 
@@ -113,7 +114,7 @@ Startup command: ``.\.venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.
 
 "@
     $updated = $prefix + ($lines -join "`n") + "`n`n" + $batchSection.Value.TrimEnd() + "`n"
-    Set-Content -LiteralPath $apiLogPath -Value $updated -Encoding utf8
+    [System.IO.File]::WriteAllText($apiLogPath, $updated, [System.Text.UTF8Encoding]::new($true))
     Write-Host "Updated docs/api_log.md with nine local HTTP request/response pairs and measured timings."
 }
 finally {
