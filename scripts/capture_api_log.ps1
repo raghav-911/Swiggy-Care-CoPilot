@@ -22,7 +22,12 @@ function Invoke-LoggedPost {
     $response = $client.PostAsync("http://127.0.0.1:8000$Path", $content).GetAwaiter().GetResult()
     $timer.Stop()
     $responseText = $response.Content.ReadAsStringAsync().GetAwaiter().GetResult()
-    $responseObject = ConvertFrom-Json -InputObject $responseText
+    try {
+        $responseObject = ConvertFrom-Json -InputObject $responseText
+    }
+    catch {
+        throw "POST $Path returned HTTP $([int]$response.StatusCode) with a non-JSON response: $responseText. Check the Uvicorn window for the server traceback."
+    }
 
     return [pscustomobject]@{
         Path = $Path
